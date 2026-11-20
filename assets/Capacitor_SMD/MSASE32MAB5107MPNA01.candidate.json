@@ -1,0 +1,217 @@
+{
+  "categories": [
+    "capacitor"
+  ],
+  "category_facts": {
+    "capacitor": {
+      "dielectric": "X5R"
+    }
+  },
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e47a484815a944977f0dcdf6b90708c24461e56bfce2378a6a193800b3798a9",
+          "method": "table",
+          "page": 1,
+          "section": "Part specifications"
+        }
+      ],
+      "family_members": [
+        "MSASE32MAB5107MPNA01"
+      ],
+      "package_variant": "1210",
+      "requested_mpn": "MSASE32MAB5107MPNA01",
+      "status": "exact"
+    },
+    "manufacturer": "Taiyo Yuden",
+    "pages": 3,
+    "path": "MSASE32MAB5107MPNA01.pdf",
+    "sha256": "8e47a484815a944977f0dcdf6b90708c24461e56bfce2378a6a193800b3798a9"
+  },
+  "extracted_at": "2026-11-03T12:00:54.746175+00:00",
+  "extractor_version": "manual-evidence-review-3",
+  "family": "MSAS",
+  "manufacturer": "Taiyo Yuden",
+  "missing": [
+    "Terminal numbering not designated; symmetric nonpolar two-terminal device.",
+    "Guaranteed combined DC bias, temperature, AC amplitude and aging envelope is not published. DC, temperature, frequency, ESR and ripple graphs on page 2 are typical reference data only.",
+    "AC-amplitude curve, maximum aging rate, explicit ripple-current limit, ESL, storage-temperature limits, acoustic/flex limits and recommended land pattern are not published in this PDF.",
+    "No exact-part simulation model is included in this PDF."
+  ],
+  "mpn": "MSASE32MAB5107MPNA01",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "MSASE32MAB5107MPNA01"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e47a484815a944977f0dcdf6b90708c24461e56bfce2378a6a193800b3798a9",
+          "method": "table",
+          "page": 1,
+          "section": "Part specifications"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "1210",
+      "package_body": {
+        "height_mm": 2.5,
+        "length_mm": 3.2,
+        "width_mm": 2.5
+      },
+      "pin_count": null,
+      "thermal_pad": false
+    }
+  ],
+  "pins": [],
+  "quality": {
+    "base_specs": 85,
+    "category_specs": 70,
+    "evidence": 90,
+    "identity": 95,
+    "overall": 85,
+    "pinout": 100
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e47a484815a944977f0dcdf6b90708c24461e56bfce2378a6a193800b3798a9",
+          "method": "table",
+          "page": 1,
+          "section": "Part specifications"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "capacitance",
+      "typ": 0.0001,
+      "unit": "F"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e47a484815a944977f0dcdf6b90708c24461e56bfce2378a6a193800b3798a9",
+          "method": "table",
+          "page": 1,
+          "section": "Part specifications"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 16,
+      "name": "rated_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e47a484815a944977f0dcdf6b90708c24461e56bfce2378a6a193800b3798a9",
+          "method": "table",
+          "page": 1,
+          "section": "Part specifications"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 20,
+      "min": -20,
+      "name": "tolerance",
+      "unit": "percent"
+    },
+    {
+      "name": "operating_temperature",
+      "classification": "guaranteed_electrical_characteristic",
+      "fact_kind": "fact",
+      "unit": "degC",
+      "evidence": [
+        {
+          "document_sha256": "8e47a484815a944977f0dcdf6b90708c24461e56bfce2378a6a193800b3798a9",
+          "page": 1,
+          "section": "Products characteristics table",
+          "method": "table",
+          "confidence": "high"
+        }
+      ],
+      "conditions": [],
+      "confidence": "high",
+      "min": -55,
+      "max": 85
+    },
+    {
+      "name": "dissipation_factor",
+      "classification": "guaranteed_electrical_characteristic",
+      "fact_kind": "fact",
+      "unit": null,
+      "evidence": [
+        {
+          "document_sha256": "8e47a484815a944977f0dcdf6b90708c24461e56bfce2378a6a193800b3798a9",
+          "page": 1,
+          "section": "Products characteristics table",
+          "method": "table",
+          "confidence": "high"
+        }
+      ],
+      "conditions": [],
+      "confidence": "high",
+      "max": 0.1
+    },
+    {
+      "name": "insulation_resistance",
+      "classification": "guaranteed_electrical_characteristic",
+      "fact_kind": "fact",
+      "unit": "ohm",
+      "evidence": [
+        {
+          "document_sha256": "8e47a484815a944977f0dcdf6b90708c24461e56bfce2378a6a193800b3798a9",
+          "page": 1,
+          "section": "Products characteristics table",
+          "method": "table",
+          "confidence": "high"
+        }
+      ],
+      "conditions": [],
+      "confidence": "high",
+      "min": 1000000.0
+    },
+    {
+      "name": "dc_bias_capacitance_change",
+      "classification": "typical_electrical_characteristic",
+      "fact_kind": "fact",
+      "unit": "percent",
+      "typ": -50,
+      "conditions": [
+        {
+          "parameter": "DC voltage",
+          "operator": "=",
+          "value": 5.25,
+          "unit": "V"
+        }
+      ],
+      "evidence": [
+        {
+          "document_sha256": "8e47a484815a944977f0dcdf6b90708c24461e56bfce2378a6a193800b3798a9",
+          "page": 2,
+          "figure": "DC Bias Char.",
+          "method": "curve",
+          "confidence": "low"
+        }
+      ],
+      "confidence": "low"
+    }
+  ],
+  "status": "candidate"
+}

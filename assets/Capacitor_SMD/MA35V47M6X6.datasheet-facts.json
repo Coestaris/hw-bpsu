@@ -1,0 +1,259 @@
+{
+  "categories": [
+    "capacitor"
+  ],
+  "category_facts": {
+    "capacitor": {}
+  },
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e6f3220730b7fc2cfd3d63095bb0534a098f00a6268bde3e941b2fd61d79fc57",
+          "method": "table",
+          "page": 2,
+          "section": "Part specifications"
+        }
+      ],
+      "family_members": [
+        "MA35V47M6X6"
+      ],
+      "package_variant": "SMD,D6.3xL6mm",
+      "requested_mpn": "MA35V47M6X6",
+      "status": "exact"
+    },
+    "manufacturer": "jieerrui",
+    "pages": 3,
+    "path": "MA35V47M6X6.pdf",
+    "sha256": "e6f3220730b7fc2cfd3d63095bb0534a098f00a6268bde3e941b2fd61d79fc57"
+  },
+  "extracted_at": "2026-11-03T12:00:54.746175+00:00",
+  "extractor_version": "manual-evidence-review-3",
+  "family": "MA series",
+  "manufacturer": "jieerrui",
+  "missing": [
+    "Exact terminal numbers are not designated; polarized capacitor with cathode stripe. KiCad pad 1 is positive and pad 2 negative.",
+    "Guaranteed capacitance variation versus DC bias, temperature, AC amplitude and frequency is not tabulated; use a separate explicit engineering reserve.",
+    "ESL, reverse/surge-voltage limits, exact-part life rating within the family 2000\u201310000 h range, and a simulation model are not published in this PDF."
+  ],
+  "mpn": "MA35V47M6X6",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "MA35V47M6X6"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e6f3220730b7fc2cfd3d63095bb0534a098f00a6268bde3e941b2fd61d79fc57",
+          "method": "table",
+          "page": 2,
+          "section": "Part specifications"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "SMD,D6.3xL6mm",
+      "package_body": {
+        "height_mm": 5.7,
+        "length_mm": 6.3,
+        "width_mm": 6.3
+      },
+      "pin_count": null,
+      "thermal_pad": false
+    }
+  ],
+  "pins": [],
+  "quality": {
+    "base_specs": 85,
+    "category_specs": 70,
+    "evidence": 90,
+    "identity": 95,
+    "overall": 85,
+    "pinout": 100
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e6f3220730b7fc2cfd3d63095bb0534a098f00a6268bde3e941b2fd61d79fc57",
+          "method": "table",
+          "page": 2,
+          "section": "Part specifications"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "capacitance",
+      "typ": 4.7e-05,
+      "unit": "F"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e6f3220730b7fc2cfd3d63095bb0534a098f00a6268bde3e941b2fd61d79fc57",
+          "method": "table",
+          "page": 2,
+          "section": "Part specifications"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 35,
+      "name": "rated_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e6f3220730b7fc2cfd3d63095bb0534a098f00a6268bde3e941b2fd61d79fc57",
+          "method": "table",
+          "page": 2,
+          "section": "Part specifications"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 20,
+      "min": -20,
+      "name": "tolerance",
+      "unit": "percent"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e6f3220730b7fc2cfd3d63095bb0534a098f00a6268bde3e941b2fd61d79fc57",
+          "method": "table",
+          "page": 1,
+          "section": "MA series specifications"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 105,
+      "min": -55,
+      "name": "operating_temperature",
+      "unit": "degC"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "frequency",
+          "unit": "Hz",
+          "value": 100000
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e6f3220730b7fc2cfd3d63095bb0534a098f00a6268bde3e941b2fd61d79fc57",
+          "method": "table",
+          "page": 3,
+          "section": "Electrical characteristics; MA35V47M6X6 row"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.035,
+      "name": "esr",
+      "unit": "ohm"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "frequency",
+          "unit": "Hz",
+          "value": 100000
+        },
+        {
+          "operator": "=",
+          "parameter": "temperature",
+          "unit": "degC",
+          "value": 105
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e6f3220730b7fc2cfd3d63095bb0534a098f00a6268bde3e941b2fd61d79fc57",
+          "method": "table",
+          "page": 3,
+          "section": "Electrical characteristics; MA35V47M6X6 row"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 2.65,
+      "name": "rated_ripple_current",
+      "unit": "A"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "charging time",
+          "unit": "s",
+          "value": 120
+        },
+        {
+          "operator": "=",
+          "parameter": "voltage",
+          "unit": "V",
+          "value": 35
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e6f3220730b7fc2cfd3d63095bb0534a098f00a6268bde3e941b2fd61d79fc57",
+          "method": "table",
+          "page": 3,
+          "section": "Electrical characteristics; MA35V47M6X6 row"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.000329,
+      "name": "leakage_current",
+      "unit": "A"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e6f3220730b7fc2cfd3d63095bb0534a098f00a6268bde3e941b2fd61d79fc57",
+          "method": "table",
+          "page": 1,
+          "section": "Endurance conditions"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 20,
+      "min": -20,
+      "name": "endurance_capacitance_change",
+      "unit": "percent"
+    }
+  ],
+  "status": "candidate"
+}

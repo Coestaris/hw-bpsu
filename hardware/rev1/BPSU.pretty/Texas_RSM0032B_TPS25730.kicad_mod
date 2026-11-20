@@ -1,0 +1,434 @@
+(footprint
+	"Texas_RSM0032B_TPS25730"
+	(version 20241229)
+	(generator "pcbnew")
+	(layer "F.Cu")
+	(descr "TI TPS25730S RSM0032B VQFN-32-EP, 4x4 mm P0.4; datasheet pages 68-70")
+	(attr smd)
+	(property
+		"Reference"
+		"REF**"
+		(at 0 -3 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property
+		"Value"
+		"Texas_RSM0032B_TPS25730"
+		(at 0 3 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -2.35 -2.35)
+		(end 2.35 -2.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 2.35 -2.35)
+		(end 2.35 2.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 2.35 2.35)
+		(end -2.35 2.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start -2.35 2.35)
+		(end -2.35 -2.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start -2.0 -2.0)
+		(end -1.75 -2.0)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.0 -2.0)
+		(end -2.0 -1.75)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_rect
+		(start -1.33 -1.33)
+		(end -0.1 -0.1)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill solid)
+		(layer "F.Paste")
+	)
+	(fp_rect
+		(start -1.33 0.1)
+		(end -0.1 1.33)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill solid)
+		(layer "F.Paste")
+	)
+	(fp_rect
+		(start 0.1 -1.33)
+		(end 1.33 -0.1)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill solid)
+		(layer "F.Paste")
+	)
+	(fp_rect
+		(start 0.1 0.1)
+		(end 1.33 1.33)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill solid)
+		(layer "F.Paste")
+	)
+	(pad
+		"1"
+		smd
+		roundrect
+		(at -1.925 -1.4)
+		(size 0.55 0.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"9"
+		smd
+		roundrect
+		(at -1.4 1.925)
+		(size 0.2 0.55)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"17"
+		smd
+		roundrect
+		(at 1.925 1.4)
+		(size 0.55 0.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"25"
+		smd
+		roundrect
+		(at 1.4 -1.925)
+		(size 0.2 0.55)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"2"
+		smd
+		roundrect
+		(at -1.925 -1.0)
+		(size 0.55 0.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"10"
+		smd
+		roundrect
+		(at -1.0 1.925)
+		(size 0.2 0.55)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"18"
+		smd
+		roundrect
+		(at 1.925 1.0)
+		(size 0.55 0.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"26"
+		smd
+		roundrect
+		(at 1.0 -1.925)
+		(size 0.2 0.55)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"3"
+		smd
+		roundrect
+		(at -1.925 -0.6)
+		(size 0.55 0.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"11"
+		smd
+		roundrect
+		(at -0.6 1.925)
+		(size 0.2 0.55)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"19"
+		smd
+		roundrect
+		(at 1.925 0.6)
+		(size 0.55 0.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"27"
+		smd
+		roundrect
+		(at 0.6 -1.925)
+		(size 0.2 0.55)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"4"
+		smd
+		roundrect
+		(at -1.925 -0.2)
+		(size 0.55 0.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"12"
+		smd
+		roundrect
+		(at -0.2 1.925)
+		(size 0.2 0.55)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"20"
+		smd
+		roundrect
+		(at 1.925 0.2)
+		(size 0.55 0.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"28"
+		smd
+		roundrect
+		(at 0.2 -1.925)
+		(size 0.2 0.55)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"5"
+		smd
+		roundrect
+		(at -1.925 0.2)
+		(size 0.55 0.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"13"
+		smd
+		roundrect
+		(at 0.2 1.925)
+		(size 0.2 0.55)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"21"
+		smd
+		roundrect
+		(at 1.925 -0.2)
+		(size 0.55 0.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"29"
+		smd
+		roundrect
+		(at -0.2 -1.925)
+		(size 0.2 0.55)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"6"
+		smd
+		roundrect
+		(at -1.925 0.6)
+		(size 0.55 0.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"14"
+		smd
+		roundrect
+		(at 0.6 1.925)
+		(size 0.2 0.55)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"22"
+		smd
+		roundrect
+		(at 1.925 -0.6)
+		(size 0.55 0.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"30"
+		smd
+		roundrect
+		(at -0.6 -1.925)
+		(size 0.2 0.55)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"7"
+		smd
+		roundrect
+		(at -1.925 1.0)
+		(size 0.55 0.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"15"
+		smd
+		roundrect
+		(at 1.0 1.925)
+		(size 0.2 0.55)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"23"
+		smd
+		roundrect
+		(at 1.925 -1.0)
+		(size 0.55 0.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"31"
+		smd
+		roundrect
+		(at -1.0 -1.925)
+		(size 0.2 0.55)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"8"
+		smd
+		roundrect
+		(at -1.925 1.4)
+		(size 0.55 0.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"16"
+		smd
+		roundrect
+		(at 1.4 1.925)
+		(size 0.2 0.55)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"24"
+		smd
+		roundrect
+		(at 1.925 -1.4)
+		(size 0.55 0.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"32"
+		smd
+		roundrect
+		(at -1.4 -1.925)
+		(size 0.2 0.55)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"33"
+		smd
+		rect
+		(at 0 0)
+		(size 2.8 2.8)
+		(layers "F.Cu" "F.Mask")
+	)
+
+	(model
+		"${KIPRJMOD}/../../assets/USB_PD/TPS25730SRSMR.stpz"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	))

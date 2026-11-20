@@ -1,0 +1,227 @@
+{
+  "categories": [
+    "resistor"
+  ],
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 3,
+          "section": "Ordering procedure and 0402 applicability"
+        }
+      ],
+      "family_members": [
+        "0402WGF1801TCE"
+      ],
+      "package_variant": "0402",
+      "requested_mpn": "0402WGF1801TCE",
+      "status": "family"
+    },
+    "manufacturer": "Royalohm",
+    "pages": 5,
+    "path": "0402WGF1801TCE.pdf",
+    "sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d"
+  },
+  "extracted_at": "2026-11-18T11:16:00+00:00",
+  "extractor_version": "component-review-2026-11-18",
+  "family": "Thick Film Chip Resistors",
+  "manufacturer": "Royalohm",
+  "missing": [
+    "Manufacturer family document does not print this complete MPN; order-code selection is corroborated by the exact catalog record.",
+    "Terminal numbering is not designated for this symmetric two-terminal resistor.",
+    "No exact-MPN pulse-energy or repetitive-pulse safe-operating-area guarantee is supplied.",
+    "No exact-MPN frequency-dependent impedance, voltage coefficient, or current-noise guarantee is supplied.",
+    "Series qualification drift limits do not constitute an exact-MPN lifetime prediction.",
+    "No manufacturer simulation model is identified."
+  ],
+  "mpn": "0402WGF1801TCE",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "0402WGF1801TCE"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 1,
+          "section": "Dimensions 0402 row"
+        }
+      ],
+      "manufacturer_name": "0402",
+      "package_body": {
+        "height_mm": 0.35,
+        "length_mm": 1.0,
+        "width_mm": 0.5
+      },
+      "pin_count": 2
+    }
+  ],
+  "pins": [],
+  "quality": {
+    "base_specs": 85,
+    "category_specs": 70,
+    "evidence": 90,
+    "identity": 75,
+    "overall": 80,
+    "pinout": 80
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [
+        {
+          "operator": "<=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 70
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 1,
+          "section": "0402 rated-power row"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.0625,
+      "name": "rated_power",
+      "unit": "W"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 1,
+          "section": "0402 maximum working voltage row"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 50,
+      "name": "maximum_working_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 1,
+          "section": "0402 maximum overload voltage row"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 100,
+      "name": "maximum_overload_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 3,
+          "section": "0402 >10 ohm row"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 100,
+      "name": "temperature_coefficient_magnitude",
+      "unit": "ppm/degC"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 1,
+          "section": "0402 operating temperature row"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 155,
+      "min": -55,
+      "name": "operating_temperature",
+      "unit": "degC"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "medium",
+      "derivation": {
+        "expression": "Decode resistance token of 0402WGF1801TCE using manufacturer ordering: 1800 ohm; exact catalog C25871 corroborates.",
+        "inputs": [
+          "manufacturer ordering procedure",
+          "exact catalog C25871"
+        ]
+      },
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 3,
+          "section": "Ordering procedure"
+        }
+      ],
+      "fact_kind": "derived",
+      "name": "nominal_resistance",
+      "typ": 1800,
+      "unit": "ohm"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "medium",
+      "derivation": {
+        "expression": "F = 1%",
+        "inputs": [
+          "manufacturer ordering procedure",
+          "exact catalog C25871"
+        ]
+      },
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 3,
+          "section": "Ordering procedure"
+        }
+      ],
+      "fact_kind": "derived",
+      "name": "tolerance_magnitude",
+      "typ": 1.0,
+      "unit": "percent"
+    }
+  ],
+  "warnings": [
+    "Rated power requires ambient-temperature derating. Maximum continuous voltage is additionally limited by resistor power and resistance."
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "categories": [
+    "resistor"
+  ],
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "0a729d144519a7021c82a0ef242b064e467c70d44afcf9eabd6c7ffdc4b673a3",
+          "method": "table",
+          "page": 2,
+          "section": "Ordering procedure and 0402 applicability"
+        }
+      ],
+      "family_members": [
+        "RT0402BRD0720KL"
+      ],
+      "package_variant": "0402",
+      "requested_mpn": "RT0402BRD0720KL",
+      "status": "family"
+    },
+    "manufacturer": "YAGEO",
+    "pages": 10,
+    "path": "RT0402BRD0720KL.pdf",
+    "sha256": "0a729d144519a7021c82a0ef242b064e467c70d44afcf9eabd6c7ffdc4b673a3"
+  },
+  "extracted_at": "2026-11-18T11:16:00+00:00",
+  "extractor_version": "component-review-2026-11-18",
+  "family": "RT thin-film series",
+  "manufacturer": "YAGEO",
+  "missing": [
+    "Manufacturer family document does not print this complete MPN; order-code selection is corroborated by the exact catalog record.",
+    "Terminal numbering is not designated for this symmetric two-terminal resistor.",
+    "No exact-MPN pulse-energy or repetitive-pulse safe-operating-area guarantee is supplied.",
+    "No exact-MPN frequency-dependent impedance, voltage coefficient, or current-noise guarantee is supplied.",
+    "Series qualification drift limits do not constitute an exact-MPN lifetime prediction.",
+    "No manufacturer simulation model is identified."
+  ],
+  "mpn": "RT0402BRD0720KL",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "RT0402BRD0720KL"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "0a729d144519a7021c82a0ef242b064e467c70d44afcf9eabd6c7ffdc4b673a3",
+          "method": "table",
+          "page": 4,
+          "section": "Dimensions 0402 row"
+        }
+      ],
+      "manufacturer_name": "0402",
+      "package_body": {
+        "height_mm": 0.3,
+        "length_mm": 1.0,
+        "width_mm": 0.5
+      },
+      "pin_count": 2
+    }
+  ],
+  "pins": [],
+  "quality": {
+    "base_specs": 85,
+    "category_specs": 70,
+    "evidence": 90,
+    "identity": 75,
+    "overall": 80,
+    "pinout": 80
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [
+        {
+          "operator": "<=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 70
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "0a729d144519a7021c82a0ef242b064e467c70d44afcf9eabd6c7ffdc4b673a3",
+          "method": "table",
+          "page": 5,
+          "section": "0402 rated-power row"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.0625,
+      "name": "rated_power",
+      "unit": "W"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "0a729d144519a7021c82a0ef242b064e467c70d44afcf9eabd6c7ffdc4b673a3",
+          "method": "table",
+          "page": 5,
+          "section": "0402 maximum working voltage row"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 50,
+      "name": "maximum_working_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "0a729d144519a7021c82a0ef242b064e467c70d44afcf9eabd6c7ffdc4b673a3",
+          "method": "table",
+          "page": 5,
+          "section": "0402 maximum overload voltage row"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 100,
+      "name": "maximum_overload_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "0a729d144519a7021c82a0ef242b064e467c70d44afcf9eabd6c7ffdc4b673a3",
+          "method": "table",
+          "page": 2,
+          "section": "D = 25 ppm/degC ordering option; RT0402 Table 2"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 25,
+      "name": "temperature_coefficient_magnitude",
+      "unit": "ppm/degC"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "0a729d144519a7021c82a0ef242b064e467c70d44afcf9eabd6c7ffdc4b673a3",
+          "method": "table",
+          "page": 5,
+          "section": "0402 operating temperature row"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 155,
+      "min": -55,
+      "name": "operating_temperature",
+      "unit": "degC"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "medium",
+      "derivation": {
+        "expression": "Decode resistance token of RT0402BRD0720KL using manufacturer ordering: 20000 ohm; exact catalog C705630 corroborates.",
+        "inputs": [
+          "manufacturer ordering procedure",
+          "exact catalog C705630"
+        ]
+      },
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "0a729d144519a7021c82a0ef242b064e467c70d44afcf9eabd6c7ffdc4b673a3",
+          "method": "table",
+          "page": 2,
+          "section": "Ordering procedure"
+        }
+      ],
+      "fact_kind": "derived",
+      "name": "nominal_resistance",
+      "typ": 20000,
+      "unit": "ohm"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "medium",
+      "derivation": {
+        "expression": "B = 0.1%",
+        "inputs": [
+          "manufacturer ordering procedure",
+          "exact catalog C705630"
+        ]
+      },
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "0a729d144519a7021c82a0ef242b064e467c70d44afcf9eabd6c7ffdc4b673a3",
+          "method": "table",
+          "page": 2,
+          "section": "Ordering procedure"
+        }
+      ],
+      "fact_kind": "derived",
+      "name": "tolerance_magnitude",
+      "typ": 0.1,
+      "unit": "percent"
+    }
+  ],
+  "warnings": [
+    "Rated power requires ambient-temperature derating. Maximum continuous voltage is additionally limited by resistor power and resistance."
+  ]
+}

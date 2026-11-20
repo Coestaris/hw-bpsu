@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "source": {
+    "path": "TPD2S300YFFR.pdf",
+    "page": 34,
+    "figure": "YFF0009 PACKAGE OUTLINE, 4219552/A 05/2016",
+    "manufacturer": "Texas Instruments",
+    "part_number": "TPD2S300YFFR",
+    "sha256": "d1f89a59c7e19afb8bbfe5d51995ba47a9e191197587fe4e740e2e931fd53c04",
+    "units": "mm"
+  },
+  "coordinate_system": {
+    "origin": "center of 3x3 ball array in the PCB seating plane",
+    "x": "ball columns 1 to 3, A1 toward A3",
+    "y": "ball rows C to A, C1 toward A1",
+    "z": "upward from PCB seating plane"
+  },
+  "bounding_boxes_mm": {
+    "documented_body": {
+      "size": {"x": 1.36, "y": 1.36, "z": 0.415},
+      "note": "X/Y are midpoints of 1.33 to 1.39 mm limits. Z is derived from the 0.625 mm maximum envelope minus the assumed 0.21 mm body base."
+    },
+    "package_envelope": {
+      "min": {"x": -0.68, "y": -0.68, "z": 0.0},
+      "max": {"x": 0.68, "y": 0.68, "z": 0.625},
+      "size": {"x": 1.36, "y": 1.36, "z": 0.625},
+      "note": "The 0.625 mm height is a documented maximum, used as a conservative envelope."
+    }
+  },
+  "projections_mm": {
+    "top": {"axes": ["x", "y"], "bounds": [-0.68, -0.68, 0.68, 0.68]},
+    "front": {"axes": ["x", "z"], "bounds": [-0.68, 0.0, 0.68, 0.625]},
+    "side": {"axes": ["y", "z"], "bounds": [-0.68, 0.0, 0.68, 0.625]}
+  },
+  "connectivity_contract": {
+    "housing": 1,
+    "balls": 9,
+    "note": "Each ball is electrically distinct; material regions are checked separately."
+  },
+  "checks": [
+    {"metric": "size_x", "expected_mm": 1.36, "tolerance_mm": 0.01, "evidence": "YFF0009 body E limits, midpoint"},
+    {"metric": "size_y", "expected_mm": 1.36, "tolerance_mm": 0.01, "evidence": "YFF0009 body D limits, midpoint"},
+    {"metric": "min_z", "expected_mm": 0.0, "tolerance_mm": 0.01, "evidence": "PCB seating plane"},
+    {"metric": "max_z", "expected_mm": 0.625, "tolerance_mm": 0.01, "evidence": "YFF0009 maximum package height envelope"}
+  ],
+  "assumptions": [
+    "The package is a rectangular dark molded body. Cosmetic marking and die detail are omitted.",
+    "Balls are spherical with 0.25 mm diameter and 0.25 mm height, midrange of the documented limits.",
+    "The molded body begins at z=0.21 mm, overlapping each ball by 0.04 mm; body seating geometry is not independently dimensioned.",
+    "The model represents the manufacturer's 0.4 mm ball pitch. The current BPSU U1 footprint has 0.5 mm pitch and is not placement compatible."
+  ]
+}

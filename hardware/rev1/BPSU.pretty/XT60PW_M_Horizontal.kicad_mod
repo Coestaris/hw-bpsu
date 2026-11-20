@@ -1,0 +1,177 @@
+(footprint "XT60PW_M_Horizontal"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "AMASS XT60PW-M horizontal, PW contacts only; original connector origin and mounting features retained")
+	(property "Reference" "REF**"
+		(at -6 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "1a5bbd69-87d2-4cee-b987-241ac1afecd3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "XT60PW_M_Horizontal"
+		(at 3.6 6.5 0)
+		(layer "F.Fab")
+		(uuid "09195bd8-24ae-45f5-b649-3ec5b126653e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "16049ee9-1e06-477b-bba2-c27cd3fb7da7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f8f2871b-101b-40ae-ba69-7d7edb40cad7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.5 0)
+		(end 0.5 0)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "21f6fb26-00c4-4bdd-ab60-244aa5136a33")
+	)
+	(fp_line
+		(start 0 -0.5)
+		(end 0 0.5)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "19e424b8-2075-48c2-91c6-93a8b81ff07f")
+	)
+	(fp_line
+		(start 6.7 0)
+		(end 7.7 0)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "27863931-64ae-4593-ad40-de80036d0276")
+	)
+	(fp_line
+		(start -4.2 -20)
+		(end -4.2 -5.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "bd7fe9eb-7399-4c76-ba4c-aa5b6a43b877")
+	)
+	(fp_line
+		(start -4.2 -20)
+		(end 11.4 -20)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "0844976a-0439-4d2b-8696-168d5e589c37")
+	)
+	(fp_line
+		(start -4.2 -5.75)
+		(end 11.4 -5.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "2c9408d6-5490-49b9-adbf-f652a7b7cacc")
+	)
+	(fp_line
+		(start -4.2 4.05)
+		(end 11.4 4.05)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "9ec8b2b2-0c00-4375-9809-8ff5c50816c5")
+	)
+	(fp_line
+		(start 11.4 -20)
+		(end 11.4 -5.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "d628a310-9941-4701-9ed1-0896e4b2c651")
+	)
+	(pad "" np_thru_hole rect
+		(at -3.15 -9.6)
+		(size 0.9 2)
+		(drill oval 0.6 1.7)
+		(layers "*.Cu" "*.Mask")
+		(uuid "85f78e23-b72d-4754-a256-e1048071eaf3")
+	)
+	(pad "" np_thru_hole rect
+		(at 10.35 -9.6)
+		(size 0.9 2)
+		(drill oval 0.6 1.7)
+		(layers "*.Cu" "*.Mask")
+		(uuid "9285440d-69b8-4b43-bcb5-488f896d3a45")
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 -3.6)
+		(size 4.1 4.1)
+		(drill 2.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.2)
+		(uuid "c07e65d3-edaa-404e-888e-d9320ad12b31")
+	)
+	(pad "2" thru_hole circle
+		(at 7.2 -3.6)
+		(size 4.1 4.1)
+		(drill 2.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "21a67f05-3b03-4cb6-b26a-12c286210506")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../../assets/Connector_AMASS/AMASS_XT60PW-M_1x02_P7.20mm_Horizontal_Mirrored.stpz"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

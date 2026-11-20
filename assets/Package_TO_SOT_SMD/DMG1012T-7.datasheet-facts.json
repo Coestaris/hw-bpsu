@@ -1,0 +1,987 @@
+{
+  "categories": [
+    "mosfet"
+  ],
+  "description": "N-channel enhancement MOSFET; commercial -7 tape-and-reel variant.",
+  "document": {
+    "document_number": "DS31783",
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 1,
+          "section": "Ordering Information"
+        }
+      ],
+      "family_members": [
+        "DMG1012T-7"
+      ],
+      "package_variant": "SOT523",
+      "requested_mpn": "DMG1012T-7",
+      "status": "exact"
+    },
+    "manufacturer": "Diodes Incorporated",
+    "pages": 7,
+    "path": "DMG1012T-7.pdf",
+    "revision": "DS31783 Rev. 8-2",
+    "sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40"
+  },
+  "extracted_at": "2026-10-24T20:41:58.244935+00:00",
+  "extractor_version": "manual-review-1",
+  "family": "DMG1012T",
+  "manufacturer": "Diodes Incorporated",
+  "missing": [
+    "Manufacturer top-view drawing identifies G, S and D lead positions but does not print physical pin numbers.",
+    "No guaranteed high-temperature off-state leakage maximum is published.",
+    "No avalanche energy, repetitive avalanche or full safe-operating-area rating is published.",
+    "No body-diode reverse-recovery specification is published.",
+    "No continuous gate-source transient allowance beyond absolute maximum; ESD diode is explicitly not a continuous clamp.",
+    "No exact vendor simulation-model pin mapping is stated."
+  ],
+  "mpn": "DMG1012T-7",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "DMG1012T-7"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 6,
+          "section": "Package Outline Dimensions"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "SOT523",
+      "package_body": {
+        "height_mm": 0.8,
+        "length_mm": 1.6,
+        "width_mm": 1.6
+      },
+      "pin_count": 3,
+      "pitch_mm": 0.5,
+      "recommended_land_pattern": {
+        "dimensions": {
+          "C_mm": 1.29,
+          "X1_mm": 0.7,
+          "X_mm": 0.4,
+          "Y1_mm": 1.8,
+          "Y_mm": 0.51
+        },
+        "evidence": [
+          {
+            "confidence": "high",
+            "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+            "method": "table",
+            "page": 6,
+            "section": "Suggested Pad Layout"
+          }
+        ],
+        "page": 6
+      }
+    }
+  ],
+  "pins": [],
+  "quality": {
+    "base_specs": 85,
+    "category_specs": 80,
+    "evidence": 90,
+    "identity": 100,
+    "overall": 80,
+    "pinout": 55
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 2,
+          "section": "Maximum Ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 20,
+      "name": "drain_source_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 2,
+          "section": "Maximum Ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 6,
+      "name": "gate_source_voltage_magnitude",
+      "unit": "V"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 2,
+          "section": "Maximum Ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 3,
+      "name": "pulsed_drain_current",
+      "unit": "A"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "Ta",
+          "unit": "degC",
+          "value": 25
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 2,
+          "section": "Maximum Ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.63,
+      "name": "continuous_drain_current",
+      "unit": "A"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "Ta",
+          "unit": "degC",
+          "value": 85
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 2,
+          "section": "Maximum Ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.45,
+      "name": "continuous_drain_current",
+      "unit": "A"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "Ta",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "board",
+          "unit": null,
+          "value": "FR-4 minimum recommended pad"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 2,
+          "section": "Thermal Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.28,
+      "name": "power_dissipation",
+      "unit": "W"
+    },
+    {
+      "classification": "thermal_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "board",
+          "unit": null,
+          "value": "FR-4 minimum recommended pad"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 2,
+          "section": "Thermal Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "junction_ambient_thermal_resistance",
+      "typ": 452,
+      "unit": "degC/W"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 2,
+          "section": "Thermal Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 150,
+      "min": -55,
+      "name": "junction_temperature",
+      "unit": "degC"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "Vgs",
+          "unit": "V",
+          "value": 0
+        },
+        {
+          "operator": "=",
+          "parameter": "Id",
+          "unit": "uA",
+          "value": 250
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 2,
+          "section": "OFF CHARACTERISTICS"
+        }
+      ],
+      "fact_kind": "fact",
+      "min": 20,
+      "name": "drain_source_breakdown_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "Vds",
+          "unit": "V",
+          "value": 20
+        },
+        {
+          "operator": "=",
+          "parameter": "Vgs",
+          "unit": "V",
+          "value": 0
+        },
+        {
+          "operator": "=",
+          "parameter": "Tj",
+          "unit": "degC",
+          "value": 25
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 2,
+          "section": "OFF CHARACTERISTICS"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 100,
+      "name": "off_state_drain_current",
+      "unit": "nA"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "Vgs magnitude",
+          "unit": "V",
+          "value": 4.5
+        },
+        {
+          "operator": "=",
+          "parameter": "Vds",
+          "unit": "V",
+          "value": 0
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 2,
+          "section": "OFF CHARACTERISTICS"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1,
+      "name": "gate_leakage_magnitude",
+      "unit": "uA"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "Vds",
+          "unit": null,
+          "value": "Vgs"
+        },
+        {
+          "operator": "=",
+          "parameter": "Id",
+          "unit": "uA",
+          "value": 250
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 2,
+          "section": "ON CHARACTERISTICS"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1,
+      "min": 0.5,
+      "name": "gate_threshold_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "Vgs",
+          "unit": "V",
+          "value": 4.5
+        },
+        {
+          "operator": "=",
+          "parameter": "Id",
+          "unit": "mA",
+          "value": 600
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 2,
+          "section": "ON CHARACTERISTICS"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.4,
+      "name": "on_resistance",
+      "typ": 0.3,
+      "unit": "ohm"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "Vgs",
+          "unit": "V",
+          "value": 2.5
+        },
+        {
+          "operator": "=",
+          "parameter": "Id",
+          "unit": "mA",
+          "value": 500
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 2,
+          "section": "ON CHARACTERISTICS"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.5,
+      "name": "on_resistance",
+      "typ": 0.4,
+      "unit": "ohm"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "Vgs",
+          "unit": "V",
+          "value": 1.8
+        },
+        {
+          "operator": "=",
+          "parameter": "Id",
+          "unit": "mA",
+          "value": 350
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 2,
+          "section": "ON CHARACTERISTICS"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.7,
+      "name": "on_resistance",
+      "typ": 0.5,
+      "unit": "ohm"
+    },
+    {
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "Vds",
+          "unit": "V",
+          "value": 10
+        },
+        {
+          "operator": "=",
+          "parameter": "Id",
+          "unit": "mA",
+          "value": 400
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 2,
+          "section": "ON CHARACTERISTICS"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "forward_transfer_admittance",
+      "typ": 1.4,
+      "unit": "S"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "Vgs",
+          "unit": "V",
+          "value": 0
+        },
+        {
+          "operator": "=",
+          "parameter": "Is",
+          "unit": "mA",
+          "value": 150
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 2,
+          "section": "ON CHARACTERISTICS"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1.2,
+      "name": "body_diode_forward_voltage",
+      "typ": 0.7,
+      "unit": "V"
+    },
+    {
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "Vds",
+          "unit": "V",
+          "value": 16
+        },
+        {
+          "operator": "=",
+          "parameter": "Vgs",
+          "unit": "V",
+          "value": 0
+        },
+        {
+          "operator": "=",
+          "parameter": "frequency",
+          "unit": "MHz",
+          "value": 1
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 2,
+          "section": "DYNAMIC CHARACTERISTICS"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "input_capacitance",
+      "typ": 60.67,
+      "unit": "pF"
+    },
+    {
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "Vds",
+          "unit": "V",
+          "value": 16
+        },
+        {
+          "operator": "=",
+          "parameter": "Vgs",
+          "unit": "V",
+          "value": 0
+        },
+        {
+          "operator": "=",
+          "parameter": "frequency",
+          "unit": "MHz",
+          "value": 1
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 2,
+          "section": "DYNAMIC CHARACTERISTICS"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "output_capacitance",
+      "typ": 9.68,
+      "unit": "pF"
+    },
+    {
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "Vds",
+          "unit": "V",
+          "value": 16
+        },
+        {
+          "operator": "=",
+          "parameter": "Vgs",
+          "unit": "V",
+          "value": 0
+        },
+        {
+          "operator": "=",
+          "parameter": "frequency",
+          "unit": "MHz",
+          "value": 1
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 2,
+          "section": "DYNAMIC CHARACTERISTICS"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "reverse_transfer_capacitance",
+      "typ": 5.37,
+      "unit": "pF"
+    },
+    {
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "Vgs",
+          "unit": "V",
+          "value": 4.5
+        },
+        {
+          "operator": "=",
+          "parameter": "Vds",
+          "unit": "V",
+          "value": 10
+        },
+        {
+          "operator": "=",
+          "parameter": "Id",
+          "unit": "mA",
+          "value": 250
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 2,
+          "section": "DYNAMIC CHARACTERISTICS"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "total_gate_charge",
+      "typ": 736.6,
+      "unit": "pC"
+    },
+    {
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "Vgs",
+          "unit": "V",
+          "value": 4.5
+        },
+        {
+          "operator": "=",
+          "parameter": "Vds",
+          "unit": "V",
+          "value": 10
+        },
+        {
+          "operator": "=",
+          "parameter": "Id",
+          "unit": "mA",
+          "value": 250
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 2,
+          "section": "DYNAMIC CHARACTERISTICS"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "gate_source_charge",
+      "typ": 93.6,
+      "unit": "pC"
+    },
+    {
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "Vgs",
+          "unit": "V",
+          "value": 4.5
+        },
+        {
+          "operator": "=",
+          "parameter": "Vds",
+          "unit": "V",
+          "value": 10
+        },
+        {
+          "operator": "=",
+          "parameter": "Id",
+          "unit": "mA",
+          "value": 250
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 2,
+          "section": "DYNAMIC CHARACTERISTICS"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "gate_drain_charge",
+      "typ": 116.6,
+      "unit": "pC"
+    },
+    {
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "Vdd",
+          "unit": "V",
+          "value": 10
+        },
+        {
+          "operator": "=",
+          "parameter": "Vgs",
+          "unit": "V",
+          "value": 4.5
+        },
+        {
+          "operator": "=",
+          "parameter": "Rg",
+          "unit": "ohm",
+          "value": 10
+        },
+        {
+          "operator": "=",
+          "parameter": "Rl",
+          "unit": "ohm",
+          "value": 47
+        },
+        {
+          "operator": "=",
+          "parameter": "Id",
+          "unit": "mA",
+          "value": 200
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 2,
+          "section": "DYNAMIC CHARACTERISTICS"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "turn_on_delay",
+      "typ": 5.1,
+      "unit": "ns"
+    },
+    {
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "Vdd",
+          "unit": "V",
+          "value": 10
+        },
+        {
+          "operator": "=",
+          "parameter": "Vgs",
+          "unit": "V",
+          "value": 4.5
+        },
+        {
+          "operator": "=",
+          "parameter": "Rg",
+          "unit": "ohm",
+          "value": 10
+        },
+        {
+          "operator": "=",
+          "parameter": "Rl",
+          "unit": "ohm",
+          "value": 47
+        },
+        {
+          "operator": "=",
+          "parameter": "Id",
+          "unit": "mA",
+          "value": 200
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 2,
+          "section": "DYNAMIC CHARACTERISTICS"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "rise_time",
+      "typ": 7.4,
+      "unit": "ns"
+    },
+    {
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "Vdd",
+          "unit": "V",
+          "value": 10
+        },
+        {
+          "operator": "=",
+          "parameter": "Vgs",
+          "unit": "V",
+          "value": 4.5
+        },
+        {
+          "operator": "=",
+          "parameter": "Rg",
+          "unit": "ohm",
+          "value": 10
+        },
+        {
+          "operator": "=",
+          "parameter": "Rl",
+          "unit": "ohm",
+          "value": 47
+        },
+        {
+          "operator": "=",
+          "parameter": "Id",
+          "unit": "mA",
+          "value": 200
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 2,
+          "section": "DYNAMIC CHARACTERISTICS"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "turn_off_delay",
+      "typ": 26.7,
+      "unit": "ns"
+    },
+    {
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "Vdd",
+          "unit": "V",
+          "value": 10
+        },
+        {
+          "operator": "=",
+          "parameter": "Vgs",
+          "unit": "V",
+          "value": 4.5
+        },
+        {
+          "operator": "=",
+          "parameter": "Rg",
+          "unit": "ohm",
+          "value": 10
+        },
+        {
+          "operator": "=",
+          "parameter": "Rl",
+          "unit": "ohm",
+          "value": 47
+        },
+        {
+          "operator": "=",
+          "parameter": "Id",
+          "unit": "mA",
+          "value": 200
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+          "method": "table",
+          "page": 2,
+          "section": "DYNAMIC CHARACTERISTICS"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "fall_time",
+      "typ": 12.3,
+      "unit": "ns"
+    }
+  ]
+}

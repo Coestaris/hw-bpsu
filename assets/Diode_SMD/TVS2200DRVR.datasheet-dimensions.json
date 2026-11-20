@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "source": {
+    "path": "TVS2200DRVR.pdf",
+    "page": "18-19, DRV0006A package outline and land pattern",
+    "manufacturer": "Texas Instruments",
+    "part_number": "TVS2200DRVR",
+    "sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+    "units": "mm"
+  },
+  "coordinate_system": {
+    "origin": "package and exposed-pad center",
+    "x": "right in package bottom view",
+    "y": "up in package bottom view",
+    "z": "positive above PCB seating plane"
+  },
+  "bounding_boxes_mm": {
+    "documented_body": {"size": {"x": 2.0, "y": 2.0, "z": 0.75}, "tolerance": {"x": 0.1, "y": 0.1, "z": 0.05}},
+    "documented_ep": {"size": {"x": 1.0, "y": 1.6}, "tolerance": {"x": 0.1, "y": 0.1}}
+  },
+  "projections_mm": {
+    "top": {"axes": ["x", "y"], "bounds": [-1.0, -1.0, 1.0, 1.0]},
+    "front": {"axes": ["x", "z"], "bounds": [-1.0, 0.0, 1.0, 0.75]},
+    "side": {"axes": ["y", "z"], "bounds": [-1.0, 0.0, 1.0, 0.75]}
+  },
+  "connectivity_contract": {"housing": 1, "terminals": 7},
+  "checks": [
+    {"metric": "size_x", "expected_mm": 2.0, "tolerance_mm": 0.03, "evidence": "page 18 nominal width"},
+    {"metric": "size_y", "expected_mm": 2.0, "tolerance_mm": 0.03, "evidence": "page 18 nominal length"},
+    {"metric": "max_z", "expected_mm": 0.75, "tolerance_mm": 0.03, "evidence": "page 18 0.7-0.8 mm body height"},
+    {"metric": "min_z", "expected_mm": 0.0, "tolerance_mm": 0.02, "evidence": "page 18 seating plane"}
+  ],
+  "assumptions": [
+    "0.05 mm contact thickness and rectangular contact ends are visual approximations.",
+    "Package marking is omitted."
+  ]
+}

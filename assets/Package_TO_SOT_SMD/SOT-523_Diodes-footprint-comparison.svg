@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="5.6mm"
+ viewBox="-2.8 -2.8 5.6 5.6">
+ <g><path d=" M 0.399994,0.109985 L 0.799988,0.109985 L 0.799988,-0.109985 L 0.399994,-0.109985 L 0.399994,-0.799988 L -0.399994,-0.799988  L -0.399994,-0.609985 L -0.799988,-0.609985 L -0.799988,-0.389999 L -0.399994,-0.389999 L -0.399994,0.389999 L -0.799988,0.389999  L -0.799988,0.609985 L -0.399994,0.609985 L -0.399994,0.799988 L 0.399994,0.799988 z " fill="#6b321d" fill-opacity="0.38" stroke="#3a170d" stroke-width="0.12"/></g>
+ <rect x="-0.8" y="-0.8" width="1.6" height="1.6"
+  fill="none" stroke="#d22" stroke-width="0.14" stroke-dasharray="0.45 0.3"/>
+ <g><rect x="-0.899999" y="-0.7" width="0.51" height="0.4" fill="#d4a72c" fill-opacity="0.48" stroke="#9a7000" stroke-width="0.12"/><rect x="-0.899999" y="0.3" width="0.51" height="0.4" fill="#d4a72c" fill-opacity="0.48" stroke="#9a7000" stroke-width="0.12"/><rect x="0.39" y="-0.2" width="0.51" height="0.4" fill="#d4a72c" fill-opacity="0.48" stroke="#9a7000" stroke-width="0.12"/></g>
+ <g font-family="sans-serif" font-size="0.65" fill="#222">
+  <text x="-2.5" y="-1.9999999999999998">datasheet envelope 1.6 × 1.6 mm</text>
+  <text x="-2.5" y="-1.1999999999999997">brown: model; gold: footprint pads; blue: holes; red: datasheet</text>
+ </g>
+</svg>

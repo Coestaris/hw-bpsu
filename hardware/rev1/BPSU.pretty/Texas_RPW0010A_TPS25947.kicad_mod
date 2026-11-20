@@ -1,0 +1,403 @@
+(footprint
+	"Texas_RPW0010A_TPS25947"
+	(version 20241229)
+	(generator "pcbnew")
+	(layer "F.Cu")
+	(descr "TI RPW0010A 2x2 mm VQFN-HR-10; datasheet Rev C land pattern page 73 and stencil page 74")
+	(attr smd)
+	(property
+		"Reference"
+		"REF**"
+		(at 0 -3 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property
+		"Value"
+		"Texas_RPW0010A_TPS25947"
+		(at 0 3 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -1 -0.7)
+		(end -0.7 -1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start -0.7 -1)
+		(end 1 -1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start 1 -1)
+		(end 1 1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start 1 1)
+		(end -1 1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start -1 1)
+		(end -1 -0.7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start -1.45 -1.45)
+		(end 1.45 -1.45)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 1.45 -1.45)
+		(end 1.45 1.45)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 1.45 1.45)
+		(end -1.45 1.45)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start -1.45 1.45)
+		(end -1.45 -1.45)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_rect
+		(start -1.19 -0.825)
+		(end -0.6 -0.55)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill solid)
+		(layer "F.Paste")
+	)
+	(fp_rect
+		(start -1.19 0.55)
+		(end -0.6 0.825)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill solid)
+		(layer "F.Paste")
+	)
+	(fp_rect
+		(start 0.6 -0.825)
+		(end 1.19 -0.55)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill solid)
+		(layer "F.Paste")
+	)
+	(fp_rect
+		(start 0.6 0.55)
+		(end 1.19 0.825)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill solid)
+		(layer "F.Paste")
+	)
+	(fp_rect
+		(start -0.83 -1.19)
+		(end -0.6 -0.825)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill solid)
+		(layer "F.Paste")
+	)
+	(fp_rect
+		(start -0.83 0.825)
+		(end -0.6 1.19)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill solid)
+		(layer "F.Paste")
+	)
+	(fp_rect
+		(start 0.6 -1.19)
+		(end 0.83 -0.825)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill solid)
+		(layer "F.Paste")
+	)
+	(fp_rect
+		(start 0.6 0.825)
+		(end 0.83 1.19)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill solid)
+		(layer "F.Paste")
+	)
+	(fp_rect
+		(start -0.39 -1.16)
+		(end -0.11 -0.1)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill solid)
+		(layer "F.Paste")
+	)
+	(fp_rect
+		(start -0.39 0.1)
+		(end -0.11 1.16)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill solid)
+		(layer "F.Paste")
+	)
+	(fp_rect
+		(start 0.11 -1.16)
+		(end 0.39 -0.1)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill solid)
+		(layer "F.Paste")
+	)
+	(fp_rect
+		(start 0.11 0.1)
+		(end 0.39 1.16)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill solid)
+		(layer "F.Paste")
+	)
+	(pad
+		"1"
+		smd
+		custom
+		(at -0.9 -0.7)
+		(size 0.1 0.1)
+		(layers "F.Cu" "F.Mask")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.3 -0.15)
+					(xy 0.05 -0.15)
+					(xy 0.05 -0.5)
+					(xy 0.3 -0.5)
+					(xy 0.3 0.15)
+					(xy -0.3 0.15)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad
+		"2"
+		smd
+		roundrect
+		(at -0.9 -0.225)
+		(size 0.6 0.25)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"3"
+		smd
+		roundrect
+		(at -0.9 0.225)
+		(size 0.6 0.25)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"4"
+		smd
+		custom
+		(at -0.9 0.7)
+		(size 0.1 0.1)
+		(layers "F.Cu" "F.Mask")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.3 -0.15)
+					(xy 0.3 -0.15)
+					(xy 0.3 0.5)
+					(xy 0.05 0.5)
+					(xy 0.05 0.15)
+					(xy -0.3 0.15)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad
+		"5"
+		smd
+		roundrect
+		(at -0.25 0)
+		(size 0.3 2.4)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"6"
+		smd
+		roundrect
+		(at 0.25 0)
+		(size 0.3 2.4)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"7"
+		smd
+		custom
+		(at 0.9 0.7)
+		(size 0.1 0.1)
+		(layers "F.Cu" "F.Mask")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.3 0.15)
+					(xy -0.05 0.15)
+					(xy -0.05 0.5)
+					(xy -0.3 0.5)
+					(xy -0.3 -0.15)
+					(xy 0.3 -0.15)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad
+		"8"
+		smd
+		roundrect
+		(at 0.9 0.225)
+		(size 0.6 0.25)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"9"
+		smd
+		roundrect
+		(at 0.9 -0.225)
+		(size 0.6 0.25)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"10"
+		smd
+		custom
+		(at 0.9 -0.7)
+		(size 0.1 0.1)
+		(layers "F.Cu" "F.Mask")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.3 0.15)
+					(xy -0.3 0.15)
+					(xy -0.3 -0.5)
+					(xy -0.05 -0.5)
+					(xy -0.05 -0.15)
+					(xy 0.3 -0.15)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+
+	(model
+		"${KIPRJMOD}/../../assets/Package_DFN_QFN/RPW0010A.stpz"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	))

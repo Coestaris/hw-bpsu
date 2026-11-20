@@ -1,0 +1,197 @@
+(footprint
+	"Texas_YFF0009_DSBGA-9_1.36x1.36mm_P0.4mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(layer "F.Cu")
+	(descr "TI YFF0009 DSBGA-9, 1.33-1.39 mm body, 0.4 mm ball pitch, 0.23 mm example land diameter; TPD2S300YFFR datasheet package outline and land pattern")
+	(attr smd)
+	(property
+		"Reference"
+		"REF**"
+		(at 0 -3 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property
+		"Value"
+		"Texas_YFF0009_DSBGA-9_1.36x1.36mm_P0.4mm"
+		(at 0 3 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -0.48 -0.68)
+		(end 0.68 -0.68)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start 0.68 -0.68)
+		(end 0.68 0.68)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start 0.68 0.68)
+		(end -0.68 0.68)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start -0.68 0.68)
+		(end -0.68 -0.48)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start -0.68 -0.48)
+		(end -0.48 -0.68)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start -0.9 -0.9)
+		(end 0.9 -0.9)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 0.9 -0.9)
+		(end 0.9 0.9)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 0.9 0.9)
+		(end -0.9 0.9)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start -0.9 0.9)
+		(end -0.9 -0.9)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+	)
+	(pad
+		"A1"
+		smd
+		circle
+		(at -0.4 -0.4)
+		(size 0.23 0.23)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"A2"
+		smd
+		circle
+		(at 0 -0.4)
+		(size 0.23 0.23)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"A3"
+		smd
+		circle
+		(at 0.4 -0.4)
+		(size 0.23 0.23)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"B1"
+		smd
+		circle
+		(at -0.4 0)
+		(size 0.23 0.23)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"B2"
+		smd
+		circle
+		(at 0 0)
+		(size 0.23 0.23)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"B3"
+		smd
+		circle
+		(at 0.4 0)
+		(size 0.23 0.23)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"C1"
+		smd
+		circle
+		(at -0.4 0.4)
+		(size 0.23 0.23)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"C2"
+		smd
+		circle
+		(at 0 0.4)
+		(size 0.23 0.23)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"C3"
+		smd
+		circle
+		(at 0.4 0.4)
+		(size 0.23 0.23)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+
+	(model
+		"${KIPRJMOD}/../../assets/Surge_Protection_Devices_SPDs/TPD2S300YFFR.stpz"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	))

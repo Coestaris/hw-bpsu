@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "source": {
+    "path": "DFN3x3A_8L_EP1_P.package.pdf",
+    "page": "1, PO-00047 rev I package outline and recommended land pattern",
+    "manufacturer": "Alpha and Omega Semiconductor",
+    "part_number": "AONR66406 / DFN3x3A_8L_EP1_P",
+    "sha256": "221c5d11af8ebfacef185ef2c498a3d2681cab856afbff2dd144fa5ccb41fde2",
+    "units": "mm"
+  },
+  "coordinate_system": {
+    "origin": "package body center",
+    "x": "source pads 1-4 increase left to right",
+    "y": "positive toward source and gate pads 1-4",
+    "z": "positive above PCB seating plane"
+  },
+  "bounding_boxes_mm": {
+    "documented_body": {"size": {"x": 3.0, "y": 3.0, "z": 0.8}, "tolerance": {"x": 0.1, "y": 0.1, "z": 0.1}},
+    "terminal_inclusive_model": {"size": {"x": 3.3, "y": 3.3, "z": 0.8}, "note": "Based on package protrusions and footprint terminal centers"}
+  },
+  "projections_mm": {
+    "top": {"axes": ["x", "y"], "bounds": [-1.65, -1.65, 1.65, 1.65]},
+    "front": {"axes": ["x", "z"], "bounds": [-1.65, 0.0, 1.65, 0.8]},
+    "side": {"axes": ["y", "z"], "bounds": [-1.65, 0.0, 1.65, 0.8]}
+  },
+  "connectivity_contract": {"housing": 1, "terminals": 9},
+  "checks": [
+    {"metric": "size_x", "expected_mm": 3.3, "tolerance_mm": 0.03, "evidence": "modeled exposed-pad side tabs and page-1 E1 maximum"},
+    {"metric": "size_y", "expected_mm": 3.3, "tolerance_mm": 0.03, "evidence": "terminal-inclusive land positions"},
+    {"metric": "max_z", "expected_mm": 0.8, "tolerance_mm": 0.03, "evidence": "page-1 A nominal"},
+    {"metric": "min_z", "expected_mm": 0.0, "tolerance_mm": 0.02, "evidence": "page-1 seating plane"}
+  ],
+  "assumptions": [
+    "0.05 mm metal thickness and rectangular terminal ends are visual approximations.",
+    "Exposed drain pad side tabs are simplified to rectangles."
+  ]
+}

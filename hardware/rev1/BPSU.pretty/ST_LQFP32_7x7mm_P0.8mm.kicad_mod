@@ -1,0 +1,413 @@
+(footprint
+	"ST_LQFP32_7x7mm_P0.8mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(layer "F.Cu")
+	(descr "ST LQFP-32 7x7 mm, 0.8 mm pitch; datasheet footprint example Figure 40")
+	(attr smd)
+	(property
+		"Reference"
+		"REF**"
+		(at 0 -3 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property
+		"Value"
+		"ST_LQFP32_7x7mm_P0.8mm"
+		(at 0 3 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -3.5 -2.8)
+		(end -2.8 -3.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start -2.8 -3.5)
+		(end 3.5 -3.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start 3.5 -3.5)
+		(end 3.5 3.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start 3.5 3.5)
+		(end -3.5 3.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start -3.5 3.5)
+		(end -3.5 -2.8)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start -5.2 -5.2)
+		(end 5.2 -5.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 5.2 -5.2)
+		(end 5.2 5.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 5.2 5.2)
+		(end -5.2 5.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start -5.2 5.2)
+		(end -5.2 -5.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+	)
+	(pad
+		"1"
+		smd
+		roundrect
+		(at -4.3 -2.8)
+		(size 1.2 0.45)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"2"
+		smd
+		roundrect
+		(at -4.3 -1.9999999999999998)
+		(size 1.2 0.45)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"3"
+		smd
+		roundrect
+		(at -4.3 -1.1999999999999997)
+		(size 1.2 0.45)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"4"
+		smd
+		roundrect
+		(at -4.3 -0.39999999999999947)
+		(size 1.2 0.45)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"5"
+		smd
+		roundrect
+		(at -4.3 0.40000000000000036)
+		(size 1.2 0.45)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"6"
+		smd
+		roundrect
+		(at -4.3 1.2000000000000002)
+		(size 1.2 0.45)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"7"
+		smd
+		roundrect
+		(at -4.3 2.000000000000001)
+		(size 1.2 0.45)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"8"
+		smd
+		roundrect
+		(at -4.3 2.8000000000000007)
+		(size 1.2 0.45)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"9"
+		smd
+		roundrect
+		(at -2.8 4.3)
+		(size 0.45 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"10"
+		smd
+		roundrect
+		(at -1.9999999999999998 4.3)
+		(size 0.45 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"11"
+		smd
+		roundrect
+		(at -1.1999999999999997 4.3)
+		(size 0.45 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"12"
+		smd
+		roundrect
+		(at -0.39999999999999947 4.3)
+		(size 0.45 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"13"
+		smd
+		roundrect
+		(at 0.40000000000000036 4.3)
+		(size 0.45 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"14"
+		smd
+		roundrect
+		(at 1.2000000000000002 4.3)
+		(size 0.45 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"15"
+		smd
+		roundrect
+		(at 2.000000000000001 4.3)
+		(size 0.45 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"16"
+		smd
+		roundrect
+		(at 2.8000000000000007 4.3)
+		(size 0.45 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"17"
+		smd
+		roundrect
+		(at 4.3 2.8)
+		(size 1.2 0.45)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"18"
+		smd
+		roundrect
+		(at 4.3 1.9999999999999998)
+		(size 1.2 0.45)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"19"
+		smd
+		roundrect
+		(at 4.3 1.1999999999999997)
+		(size 1.2 0.45)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"20"
+		smd
+		roundrect
+		(at 4.3 0.39999999999999947)
+		(size 1.2 0.45)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"21"
+		smd
+		roundrect
+		(at 4.3 -0.40000000000000036)
+		(size 1.2 0.45)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"22"
+		smd
+		roundrect
+		(at 4.3 -1.2000000000000002)
+		(size 1.2 0.45)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"23"
+		smd
+		roundrect
+		(at 4.3 -2.000000000000001)
+		(size 1.2 0.45)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"24"
+		smd
+		roundrect
+		(at 4.3 -2.8000000000000007)
+		(size 1.2 0.45)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"25"
+		smd
+		roundrect
+		(at 2.8 -4.3)
+		(size 0.45 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"26"
+		smd
+		roundrect
+		(at 1.9999999999999998 -4.3)
+		(size 0.45 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"27"
+		smd
+		roundrect
+		(at 1.1999999999999997 -4.3)
+		(size 0.45 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"28"
+		smd
+		roundrect
+		(at 0.39999999999999947 -4.3)
+		(size 0.45 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"29"
+		smd
+		roundrect
+		(at -0.40000000000000036 -4.3)
+		(size 0.45 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"30"
+		smd
+		roundrect
+		(at -1.2000000000000002 -4.3)
+		(size 0.45 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"31"
+		smd
+		roundrect
+		(at -2.000000000000001 -4.3)
+		(size 0.45 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"32"
+		smd
+		roundrect
+		(at -2.8000000000000007 -4.3)
+		(size 0.45 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+
+	(model
+		"${KIPRJMOD}/../../assets/Package_QFP_SMD/LQFP-32_7x7mm_P0.8mm.stpz"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	))

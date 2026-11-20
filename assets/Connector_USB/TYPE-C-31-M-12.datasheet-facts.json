@@ -1,0 +1,453 @@
+{
+  "application_notes": [
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e",
+          "method": "prose",
+          "page": 1,
+          "section": "Drawing and recommended PCB layout"
+        }
+      ],
+      "text": "Drawing is exact TYPE-C-31-M-12, not TYPE-C-31-M-12C. Four shell legs are mechanical/shield contacts and are not assigned contact numbers; two locator posts are not electrical contacts. Pad pitch and shell/locator geometry must be checked against recommended PCB view."
+    }
+  ],
+  "categories": [
+    "connector"
+  ],
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e",
+          "method": "prose",
+          "page": 1,
+          "section": "Identity and ordering information"
+        }
+      ],
+      "family_members": [
+        "TYPE-C-31-M-12"
+      ],
+      "requested_mpn": "TYPE-C-31-M-12",
+      "status": "exact"
+    },
+    "manufacturer": "HRO Electronics",
+    "pages": 1,
+    "path": "TYPE-C-31-M-12.pdf",
+    "sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e"
+  },
+  "extracted_at": "2026-11-18T14:35:50.208017+00:00",
+  "extractor_version": "manual-datasheet-review-2026-11-18",
+  "manufacturer": "HRO Electronics",
+  "missing": [
+    "Manufacturer does not number the shield legs or locating posts; they are not additional signal contacts.",
+    "No USB-PD policy, complete assembled current derating, ESD immunity or signal integrity model is established by the mechanical connector drawing."
+  ],
+  "models": [],
+  "mpn": "TYPE-C-31-M-12",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "TYPE-C-31-M-12"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e",
+          "method": "table",
+          "page": 1,
+          "section": "Exact TYPE-C-31-M-12 drawing dated 2020-12-08"
+        }
+      ],
+      "manufacturer_name": "TYPE-C-31-M-12 16-contact receptacle",
+      "package_body": {
+        "height_mm": 3.26,
+        "length_mm": 8.94,
+        "width_mm": 7.35
+      },
+      "pin_count": 16,
+      "pitch_mm": 0.5
+    }
+  ],
+  "pins": [
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e",
+          "method": "table",
+          "page": 1,
+          "section": "Contact table"
+        }
+      ],
+      "name": "GND",
+      "numbers": [
+        "A1"
+      ],
+      "type": "ground"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e",
+          "method": "table",
+          "page": 1,
+          "section": "Contact table"
+        }
+      ],
+      "name": "GND",
+      "numbers": [
+        "B1"
+      ],
+      "type": "ground"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e",
+          "method": "table",
+          "page": 1,
+          "section": "Contact table"
+        }
+      ],
+      "name": "GND",
+      "numbers": [
+        "A12"
+      ],
+      "type": "ground"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e",
+          "method": "table",
+          "page": 1,
+          "section": "Contact table"
+        }
+      ],
+      "name": "GND",
+      "numbers": [
+        "B12"
+      ],
+      "type": "ground"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e",
+          "method": "table",
+          "page": 1,
+          "section": "Contact table"
+        }
+      ],
+      "name": "VBUS",
+      "numbers": [
+        "A4"
+      ],
+      "type": "power_in"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e",
+          "method": "table",
+          "page": 1,
+          "section": "Contact table"
+        }
+      ],
+      "name": "VBUS",
+      "numbers": [
+        "B4"
+      ],
+      "type": "power_in"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e",
+          "method": "table",
+          "page": 1,
+          "section": "Contact table"
+        }
+      ],
+      "name": "VBUS",
+      "numbers": [
+        "A9"
+      ],
+      "type": "power_in"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e",
+          "method": "table",
+          "page": 1,
+          "section": "Contact table"
+        }
+      ],
+      "name": "VBUS",
+      "numbers": [
+        "B9"
+      ],
+      "type": "power_in"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e",
+          "method": "table",
+          "page": 1,
+          "section": "Contact table"
+        }
+      ],
+      "name": "CC1",
+      "numbers": [
+        "A5"
+      ],
+      "type": "passive"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e",
+          "method": "table",
+          "page": 1,
+          "section": "Contact table"
+        }
+      ],
+      "name": "CC2",
+      "numbers": [
+        "B5"
+      ],
+      "type": "passive"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e",
+          "method": "table",
+          "page": 1,
+          "section": "Contact table"
+        }
+      ],
+      "name": "D+",
+      "numbers": [
+        "A6"
+      ],
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e",
+          "method": "table",
+          "page": 1,
+          "section": "Contact table"
+        }
+      ],
+      "name": "D+",
+      "numbers": [
+        "B6"
+      ],
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e",
+          "method": "table",
+          "page": 1,
+          "section": "Contact table"
+        }
+      ],
+      "name": "D-",
+      "numbers": [
+        "A7"
+      ],
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e",
+          "method": "table",
+          "page": 1,
+          "section": "Contact table"
+        }
+      ],
+      "name": "D-",
+      "numbers": [
+        "B7"
+      ],
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e",
+          "method": "table",
+          "page": 1,
+          "section": "Contact table"
+        }
+      ],
+      "name": "SBU1",
+      "numbers": [
+        "A8"
+      ],
+      "type": "passive"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e",
+          "method": "table",
+          "page": 1,
+          "section": "Contact table"
+        }
+      ],
+      "name": "SBU2",
+      "numbers": [
+        "B8"
+      ],
+      "type": "passive"
+    }
+  ],
+  "quality": {
+    "base_specs": 85,
+    "category_specs": 75,
+    "evidence": 95,
+    "identity": 90,
+    "overall": 80,
+    "pinout": 85
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e",
+          "method": "table",
+          "page": 1,
+          "section": "Electrical and mechanical specification"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 5,
+      "name": "rated_current",
+      "unit": "A"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e",
+          "method": "table",
+          "page": 1,
+          "section": "Electrical and mechanical specification"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 20,
+      "name": "rated_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e",
+          "method": "table",
+          "page": 1,
+          "section": "Electrical and mechanical specification"
+        }
+      ],
+      "fact_kind": "fact",
+      "min": 100,
+      "name": "insulation_resistance",
+      "unit": "Mohm"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e",
+          "method": "table",
+          "page": 1,
+          "section": "Electrical and mechanical specification"
+        }
+      ],
+      "fact_kind": "fact",
+      "min": 100,
+      "name": "dielectric_withstand",
+      "unit": "Vac"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e",
+          "method": "table",
+          "page": 1,
+          "section": "Electrical and mechanical specification"
+        }
+      ],
+      "fact_kind": "fact",
+      "min": 10000,
+      "name": "mating_life",
+      "unit": "cycles"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e",
+          "method": "table",
+          "page": 1,
+          "section": "Electrical and mechanical specification"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 80,
+      "min": -30,
+      "name": "ambient_temperature",
+      "unit": "degC"
+    }
+  ],
+  "status": "candidate"
+}

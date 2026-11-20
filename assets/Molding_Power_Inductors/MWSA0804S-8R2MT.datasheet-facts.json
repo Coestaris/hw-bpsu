@@ -1,0 +1,129 @@
+{
+  "categories": [
+    "inductor"
+  ],
+  "category_facts": {},
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a42edaeb8ac5719ed210e4e080217b8d555f8a028608ffa9208d0209b0385747",
+          "method": "table",
+          "page": 16,
+          "section": "Electrical Specifications"
+        }
+      ],
+      "family_members": [
+        "MWSA0804S-8R2MT"
+      ],
+      "package_variant": "MWSA0804S",
+      "requested_mpn": "MWSA0804S-8R2MT",
+      "status": "exact"
+    },
+    "manufacturer": "Sunlord",
+    "pages": 46,
+    "path": "MWSA0804S-8R2MT.pdf",
+    "sha256": "a42edaeb8ac5719ed210e4e080217b8d555f8a028608ffa9208d0209b0385747"
+  },
+  "extracted_at": "2026-10-27T20:13:00+00:00",
+  "extractor_version": "manual-2",
+  "family": "MWSA-S",
+  "manufacturer": "Sunlord",
+  "missing": [
+    "DC-bias effective capacitance and PCB placement are assessed separately where applicable."
+  ],
+  "mpn": "MWSA0804S-8R2MT",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "MWSA0804S-8R2MT"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a42edaeb8ac5719ed210e4e080217b8d555f8a028608ffa9208d0209b0385747",
+          "method": "table",
+          "page": 5,
+          "section": "Dimensions"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "MWSA0804S",
+      "package_body": {
+        "height_mm": 3.8,
+        "length_mm": 8.2,
+        "width_mm": 8.8
+      },
+      "pin_count": null,
+      "thermal_pad": false
+    }
+  ],
+  "pins": [],
+  "quality": {
+    "base_specs": 85,
+    "category_specs": 70,
+    "evidence": 90,
+    "identity": 95,
+    "overall": 85,
+    "pinout": 100
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a42edaeb8ac5719ed210e4e080217b8d555f8a028608ffa9208d0209b0385747",
+          "method": "table",
+          "page": 16,
+          "section": "Electrical Specifications"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "inductance",
+      "typ": 8.2e-06,
+      "unit": "H"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a42edaeb8ac5719ed210e4e080217b8d555f8a028608ffa9208d0209b0385747",
+          "method": "table",
+          "page": 16,
+          "section": "Electrical Specifications"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 7.7,
+      "name": "saturation_current",
+      "unit": "A"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a42edaeb8ac5719ed210e4e080217b8d555f8a028608ffa9208d0209b0385747",
+          "method": "table",
+          "page": 16,
+          "section": "Electrical Specifications"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 6,
+      "name": "rms_current",
+      "unit": "A"
+    }
+  ],
+  "status": "active"
+}

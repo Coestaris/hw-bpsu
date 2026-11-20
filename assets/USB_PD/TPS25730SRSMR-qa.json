@@ -1,0 +1,844 @@
+{
+  "schema_version": 1,
+  "source": {
+    "path": "TPS25730SRSMR.pdf",
+    "page": "68-69, RSM0032B package outline and land pattern",
+    "manufacturer": "Texas Instruments",
+    "part_number": "TPS25730SRSMR",
+    "sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+    "units": "mm"
+  },
+  "coordinate_system": {
+    "origin": "package center and exposed-pad center",
+    "x": "right in page-68 bottom view",
+    "y": "up in page-68 bottom view",
+    "z": "positive above PCB seating plane"
+  },
+  "datasheet_bounding_boxes_mm": {
+    "documented_body": {
+      "size": {
+        "x": 4.0,
+        "y": 4.0,
+        "z_max": 1.0
+      },
+      "tolerance": {
+        "x": 0.1,
+        "y": 0.1
+      }
+    },
+    "documented_ep": {
+      "size": {
+        "x": 2.8,
+        "y": 2.8
+      },
+      "tolerance": {
+        "x": 0.05,
+        "y": 0.05
+      }
+    }
+  },
+  "datasheet_projections_mm": {
+    "top": {
+      "axes": [
+        "x",
+        "y"
+      ],
+      "bounds": [
+        -2.0,
+        -2.0,
+        2.0,
+        2.0
+      ]
+    },
+    "front": {
+      "axes": [
+        "x",
+        "z"
+      ],
+      "bounds": [
+        -2.0,
+        0.0,
+        2.0,
+        0.95
+      ]
+    },
+    "side": {
+      "axes": [
+        "y",
+        "z"
+      ],
+      "bounds": [
+        -2.0,
+        0.0,
+        2.0,
+        0.95
+      ]
+    }
+  },
+  "model": {
+    "bbox_mm": {
+      "max": {
+        "x": 2.0,
+        "y": 2.0,
+        "z": 0.949999988079
+      },
+      "min": {
+        "x": -2.0,
+        "y": -2.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 4.0,
+        "y": 4.0,
+        "z": 0.949999988079
+      }
+    },
+    "solid_count": 101,
+    "valid": true,
+    "step_color_count": 2,
+    "connectivity_contract": {
+      "housing": 1,
+      "terminals": 33
+    },
+    "path": "assets/USB_PD/TPS25730SRSMR.stpz"
+  },
+  "footprint": {
+    "board": "hardware/rev1/bpsu.kicad_pcb",
+    "reference": "U3",
+    "pads": [
+      {
+        "at": [
+          "-1.925",
+          "-1.4"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "1",
+        "shape": "roundrect",
+        "size": [
+          "0.55",
+          "0.2"
+        ],
+        "source_path": "pad[73979:74157]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "-1.4",
+          "1.925"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "9",
+        "shape": "roundrect",
+        "size": [
+          "0.2",
+          "0.55"
+        ],
+        "source_path": "pad[74159:74336]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "1.925",
+          "1.4"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "17",
+        "shape": "roundrect",
+        "size": [
+          "0.55",
+          "0.2"
+        ],
+        "source_path": "pad[74338:74515]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "1.4",
+          "-1.925"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "25",
+        "shape": "roundrect",
+        "size": [
+          "0.2",
+          "0.55"
+        ],
+        "source_path": "pad[74517:74695]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "-1.925",
+          "-1.0"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "2",
+        "shape": "roundrect",
+        "size": [
+          "0.55",
+          "0.2"
+        ],
+        "source_path": "pad[74697:74875]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "-1.0",
+          "1.925"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "10",
+        "shape": "roundrect",
+        "size": [
+          "0.2",
+          "0.55"
+        ],
+        "source_path": "pad[74877:75055]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "1.925",
+          "1.0"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "18",
+        "shape": "roundrect",
+        "size": [
+          "0.55",
+          "0.2"
+        ],
+        "source_path": "pad[75057:75234]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "1.0",
+          "-1.925"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "26",
+        "shape": "roundrect",
+        "size": [
+          "0.2",
+          "0.55"
+        ],
+        "source_path": "pad[75236:75414]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "-1.925",
+          "-0.6"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "3",
+        "shape": "roundrect",
+        "size": [
+          "0.55",
+          "0.2"
+        ],
+        "source_path": "pad[75416:75594]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "-0.6",
+          "1.925"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "11",
+        "shape": "roundrect",
+        "size": [
+          "0.2",
+          "0.55"
+        ],
+        "source_path": "pad[75596:75774]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "1.925",
+          "0.6"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "19",
+        "shape": "roundrect",
+        "size": [
+          "0.55",
+          "0.2"
+        ],
+        "source_path": "pad[75776:75953]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "0.6",
+          "-1.925"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "27",
+        "shape": "roundrect",
+        "size": [
+          "0.2",
+          "0.55"
+        ],
+        "source_path": "pad[75955:76133]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "-1.925",
+          "-0.2"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "4",
+        "shape": "roundrect",
+        "size": [
+          "0.55",
+          "0.2"
+        ],
+        "source_path": "pad[76135:76313]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "-0.2",
+          "1.925"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "12",
+        "shape": "roundrect",
+        "size": [
+          "0.2",
+          "0.55"
+        ],
+        "source_path": "pad[76315:76493]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "1.925",
+          "0.2"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "20",
+        "shape": "roundrect",
+        "size": [
+          "0.55",
+          "0.2"
+        ],
+        "source_path": "pad[76495:76672]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "0.2",
+          "-1.925"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "28",
+        "shape": "roundrect",
+        "size": [
+          "0.2",
+          "0.55"
+        ],
+        "source_path": "pad[76674:76852]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "-1.925",
+          "0.2"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "5",
+        "shape": "roundrect",
+        "size": [
+          "0.55",
+          "0.2"
+        ],
+        "source_path": "pad[76854:77031]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "0.2",
+          "1.925"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "13",
+        "shape": "roundrect",
+        "size": [
+          "0.2",
+          "0.55"
+        ],
+        "source_path": "pad[77033:77210]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "1.925",
+          "-0.2"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "21",
+        "shape": "roundrect",
+        "size": [
+          "0.55",
+          "0.2"
+        ],
+        "source_path": "pad[77212:77390]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "-0.2",
+          "-1.925"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "29",
+        "shape": "roundrect",
+        "size": [
+          "0.2",
+          "0.55"
+        ],
+        "source_path": "pad[77392:77571]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "-1.925",
+          "0.6"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "6",
+        "shape": "roundrect",
+        "size": [
+          "0.55",
+          "0.2"
+        ],
+        "source_path": "pad[77573:77750]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "0.6",
+          "1.925"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "14",
+        "shape": "roundrect",
+        "size": [
+          "0.2",
+          "0.55"
+        ],
+        "source_path": "pad[77752:77929]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "1.925",
+          "-0.6"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "22",
+        "shape": "roundrect",
+        "size": [
+          "0.55",
+          "0.2"
+        ],
+        "source_path": "pad[77931:78109]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "-0.6",
+          "-1.925"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "30",
+        "shape": "roundrect",
+        "size": [
+          "0.2",
+          "0.55"
+        ],
+        "source_path": "pad[78111:78290]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "-1.925",
+          "1.0"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "7",
+        "shape": "roundrect",
+        "size": [
+          "0.55",
+          "0.2"
+        ],
+        "source_path": "pad[78292:78469]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "1.0",
+          "1.925"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "15",
+        "shape": "roundrect",
+        "size": [
+          "0.2",
+          "0.55"
+        ],
+        "source_path": "pad[78471:78648]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "1.925",
+          "-1.0"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "23",
+        "shape": "roundrect",
+        "size": [
+          "0.55",
+          "0.2"
+        ],
+        "source_path": "pad[78650:78828]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "-1.0",
+          "-1.925"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "31",
+        "shape": "roundrect",
+        "size": [
+          "0.2",
+          "0.55"
+        ],
+        "source_path": "pad[78830:79009]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "-1.925",
+          "1.4"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "8",
+        "shape": "roundrect",
+        "size": [
+          "0.55",
+          "0.2"
+        ],
+        "source_path": "pad[79011:79188]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "1.4",
+          "1.925"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "16",
+        "shape": "roundrect",
+        "size": [
+          "0.2",
+          "0.55"
+        ],
+        "source_path": "pad[79190:79367]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "1.925",
+          "-1.4"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "24",
+        "shape": "roundrect",
+        "size": [
+          "0.55",
+          "0.2"
+        ],
+        "source_path": "pad[79369:79547]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "-1.4",
+          "-1.925"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "32",
+        "shape": "roundrect",
+        "size": [
+          "0.2",
+          "0.55"
+        ],
+        "source_path": "pad[79549:79728]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "0",
+          "0"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "33",
+        "shape": "rect",
+        "size": [
+          "2.8",
+          "2.8"
+        ],
+        "source_path": "pad[79730:79860]",
+        "type": "smd"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "metric": "size_x",
+      "expected_mm": 4.0,
+      "tolerance_mm": 0.03,
+      "evidence": "page 68 nominal body size",
+      "actual_mm": 4.0,
+      "passed": true
+    },
+    {
+      "metric": "size_y",
+      "expected_mm": 4.0,
+      "tolerance_mm": 0.03,
+      "evidence": "page 68 nominal body size",
+      "actual_mm": 4.0,
+      "passed": true
+    },
+    {
+      "metric": "max_z",
+      "expected_mm": 0.95,
+      "tolerance_mm": 0.03,
+      "evidence": "modeled height below page-68 1.0 mm maximum",
+      "actual_mm": 0.949999988079,
+      "passed": true
+    },
+    {
+      "metric": "min_z",
+      "expected_mm": 0.0,
+      "tolerance_mm": 0.02,
+      "evidence": "page 68 seating plane",
+      "actual_mm": 0.0,
+      "passed": true
+    }
+  ],
+  "artifacts": {
+    "top": "assets/USB_PD/TPS25730SRSMR-top.svg",
+    "front": "assets/USB_PD/TPS25730SRSMR-front.svg",
+    "side": "assets/USB_PD/TPS25730SRSMR-side.svg",
+    "footprint": "assets/USB_PD/TPS25730SRSMR-footprint-comparison.svg"
+  },
+  "status": "passed"
+}

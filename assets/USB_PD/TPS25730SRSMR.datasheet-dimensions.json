@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "source": {
+    "path": "TPS25730SRSMR.pdf",
+    "page": "68-69, RSM0032B package outline and land pattern",
+    "manufacturer": "Texas Instruments",
+    "part_number": "TPS25730SRSMR",
+    "sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+    "units": "mm"
+  },
+  "coordinate_system": {
+    "origin": "package center and exposed-pad center",
+    "x": "right in page-68 bottom view",
+    "y": "up in page-68 bottom view",
+    "z": "positive above PCB seating plane"
+  },
+  "bounding_boxes_mm": {
+    "documented_body": {"size": {"x": 4.0, "y": 4.0, "z_max": 1.0}, "tolerance": {"x": 0.1, "y": 0.1}},
+    "documented_ep": {"size": {"x": 2.8, "y": 2.8}, "tolerance": {"x": 0.05, "y": 0.05}}
+  },
+  "projections_mm": {
+    "top": {"axes": ["x", "y"], "bounds": [-2.0, -2.0, 2.0, 2.0]},
+    "front": {"axes": ["x", "z"], "bounds": [-2.0, 0.0, 2.0, 0.95]},
+    "side": {"axes": ["y", "z"], "bounds": [-2.0, 0.0, 2.0, 0.95]}
+  },
+  "connectivity_contract": {"housing": 1, "terminals": 33},
+  "checks": [
+    {"metric": "size_x", "expected_mm": 4.0, "tolerance_mm": 0.03, "evidence": "page 68 nominal body size"},
+    {"metric": "size_y", "expected_mm": 4.0, "tolerance_mm": 0.03, "evidence": "page 68 nominal body size"},
+    {"metric": "max_z", "expected_mm": 0.95, "tolerance_mm": 0.03, "evidence": "modeled height below page-68 1.0 mm maximum"},
+    {"metric": "min_z", "expected_mm": 0.0, "tolerance_mm": 0.02, "evidence": "page 68 seating plane"}
+  ],
+  "assumptions": [
+    "0.95 mm modeled body height is an envelope choice below the 1.0 mm maximum; no nominal height is specified.",
+    "0.05 mm metal thickness and rectangular terminals are visual approximations."
+  ]
+}

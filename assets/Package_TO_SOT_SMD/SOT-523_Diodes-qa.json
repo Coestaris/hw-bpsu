@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "source": {
+    "path": "DMG1012T.pdf",
+    "page": "6, Package Outline Dimensions, SOT523",
+    "manufacturer": "Diodes Incorporated",
+    "part_number": "DMG1012T",
+    "sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+    "units": "mm"
+  },
+  "coordinate_system": {
+    "origin": "package center in XY at PCB seating plane",
+    "x": "pad 1 and 2 to pad 3",
+    "y": "pad 1 to pad 2",
+    "z": "positive above PCB"
+  },
+  "datasheet_bounding_boxes_mm": {
+    "documented_body": {
+      "size": {
+        "x": 0.8,
+        "y": 1.6,
+        "z": 0.8
+      },
+      "note": "E1 and D typical, A2 maximum"
+    },
+    "terminal_inclusive": {
+      "size": {
+        "x": 1.6,
+        "y": 1.6,
+        "z": 0.8
+      },
+      "note": "E and D typical, A2 maximum"
+    }
+  },
+  "datasheet_projections_mm": {
+    "top": {
+      "axes": [
+        "x",
+        "y"
+      ],
+      "bounds": [
+        -0.8,
+        -0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "front": {
+      "axes": [
+        "x",
+        "z"
+      ],
+      "bounds": [
+        -0.8,
+        0,
+        0.8,
+        0.8
+      ]
+    },
+    "side": {
+      "axes": [
+        "y",
+        "z"
+      ],
+      "bounds": [
+        -0.8,
+        0,
+        0.8,
+        0.8
+      ]
+    }
+  },
+  "model": {
+    "bbox_mm": {
+      "max": {
+        "x": 0.799998998642,
+        "y": 0.800000011921,
+        "z": 0.800000011921
+      },
+      "min": {
+        "x": -0.799998998642,
+        "y": -0.800000011921,
+        "z": 0.0
+      },
+      "size": {
+        "x": 1.599997997284,
+        "y": 1.600000023842,
+        "z": 0.800000011921
+      }
+    },
+    "solid_count": 11,
+    "valid": true,
+    "step_color_count": 2,
+    "connectivity_contract": {
+      "housing": 1,
+      "terminals": 3
+    },
+    "path": "assets/Package_TO_SOT_SMD/SOT-523_Diodes.stpz"
+  },
+  "footprint": {
+    "board": "projects/pendant_motherboard/hardware/rev1/pendant_motherboard.kicad_pcb",
+    "reference": "Q1",
+    "pads": [
+      {
+        "at": [
+          "-0.644999",
+          "-0.5",
+          "270"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ],
+        "net": "+3V3",
+        "number": "1",
+        "shape": "roundrect",
+        "size": [
+          "0.51",
+          "0.4"
+        ],
+        "source_path": "pad[134054:134300]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "-0.644999",
+          "0.5",
+          "270"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ],
+        "net": "LED_IN",
+        "number": "2",
+        "shape": "roundrect",
+        "size": [
+          "0.51",
+          "0.4"
+        ],
+        "source_path": "pad[134303:134552]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "0.645",
+          "0",
+          "270"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ],
+        "net": "LED_DIN",
+        "number": "3",
+        "shape": "roundrect",
+        "size": [
+          "0.51",
+          "0.4"
+        ],
+        "source_path": "pad[134555:134799]",
+        "type": "smd"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "metric": "size_x",
+      "expected_mm": 1.6,
+      "tolerance_mm": 0.03,
+      "evidence": "page 6 E typical",
+      "actual_mm": 1.599997997284,
+      "passed": true
+    },
+    {
+      "metric": "size_y",
+      "expected_mm": 1.6,
+      "tolerance_mm": 0.03,
+      "evidence": "page 6 D typical",
+      "actual_mm": 1.600000023842,
+      "passed": true
+    },
+    {
+      "metric": "max_z",
+      "expected_mm": 0.8,
+      "tolerance_mm": 0.03,
+      "evidence": "page 6 A2 maximum",
+      "actual_mm": 0.800000011921,
+      "passed": true
+    },
+    {
+      "metric": "min_z",
+      "expected_mm": 0.0,
+      "tolerance_mm": 0.02,
+      "evidence": "page 6 seating plane",
+      "actual_mm": 0.0,
+      "passed": true
+    }
+  ],
+  "artifacts": {
+    "top": "assets/Package_TO_SOT_SMD/SOT-523_Diodes-top.svg",
+    "front": "assets/Package_TO_SOT_SMD/SOT-523_Diodes-front.svg",
+    "side": "assets/Package_TO_SOT_SMD/SOT-523_Diodes-side.svg",
+    "footprint": "assets/Package_TO_SOT_SMD/SOT-523_Diodes-footprint-comparison.svg"
+  },
+  "status": "passed"
+}

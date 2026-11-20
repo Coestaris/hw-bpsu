@@ -1,0 +1,17 @@
+{
+  "source_asset": "assets/Connector_AMASS/AMASS_XT60PW-M_1x02_P7.20mm_Horizontal.stpz",
+  "source_sha256": "e9e041fe00d8c87d604743c96441241db4962dc753d2fb70505842ec69289163",
+  "operation": "mirror geometry across the YZ plane; export seven colored solids as STEP AP214; gzip without timestamp",
+  "reason": "KiCad's negative X model scale reverses mesh winding and causes visual artifacts",
+  "colors": {
+    "housing_rgb": [0.95, 0.72, 0.05],
+    "contacts_rgb": [0.78, 0.73, 0.57]
+  },
+  "qa": {
+    "cad_valid": true,
+    "cad_closed": true,
+    "solids": 7,
+    "volume_mm3": 1607.67,
+    "tessellation_closed": true
+  }
+}

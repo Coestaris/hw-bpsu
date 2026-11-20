@@ -1,0 +1,335 @@
+{
+  "categories": [
+    "diode"
+  ],
+  "description": "4.7 V nominal SOD-523 Zener diode.",
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8c3391aa63f3ebb90b9318f2fd5f2d78f762d6f8824f94e735a2c0c916711e49",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics BZX584C4V7 row"
+        }
+      ],
+      "family_members": [
+        "BZX584C4V7"
+      ],
+      "package_variant": "SOD-523",
+      "requested_mpn": "BZX584C4V7",
+      "status": "exact"
+    },
+    "manufacturer": "Jiangsu Changjing Electronics Technology Co., Ltd.",
+    "pages": 6,
+    "path": "BZX584C4V7.pdf",
+    "revision": "2.2",
+    "sha256": "8c3391aa63f3ebb90b9318f2fd5f2d78f762d6f8824f94e735a2c0c916711e49"
+  },
+  "extracted_at": "2026-10-25T11:58:54.565987+00:00",
+  "extractor_version": "manual-review-1",
+  "family": "BZX584C2V4-BZX584C43",
+  "manufacturer": "Jiangsu Changjing Electronics Technology Co., Ltd.",
+  "missing": [
+    "Cathode bar identifies polarity, but the package drawing does not assign numeric terminal numbers.",
+    "No guaranteed Zener voltage at the sub-milliamp currents of this clamp circuit is published; the voltage range is specified at 5 mA.",
+    "No pulse clamping voltage/current or pulse power rating is published.",
+    "No guaranteed maximum forward current, surge current, junction capacitance, or reverse recovery is published.",
+    "No guaranteed leakage or Zener voltage over the full temperature range is published.",
+    "No exact vendor simulation-model pin mapping is published."
+  ],
+  "mpn": "BZX584C4V7",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "BZX584C4V7"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8c3391aa63f3ebb90b9318f2fd5f2d78f762d6f8824f94e735a2c0c916711e49",
+          "method": "table",
+          "page": 4,
+          "section": "SOD-523 Package Outline Dimensions"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "SOD-523",
+      "package_body": {
+        "height_mm": 0.77,
+        "length_mm": 0.85,
+        "width_mm": 1.3
+      },
+      "pin_count": 2,
+      "recommended_land_pattern": {
+        "dimensions": {},
+        "evidence": [
+          {
+            "confidence": "high",
+            "document_sha256": "8c3391aa63f3ebb90b9318f2fd5f2d78f762d6f8824f94e735a2c0c916711e49",
+            "method": "prose",
+            "page": 4,
+            "section": "SOD-523 Suggested Pad Layout"
+          }
+        ],
+        "page": 4
+      }
+    }
+  ],
+  "pins": [],
+  "quality": {
+    "base_specs": 85,
+    "category_specs": 80,
+    "evidence": 90,
+    "identity": 100,
+    "overall": 80,
+    "pinout": 55
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "Iz",
+          "unit": "mA",
+          "value": 5
+        },
+        {
+          "operator": "=",
+          "parameter": "Ta",
+          "unit": "degC",
+          "value": 25
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8c3391aa63f3ebb90b9318f2fd5f2d78f762d6f8824f94e735a2c0c916711e49",
+          "method": "table",
+          "page": 2,
+          "row": "BZX584C4V7",
+          "section": "Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 5,
+      "min": 4.4,
+      "name": "zener_voltage",
+      "typ": 4.7,
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "Iz",
+          "unit": "mA",
+          "value": 5
+        },
+        {
+          "operator": "=",
+          "parameter": "frequency",
+          "unit": "kHz",
+          "value": 1
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8c3391aa63f3ebb90b9318f2fd5f2d78f762d6f8824f94e735a2c0c916711e49",
+          "method": "table",
+          "page": 2,
+          "row": "BZX584C4V7",
+          "section": "Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 80,
+      "name": "zener_dynamic_impedance",
+      "unit": "ohm"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "Iz",
+          "unit": "mA",
+          "value": 1
+        },
+        {
+          "operator": "=",
+          "parameter": "frequency",
+          "unit": "kHz",
+          "value": 1
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8c3391aa63f3ebb90b9318f2fd5f2d78f762d6f8824f94e735a2c0c916711e49",
+          "method": "table",
+          "page": 2,
+          "row": "BZX584C4V7",
+          "section": "Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 500,
+      "name": "zener_knee_impedance",
+      "unit": "ohm"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "Vr",
+          "unit": "V",
+          "value": 2
+        },
+        {
+          "operator": "=",
+          "parameter": "Ta",
+          "unit": "degC",
+          "value": 25
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8c3391aa63f3ebb90b9318f2fd5f2d78f762d6f8824f94e735a2c0c916711e49",
+          "method": "table",
+          "page": 2,
+          "row": "BZX584C4V7",
+          "section": "Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 3,
+      "name": "reverse_leakage_current",
+      "unit": "uA"
+    },
+    {
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "Iz",
+          "unit": "mA",
+          "value": 5
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8c3391aa63f3ebb90b9318f2fd5f2d78f762d6f8824f94e735a2c0c916711e49",
+          "method": "table",
+          "page": 2,
+          "row": "BZX584C4V7",
+          "section": "Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.2,
+      "min": -3.5,
+      "name": "zener_temperature_coefficient",
+      "unit": "mV/degC"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "If",
+          "unit": "mA",
+          "value": 10
+        },
+        {
+          "operator": "=",
+          "parameter": "Ta",
+          "unit": "degC",
+          "value": 25
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8c3391aa63f3ebb90b9318f2fd5f2d78f762d6f8824f94e735a2c0c916711e49",
+          "method": "table",
+          "page": 1,
+          "section": "Maximum Ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.9,
+      "name": "forward_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8c3391aa63f3ebb90b9318f2fd5f2d78f762d6f8824f94e735a2c0c916711e49",
+          "method": "table",
+          "page": 1,
+          "section": "Maximum Ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 150,
+      "name": "power_dissipation",
+      "unit": "mW"
+    },
+    {
+      "classification": "thermal_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8c3391aa63f3ebb90b9318f2fd5f2d78f762d6f8824f94e735a2c0c916711e49",
+          "method": "table",
+          "page": 1,
+          "section": "Maximum Ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "junction_ambient_thermal_resistance",
+      "typ": 833,
+      "unit": "degC/W"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8c3391aa63f3ebb90b9318f2fd5f2d78f762d6f8824f94e735a2c0c916711e49",
+          "method": "table",
+          "page": 1,
+          "section": "Maximum Ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 150,
+      "min": -55,
+      "name": "junction_temperature",
+      "unit": "degC"
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "application_notes": [
+    {
+      "note": "Use the separate .characteristics.json manufacturer typical model with explicit design allowances. These curves are not guaranteed minima.",
+      "topic": "effective capacitance"
+    }
+  ],
+  "categories": [
+    "capacitor"
+  ],
+  "category_facts": {
+    "capacitor": {
+      "dielectric": "X5R"
+    }
+  },
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e37b756994ead0a2f6a4a5635dc0d979a2ef10f37b22b7be43f1d90089ad69c4",
+          "method": "table",
+          "page": 1,
+          "section": "A. Samsung Part Number"
+        }
+      ],
+      "family_members": [
+        "CL31A475KBHNNNE"
+      ],
+      "package_variant": "1206",
+      "requested_mpn": "CL31A475KBHNNNE",
+      "status": "exact"
+    },
+    "manufacturer": "Samsung Electro-Mechanics",
+    "pages": 2,
+    "path": "CL31A475KBHNNNE.pdf",
+    "sha256": "e37b756994ead0a2f6a4a5635dc0d979a2ef10f37b22b7be43f1d90089ad69c4"
+  },
+  "extracted_at": "2026-11-03T11:59:50.204066+00:00",
+  "extractor_version": "manual-evidence-review-3",
+  "family": "CL",
+  "manufacturer": "Samsung Electro-Mechanics",
+  "missing": [
+    "Manufacturer terminal numbering is not designated; symmetric nonpolar two-terminal device.",
+    "Part marking and exact recommended land pattern are not specified in this PDF; use manufacturer dimensions and reviewed standard KiCad footprint.",
+    "Guaranteed DC-bias, AC-amplitude, aging/lifetime capacitance envelope, ESR/ESL and ripple-current limits are not specified in this PDF; separate manufacturer typical characteristics snapshot is registered.",
+    "Explicit storage-temperature limits, acoustic/piezoelectric limits and thermal resistance are not specified in this PDF.",
+    "No exact-part simulation model or S-parameter file is included in this PDF; manufacturer product page offers downloadable models separately."
+  ],
+  "mpn": "CL31A475KBHNNNE",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "CL31A475KBHNNNE"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e37b756994ead0a2f6a4a5635dc0d979a2ef10f37b22b7be43f1d90089ad69c4",
+          "method": "table",
+          "page": 1,
+          "section": "A. Samsung Part Number"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "1206",
+      "package_body": {
+        "height_mm": 1.6,
+        "length_mm": 3.2,
+        "width_mm": 1.6
+      },
+      "pin_count": null,
+      "thermal_pad": false
+    }
+  ],
+  "pins": [],
+  "quality": {
+    "base_specs": 90,
+    "category_specs": 85,
+    "evidence": 95,
+    "identity": 100,
+    "overall": 90,
+    "pinout": 100
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "frequency",
+          "unit": "Hz",
+          "value": 1000
+        },
+        {
+          "operator": "=",
+          "parameter": "AC amplitude",
+          "unit": "Vrms",
+          "value": 1
+        },
+        {
+          "operator": "=",
+          "parameter": "DC bias",
+          "unit": "V",
+          "value": 0
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e37b756994ead0a2f6a4a5635dc0d979a2ef10f37b22b7be43f1d90089ad69c4",
+          "method": "table",
+          "page": 1,
+          "section": "B. Reliability Test and Judgement condition"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "capacitance",
+      "typ": 4.7e-06,
+      "unit": "F"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e37b756994ead0a2f6a4a5635dc0d979a2ef10f37b22b7be43f1d90089ad69c4",
+          "method": "table",
+          "page": 1,
+          "section": "B. Reliability Test and Judgement condition"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 10,
+      "min": -10,
+      "name": "tolerance",
+      "unit": "percent"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e37b756994ead0a2f6a4a5635dc0d979a2ef10f37b22b7be43f1d90089ad69c4",
+          "method": "table",
+          "page": 1,
+          "section": "B. Reliability Test and Judgement condition"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 50,
+      "name": "rated_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e37b756994ead0a2f6a4a5635dc0d979a2ef10f37b22b7be43f1d90089ad69c4",
+          "method": "table",
+          "page": 1,
+          "section": "B. Reliability Test and Judgement condition"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 85,
+      "min": -55,
+      "name": "operating_temperature",
+      "unit": "degC"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "range",
+          "parameter": "temperature",
+          "unit": "degC",
+          "value": [
+            -55,
+            85
+          ]
+        },
+        {
+          "operator": "=",
+          "parameter": "DC bias",
+          "unit": "V",
+          "value": 0
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e37b756994ead0a2f6a4a5635dc0d979a2ef10f37b22b7be43f1d90089ad69c4",
+          "method": "table",
+          "page": 1,
+          "section": "B. Reliability Test and Judgement condition"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 15,
+      "min": -15,
+      "name": "capacitance_temperature_change",
+      "unit": "percent"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e37b756994ead0a2f6a4a5635dc0d979a2ef10f37b22b7be43f1d90089ad69c4",
+          "method": "table",
+          "page": 1,
+          "section": "B. Reliability Test and Judgement condition"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.1,
+      "name": "dissipation_factor",
+      "unit": null
+    },
+    {
+      "classification": "application_recommendation",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "interpretation",
+          "unit": null,
+          "value": "Withstand test only; not continuous operating voltage"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e37b756994ead0a2f6a4a5635dc0d979a2ef10f37b22b7be43f1d90089ad69c4",
+          "method": "table",
+          "page": 1,
+          "section": "B. Reliability Test and Judgement condition"
+        }
+      ],
+      "fact_kind": "fact",
+      "min": 125,
+      "name": "dielectric_withstand_test_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "test voltage",
+          "unit": "V",
+          "value": 50
+        },
+        {
+          "operator": "range",
+          "parameter": "charging time",
+          "unit": "s",
+          "value": [
+            60,
+            120
+          ]
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e37b756994ead0a2f6a4a5635dc0d979a2ef10f37b22b7be43f1d90089ad69c4",
+          "method": "table",
+          "page": 1,
+          "section": "B. Reliability Test and Judgement condition"
+        }
+      ],
+      "fact_kind": "fact",
+      "min": 106382978.72340424,
+      "name": "insulation_resistance",
+      "unit": "ohm"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "board bending",
+          "unit": "mm",
+          "value": 1
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e37b756994ead0a2f6a4a5635dc0d979a2ef10f37b22b7be43f1d90089ad69c4",
+          "method": "table",
+          "page": 1,
+          "section": "B. Reliability Test and Judgement condition"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 12.5,
+      "min": -12.5,
+      "name": "bending_capacitance_change",
+      "unit": "percent"
+    }
+  ],
+  "status": "candidate"
+}

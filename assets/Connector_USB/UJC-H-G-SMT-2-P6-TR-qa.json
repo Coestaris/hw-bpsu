@@ -1,0 +1,371 @@
+{
+  "schema_version": 1,
+  "source": {
+    "path": "UJC-H-G-SMT-2-P6-TR.pdf",
+    "page": "2-3, mechanical drawing and recommended PCB layout",
+    "drawing_date": "2024-09-12",
+    "manufacturer": "Same Sky",
+    "part_number": "UJC-H-G-SMT-2-P6-TR",
+    "sha256": "790d409e47ace3bcbf343d73f7772d9d6fde6d9acbfb10730113937141a413ad",
+    "units": "mm"
+  },
+  "coordinate_system": {
+    "origin": "center of the six-contact footprint row",
+    "x": "B12 on negative X, A12 on positive X in page-3 top view",
+    "y": "positive toward the connector mating edge",
+    "z": "positive above PCB seating plane"
+  },
+  "datasheet_bounding_boxes_mm": {
+    "documented_outer_shell": {
+      "size": {
+        "x": 8.94,
+        "y": 6.9,
+        "z": 3.16
+      },
+      "tolerance": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.2
+      }
+    },
+    "modeled_shell_stakes": {
+      "z_min": -2.0,
+      "note": "2.0 mm protrusion shown in side view, simplified rectangular stakes"
+    }
+  },
+  "datasheet_projections_mm": {
+    "top": {
+      "axes": [
+        "x",
+        "y"
+      ],
+      "bounds": [
+        -4.47,
+        -0.5,
+        4.47,
+        6.4
+      ]
+    },
+    "front": {
+      "axes": [
+        "x",
+        "z"
+      ],
+      "bounds": [
+        -4.47,
+        -2.0,
+        4.47,
+        3.16
+      ]
+    },
+    "side": {
+      "axes": [
+        "y",
+        "z"
+      ],
+      "bounds": [
+        -0.5,
+        -2.0,
+        6.4,
+        3.16
+      ]
+    }
+  },
+  "model": {
+    "bbox_mm": {
+      "max": {
+        "x": 4.469999790192,
+        "y": 6.400000095367,
+        "z": 3.160000085831
+      },
+      "min": {
+        "x": -4.469999790192,
+        "y": -0.549998998642,
+        "z": -2.0
+      },
+      "size": {
+        "x": 8.939999580384,
+        "y": 6.949999094009,
+        "z": 5.160000085830999
+      }
+    },
+    "solid_count": 22,
+    "valid": true,
+    "step_color_count": 3,
+    "connectivity_contract": {
+      "housing": 1,
+      "shell": 1,
+      "contacts": 6
+    },
+    "path": "assets/Connector_USB/UJC-H-G-SMT-2-P6-TR.stpz"
+  },
+  "footprint": {
+    "board": "hardware/rev1/bpsu.kicad_pcb",
+    "reference": "J1",
+    "pads": [
+      {
+        "at": [
+          "-2.75",
+          "0"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "B12",
+        "shape": "roundrect",
+        "size": [
+          "0.8",
+          "1.2"
+        ],
+        "source_path": "pad[244563:244738]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "-1.52",
+          "0"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "B9",
+        "shape": "roundrect",
+        "size": [
+          "0.76",
+          "1.2"
+        ],
+        "source_path": "pad[244740:244915]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "-0.5",
+          "0"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "A5",
+        "shape": "roundrect",
+        "size": [
+          "0.7",
+          "1.2"
+        ],
+        "source_path": "pad[244917:245090]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "0.5",
+          "0"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "B5",
+        "shape": "roundrect",
+        "size": [
+          "0.7",
+          "1.2"
+        ],
+        "source_path": "pad[245092:245264]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "1.52",
+          "0"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "A9",
+        "shape": "roundrect",
+        "size": [
+          "0.76",
+          "1.2"
+        ],
+        "source_path": "pad[245266:245440]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "2.75",
+          "0"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Paste",
+          "F.Mask"
+        ],
+        "net": null,
+        "number": "A12",
+        "shape": "roundrect",
+        "size": [
+          "0.8",
+          "1.2"
+        ],
+        "source_path": "pad[245442:245616]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "-4.32",
+          "0"
+        ],
+        "drill": [
+          "oval",
+          "0.6",
+          "1.2"
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "net": null,
+        "number": "SH",
+        "shape": "oval",
+        "size": [
+          "1.1",
+          "1.7"
+        ],
+        "source_path": "pad[245618:245781]",
+        "type": "thru_hole"
+      },
+      {
+        "at": [
+          "4.32",
+          "0"
+        ],
+        "drill": [
+          "oval",
+          "0.6",
+          "1.2"
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "net": null,
+        "number": "SH",
+        "shape": "oval",
+        "size": [
+          "1.1",
+          "1.7"
+        ],
+        "source_path": "pad[245783:245945]",
+        "type": "thru_hole"
+      },
+      {
+        "at": [
+          "-4.32",
+          "3.8"
+        ],
+        "drill": [
+          "oval",
+          "0.6",
+          "1.2"
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "net": null,
+        "number": "SH",
+        "shape": "oval",
+        "size": [
+          "1.1",
+          "1.7"
+        ],
+        "source_path": "pad[245947:246112]",
+        "type": "thru_hole"
+      },
+      {
+        "at": [
+          "4.32",
+          "3.8"
+        ],
+        "drill": [
+          "oval",
+          "0.6",
+          "1.2"
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "net": null,
+        "number": "SH",
+        "shape": "oval",
+        "size": [
+          "1.1",
+          "1.7"
+        ],
+        "source_path": "pad[246114:246278]",
+        "type": "thru_hole"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "metric": "size_x",
+      "expected_mm": 8.94,
+      "tolerance_mm": 0.05,
+      "evidence": "page 2 outer width",
+      "actual_mm": 8.939999580384,
+      "passed": true
+    },
+    {
+      "metric": "size_y",
+      "expected_mm": 6.9,
+      "tolerance_mm": 0.05,
+      "evidence": "page 2 outer depth",
+      "actual_mm": 6.949999094009,
+      "passed": true
+    },
+    {
+      "metric": "max_z",
+      "expected_mm": 3.16,
+      "tolerance_mm": 0.03,
+      "evidence": "page 2 side view",
+      "actual_mm": 3.160000085831,
+      "passed": true
+    },
+    {
+      "metric": "min_z",
+      "expected_mm": -2.0,
+      "tolerance_mm": 0.03,
+      "evidence": "page 2 shell stake below body",
+      "actual_mm": -2.0,
+      "passed": true
+    }
+  ],
+  "artifacts": {
+    "top": "assets/Connector_USB/UJC-H-G-SMT-2-P6-TR-top.svg",
+    "front": "assets/Connector_USB/UJC-H-G-SMT-2-P6-TR-front.svg",
+    "side": "assets/Connector_USB/UJC-H-G-SMT-2-P6-TR-side.svg",
+    "footprint": "assets/Connector_USB/UJC-H-G-SMT-2-P6-TR-footprint-comparison.svg"
+  },
+  "status": "passed"
+}

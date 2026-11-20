@@ -1,0 +1,217 @@
+(footprint
+	"XT30_PW_U_F_Combo"
+	(version 20241229)
+	(generator "pcbnew")
+	(layer "F.Cu")
+	(descr "XT30PW-F horizontal / XT30U-F vertical, alternate touching holes; PW body toward -Y")
+	(attr through_hole)
+	(property
+		"Reference"
+		"REF**"
+		(at 10 0 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property
+		"Value"
+		"XT30_PW_U_F_Combo"
+		(at 2.5 5.2 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 8.0 2.65)
+		(end 6.8 2.65)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.2 2.65)
+		(end 1.5 2.65)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.6 2.65)
+		(end -2.8 2.65)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 8.0 2.65)
+		(end 8.0 3.35)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.8 2.65)
+		(end -2.8 3.35)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9.15 -14.8)
+		(end -4.15 -14.8)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start 9.15 -14.8)
+		(end 9.15 0.35)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start -4.15 -14.8)
+		(end -4.15 0.35)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start 9.15 0.35)
+		(end -4.15 0.35)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start 7.7 2.6)
+		(end -2.7 2.6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start 5.45 3.55)
+		(end 4.55 3.55)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.45 3.55)
+		(end -0.45 3.55)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0 3.1)
+		(end 0 4.0)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+	)
+	(pad
+		"1"
+		thru_hole
+		roundrect
+		(at 0 -1.25)
+		(size 3.8 3.8)
+		(layers "*.Cu" "*.Mask")
+		(drill 2.7)
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"2"
+		thru_hole
+		circle
+		(at 5 -1.25)
+		(size 3.8 3.8)
+		(layers "*.Cu" "*.Mask")
+		(drill 2.7)
+	)
+	(pad
+		"1"
+		thru_hole
+		roundrect
+		(at 0 -2.3)
+		(size 3.5 3.5)
+		(layers "*.Cu" "*.Mask")
+		(drill 1.9)
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"2"
+		thru_hole
+		circle
+		(at 5 -2.3)
+		(size 3.5 3.5)
+		(layers "*.Cu" "*.Mask")
+		(drill 1.9)
+	)
+	(pad
+		""
+		np_thru_hole
+		circle
+		(at 8 -7.3)
+		(size 1.4 1.4)
+		(layers "*.Cu" "*.Mask")
+		(drill 1)
+	)
+	(pad
+		""
+		np_thru_hole
+		circle
+		(at -3 -7.3)
+		(size 1.4 1.4)
+		(layers "*.Cu" "*.Mask")
+		(drill 1)
+	)
+
+	(model
+		"${KIPRJMOD}/../../assets/Connector_AMASS/AMASS_XT30PW-F_1x02_P2.50mm_Horizontal.stpz"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	))

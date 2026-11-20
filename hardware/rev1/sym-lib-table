@@ -1,0 +1,10 @@
+(sym_lib_table
+	(version 7)
+	(lib
+		(name "BPSU")
+		(type "KiCad")
+		(uri "${KIPRJMOD}/BPSU.kicad_sym")
+		(options "")
+		(descr "")
+	)
+)

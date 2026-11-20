@@ -1,0 +1,316 @@
+(footprint
+	"HDGCYLSY_SATA_109"
+	(version 20241229)
+	(generator "pcbnew")
+	(layer "F.Cu")
+	(descr "HDGC C22438711 SATA 7+15P female SMD, 1.27 mm pitch; verify P/S orientation before fab")
+	(attr smd)
+	(property
+		"Reference"
+		"REF**"
+		(at 0 -3 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property
+		"Value"
+		"HDGCYLSY_SATA_109"
+		(at 0 3 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -20.215 -2)
+		(end 20.215 -2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start 20.215 -2)
+		(end 20.215 10.87)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start 20.215 10.87)
+		(end -20.215 10.87)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start -20.215 10.87)
+		(end -20.215 -2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start -20.5 -2.5)
+		(end 20.5 -2.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 20.5 -2.5)
+		(end 20.5 11.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 20.5 11.25)
+		(end -20.5 11.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start -20.5 11.25)
+		(end -20.5 -2.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+	)
+	(pad
+		"S1"
+		smd
+		rect
+		(at -15.875 0)
+		(size 0.9 2.4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"S2"
+		smd
+		rect
+		(at -14.605 0)
+		(size 0.9 2.4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"S3"
+		smd
+		rect
+		(at -13.335 0)
+		(size 0.9 2.4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"S4"
+		smd
+		rect
+		(at -12.065 0)
+		(size 0.9 2.4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"S5"
+		smd
+		rect
+		(at -10.795 0)
+		(size 0.9 2.4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"S6"
+		smd
+		rect
+		(at -9.525 0)
+		(size 0.9 2.4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"S7"
+		smd
+		rect
+		(at -8.255 0)
+		(size 0.9 2.4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"P1"
+		smd
+		rect
+		(at -1.905 0)
+		(size 0.9 2.4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"P2"
+		smd
+		rect
+		(at -0.635 0)
+		(size 0.9 2.4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"P3"
+		smd
+		rect
+		(at 0.635 0)
+		(size 0.9 2.4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"P4"
+		smd
+		rect
+		(at 1.905 0)
+		(size 0.9 2.4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"P5"
+		smd
+		rect
+		(at 3.175 0)
+		(size 0.9 2.4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"P6"
+		smd
+		rect
+		(at 4.445 0)
+		(size 0.9 2.4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"P7"
+		smd
+		rect
+		(at 5.715 0)
+		(size 0.9 2.4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"P8"
+		smd
+		rect
+		(at 6.985 0)
+		(size 0.9 2.4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"P9"
+		smd
+		rect
+		(at 8.255 0)
+		(size 0.9 2.4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"P10"
+		smd
+		rect
+		(at 9.525 0)
+		(size 0.9 2.4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"P11"
+		smd
+		rect
+		(at 10.795 0)
+		(size 0.9 2.4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"P12"
+		smd
+		rect
+		(at 12.065 0)
+		(size 0.9 2.4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"P13"
+		smd
+		rect
+		(at 13.335 0)
+		(size 0.9 2.4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"P14"
+		smd
+		rect
+		(at 14.605 0)
+		(size 0.9 2.4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		"P15"
+		smd
+		rect
+		(at 15.875 0)
+		(size 0.9 2.4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad
+		""
+		np_thru_hole
+		oval
+		(at -18.71 2.08)
+		(size 1 1.8)
+		(layers "*.Cu" "*.Mask")
+		(drill oval 1 1.8)
+	)
+	(pad
+		""
+		np_thru_hole
+		oval
+		(at 18.71 2.08)
+		(size 1 1.8)
+		(layers "*.Cu" "*.Mask")
+		(drill oval 1 1.8)
+	)
+	(pad
+		""
+		np_thru_hole
+		circle
+		(at -16.595 2.08)
+		(size 1.6 1.6)
+		(layers "*.Cu" "*.Mask")
+		(drill 1.6)
+	)
+	(pad
+		""
+		np_thru_hole
+		circle
+		(at 16.595 2.08)
+		(size 1.6 1.6)
+		(layers "*.Cu" "*.Mask")
+		(drill 1.6)
+	)
+)

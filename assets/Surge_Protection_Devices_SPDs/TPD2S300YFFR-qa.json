@@ -1,0 +1,529 @@
+{
+  "schema_version": 1,
+  "source": {
+    "path": "TPD2S300YFFR.pdf",
+    "page": 34,
+    "figure": "YFF0009 PACKAGE OUTLINE, 4219552/A 05/2016",
+    "manufacturer": "Texas Instruments",
+    "part_number": "TPD2S300YFFR",
+    "sha256": "d1f89a59c7e19afb8bbfe5d51995ba47a9e191197587fe4e740e2e931fd53c04",
+    "units": "mm"
+  },
+  "coordinate_system": {
+    "origin": "center of 3x3 ball array in the PCB seating plane",
+    "x": "ball columns 1 to 3, A1 toward A3",
+    "y": "ball rows C to A, C1 toward A1",
+    "z": "upward from PCB seating plane"
+  },
+  "datasheet_bounding_boxes_mm": {
+    "documented_body": {
+      "size": {
+        "x": 1.36,
+        "y": 1.36,
+        "z": 0.415
+      },
+      "note": "X/Y are midpoints of 1.33 to 1.39 mm limits. Z is derived from the 0.625 mm maximum envelope minus the assumed 0.21 mm body base."
+    },
+    "package_envelope": {
+      "min": {
+        "x": -0.68,
+        "y": -0.68,
+        "z": 0.0
+      },
+      "max": {
+        "x": 0.68,
+        "y": 0.68,
+        "z": 0.625
+      },
+      "size": {
+        "x": 1.36,
+        "y": 1.36,
+        "z": 0.625
+      },
+      "note": "The 0.625 mm height is a documented maximum, used as a conservative envelope."
+    }
+  },
+  "datasheet_projections_mm": {
+    "top": {
+      "axes": [
+        "x",
+        "y"
+      ],
+      "bounds": [
+        -0.68,
+        -0.68,
+        0.68,
+        0.68
+      ]
+    },
+    "front": {
+      "axes": [
+        "x",
+        "z"
+      ],
+      "bounds": [
+        -0.68,
+        0.0,
+        0.68,
+        0.625
+      ]
+    },
+    "side": {
+      "axes": [
+        "y",
+        "z"
+      ],
+      "bounds": [
+        -0.68,
+        0.0,
+        0.68,
+        0.625
+      ]
+    }
+  },
+  "model": {
+    "bbox_mm": {
+      "max": {
+        "x": 0.680000007153,
+        "y": 0.680000007153,
+        "z": 0.625
+      },
+      "min": {
+        "x": -0.680000007153,
+        "y": -0.680000007153,
+        "z": 0.00026702901223364835
+      },
+      "size": {
+        "x": 1.360000014306,
+        "y": 1.360000014306,
+        "z": 0.6247329709877664
+      }
+    },
+    "solid_count": 29,
+    "valid": true,
+    "step_color_count": 2,
+    "connectivity_contract": {
+      "housing": 1,
+      "balls": 9,
+      "note": "Each ball is electrically distinct; material regions are checked separately."
+    },
+    "path": "assets/Surge_Protection_Devices_SPDs/TPD2S300YFFR.stpz"
+  },
+  "footprint": {
+    "board": "hardware/rev1/bpsu.kicad_pcb",
+    "reference": "U1",
+    "pads": [
+      {
+        "at": [
+          "-0.5",
+          "-0.5",
+          "90"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Paste"
+        ],
+        "net": null,
+        "number": "",
+        "shape": "rect",
+        "size": [
+          "0.3",
+          "0.3"
+        ],
+        "source_path": "pad[694875:695005]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "-0.5",
+          "0.5",
+          "90"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Paste"
+        ],
+        "net": null,
+        "number": "",
+        "shape": "rect",
+        "size": [
+          "0.3",
+          "0.3"
+        ],
+        "source_path": "pad[695008:695137]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "-0.499999",
+          "0",
+          "90"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Paste"
+        ],
+        "net": null,
+        "number": "",
+        "shape": "rect",
+        "size": [
+          "0.3",
+          "0.3"
+        ],
+        "source_path": "pad[695140:695272]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "0",
+          "-0.499999",
+          "90"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Paste"
+        ],
+        "net": null,
+        "number": "",
+        "shape": "rect",
+        "size": [
+          "0.3",
+          "0.3"
+        ],
+        "source_path": "pad[695275:695407]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "0",
+          "0",
+          "90"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Paste"
+        ],
+        "net": null,
+        "number": "",
+        "shape": "rect",
+        "size": [
+          "0.3",
+          "0.3"
+        ],
+        "source_path": "pad[695410:695534]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "0",
+          "0.499999",
+          "90"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Paste"
+        ],
+        "net": null,
+        "number": "",
+        "shape": "rect",
+        "size": [
+          "0.3",
+          "0.3"
+        ],
+        "source_path": "pad[695537:695668]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "0.499999",
+          "0",
+          "90"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Paste"
+        ],
+        "net": null,
+        "number": "",
+        "shape": "rect",
+        "size": [
+          "0.3",
+          "0.3"
+        ],
+        "source_path": "pad[695671:695802]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "0.5",
+          "-0.5",
+          "90"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Paste"
+        ],
+        "net": null,
+        "number": "",
+        "shape": "rect",
+        "size": [
+          "0.3",
+          "0.3"
+        ],
+        "source_path": "pad[695805:695934]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "0.5",
+          "0.5",
+          "90"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Paste"
+        ],
+        "net": null,
+        "number": "",
+        "shape": "rect",
+        "size": [
+          "0.3",
+          "0.3"
+        ],
+        "source_path": "pad[695937:696065]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "-0.5",
+          "-0.5",
+          "90"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "net": "Net-(J1-CC1)",
+        "number": "A1",
+        "shape": "circle",
+        "size": [
+          "0.165",
+          "0.165"
+        ],
+        "source_path": "pad[696068:696320]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "0",
+          "-0.499999",
+          "90"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "net": "Net-(U1-VBIAS)",
+        "number": "A2",
+        "shape": "circle",
+        "size": [
+          "0.165",
+          "0.165"
+        ],
+        "source_path": "pad[696323:696574]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "0.5",
+          "-0.5",
+          "90"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "net": "Net-(J1-CC2)",
+        "number": "A3",
+        "shape": "circle",
+        "size": [
+          "0.165",
+          "0.165"
+        ],
+        "source_path": "pad[696577:696828]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "-0.499999",
+          "0",
+          "90"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "net": "Net-(U1-CC1)",
+        "number": "B1",
+        "shape": "circle",
+        "size": [
+          "0.165",
+          "0.165"
+        ],
+        "source_path": "pad[696831:697083]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "0",
+          "0",
+          "90"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "net": "GND",
+        "number": "B2",
+        "shape": "circle",
+        "size": [
+          "0.165",
+          "0.165"
+        ],
+        "source_path": "pad[697086:697316]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "0.499999",
+          "0",
+          "90"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ],
+        "net": "Net-(U1-CC2)",
+        "number": "B3",
+        "shape": "circle",
+        "size": [
+          "0.165",
+          "0.165"
+        ],
+        "source_path": "pad[697319:697580]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "-0.5",
+          "0.5",
+          "90"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "net": "unconnected-(U1-FLT-PadC1)",
+        "number": "C1",
+        "shape": "circle",
+        "size": [
+          "0.165",
+          "0.165"
+        ],
+        "source_path": "pad[697583:697858]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "0",
+          "0.499999",
+          "90"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "net": "PD_3V3",
+        "number": "C2",
+        "shape": "circle",
+        "size": [
+          "0.165",
+          "0.165"
+        ],
+        "source_path": "pad[697861:698102]",
+        "type": "smd"
+      },
+      {
+        "at": [
+          "0.5",
+          "0.5",
+          "90"
+        ],
+        "drill": [],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "net": "PD_3V3",
+        "number": "C3",
+        "shape": "circle",
+        "size": [
+          "0.165",
+          "0.165"
+        ],
+        "source_path": "pad[698105:698338]",
+        "type": "smd"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "metric": "size_x",
+      "expected_mm": 1.36,
+      "tolerance_mm": 0.01,
+      "evidence": "YFF0009 body E limits, midpoint",
+      "actual_mm": 1.360000014306,
+      "passed": true
+    },
+    {
+      "metric": "size_y",
+      "expected_mm": 1.36,
+      "tolerance_mm": 0.01,
+      "evidence": "YFF0009 body D limits, midpoint",
+      "actual_mm": 1.360000014306,
+      "passed": true
+    },
+    {
+      "metric": "min_z",
+      "expected_mm": 0.0,
+      "tolerance_mm": 0.01,
+      "evidence": "PCB seating plane",
+      "actual_mm": 0.00026702901223364835,
+      "passed": true
+    },
+    {
+      "metric": "max_z",
+      "expected_mm": 0.625,
+      "tolerance_mm": 0.01,
+      "evidence": "YFF0009 maximum package height envelope",
+      "actual_mm": 0.625,
+      "passed": true
+    }
+  ],
+  "artifacts": {
+    "top": "assets/Surge_Protection_Devices_SPDs/TPD2S300YFFR-top.svg",
+    "front": "assets/Surge_Protection_Devices_SPDs/TPD2S300YFFR-front.svg",
+    "side": "assets/Surge_Protection_Devices_SPDs/TPD2S300YFFR-side.svg",
+    "footprint": "assets/Surge_Protection_Devices_SPDs/TPD2S300YFFR-footprint-comparison.svg"
+  },
+  "status": "passed"
+}

@@ -1,0 +1,226 @@
+{
+  "categories": [
+    "resistor"
+  ],
+  "category_facts": {
+    "resistor": {
+      "technology": "metal substrate current sense"
+    }
+  },
+  "description": "Metal SMD current sensing resistor",
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "0bef28f608648ab6fffb85ead381c96ebbc4d30ee5ee2b01a7dff401b2e06f1b",
+          "method": "prose",
+          "page": 1,
+          "section": "Part heading"
+        }
+      ],
+      "family_members": [
+        "PA2512FKE7T0R01E"
+      ],
+      "package_variant": "2512 / 6332",
+      "requested_mpn": "PA2512FKE7T0R01E",
+      "status": "exact"
+    },
+    "manufacturer": "YAGEO",
+    "pages": 1,
+    "path": "PA2512FKE7T0R01E.pdf",
+    "sha256": "0bef28f608648ab6fffb85ead381c96ebbc4d30ee5ee2b01a7dff401b2e06f1b"
+  },
+  "extracted_at": "2026-10-20T09:35:00Z",
+  "extractor_version": "manual-2",
+  "family": "PA2512_E",
+  "manufacturer": "YAGEO",
+  "missing": [
+    "The manufacturer does not number the two symmetric resistor terminals.",
+    "The exact-MPN specsheet does not include a recommended land pattern or soldering profile; the PA_E family datasheet provides the land pattern separately.",
+    "The exact-MPN specsheet does not publish pulse energy, overload voltage, thermal resistance, noise, voltage coefficient, high-frequency parasitics, or load-life drift.",
+    "No simulation model is identified."
+  ],
+  "mpn": "PA2512FKE7T0R01E",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "PA2512FKE7T0R01E"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "0bef28f608648ab6fffb85ead381c96ebbc4d30ee5ee2b01a7dff401b2e06f1b",
+          "method": "table",
+          "page": 1,
+          "section": "Dimensions"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "2512 / 6332",
+      "package_body": {
+        "height_mm": 0.63,
+        "length_mm": 6.35,
+        "width_mm": 3.18
+      },
+      "pin_count": null,
+      "thermal_pad": false
+    }
+  ],
+  "pins": [],
+  "quality": {
+    "base_specs": 90,
+    "category_specs": 72,
+    "evidence": 100,
+    "identity": 100,
+    "overall": 90,
+    "pinout": 100
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "0bef28f608648ab6fffb85ead381c96ebbc4d30ee5ee2b01a7dff401b2e06f1b",
+          "method": "table",
+          "page": 1,
+          "section": "Specifications"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "resistance",
+      "typ": 0.01,
+      "unit": "ohm"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "0bef28f608648ab6fffb85ead381c96ebbc4d30ee5ee2b01a7dff401b2e06f1b",
+          "method": "table",
+          "page": 1,
+          "section": "Specifications"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1,
+      "min": -1,
+      "name": "tolerance",
+      "unit": "percent"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 70
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "0bef28f608648ab6fffb85ead381c96ebbc4d30ee5ee2b01a7dff401b2e06f1b",
+          "method": "table",
+          "page": 1,
+          "section": "Specifications"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 3,
+      "name": "rated_power",
+      "unit": "W"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "0bef28f608648ab6fffb85ead381c96ebbc4d30ee5ee2b01a7dff401b2e06f1b",
+          "method": "table",
+          "page": 1,
+          "section": "Specifications"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 50,
+      "min": -50,
+      "name": "temperature_coefficient",
+      "unit": "ppm/degC"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "0bef28f608648ab6fffb85ead381c96ebbc4d30ee5ee2b01a7dff401b2e06f1b",
+          "method": "table",
+          "page": 1,
+          "section": "Specifications"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 170,
+      "min": -55,
+      "name": "operating_temperature",
+      "unit": "degC"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "rated_power",
+          "unit": "W",
+          "value": 3
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "0bef28f608648ab6fffb85ead381c96ebbc4d30ee5ee2b01a7dff401b2e06f1b",
+          "method": "table",
+          "page": 1,
+          "section": "Specifications"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.2,
+      "name": "maximum_continuous_voltage_at_full_rated_power",
+      "unit": "V"
+    },
+    {
+      "classification": "package_mechanical_limit",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "0bef28f608648ab6fffb85ead381c96ebbc4d30ee5ee2b01a7dff401b2e06f1b",
+          "method": "table",
+          "page": 1,
+          "section": "Dimensions B1/B2"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "termination_length",
+      "typ": 0.76,
+      "unit": "mm"
+    }
+  ],
+  "status": "active"
+}

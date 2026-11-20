@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source": {
+    "path": "DMG1012T.pdf",
+    "page": "6, Package Outline Dimensions, SOT523",
+    "manufacturer": "Diodes Incorporated",
+    "part_number": "DMG1012T",
+    "sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40",
+    "units": "mm"
+  },
+  "coordinate_system": {
+    "origin": "package center in XY at PCB seating plane",
+    "x": "pad 1 and 2 to pad 3",
+    "y": "pad 1 to pad 2",
+    "z": "positive above PCB"
+  },
+  "bounding_boxes_mm": {
+    "documented_body": {"size": {"x": 0.8, "y": 1.6, "z": 0.8}, "note": "E1 and D typical, A2 maximum"},
+    "terminal_inclusive": {"size": {"x": 1.6, "y": 1.6, "z": 0.8}, "note": "E and D typical, A2 maximum"}
+  },
+  "projections_mm": {
+    "top": {"axes": ["x", "y"], "bounds": [-0.8, -0.8, 0.8, 0.8]},
+    "front": {"axes": ["x", "z"], "bounds": [-0.8, 0, 0.8, 0.8]},
+    "side": {"axes": ["y", "z"], "bounds": [-0.8, 0, 0.8, 0.8]}
+  },
+  "connectivity_contract": {"housing": 1, "terminals": 3},
+  "checks": [
+    {"metric": "size_x", "expected_mm": 1.6, "tolerance_mm": 0.03, "evidence": "page 6 E typical"},
+    {"metric": "size_y", "expected_mm": 1.6, "tolerance_mm": 0.03, "evidence": "page 6 D typical"},
+    {"metric": "max_z", "expected_mm": 0.8, "tolerance_mm": 0.03, "evidence": "page 6 A2 maximum"},
+    {"metric": "min_z", "expected_mm": 0.0, "tolerance_mm": 0.02, "evidence": "page 6 seating plane"}
+  ],
+  "assumptions": [
+    "The molded body is rectangular rather than drafted and uses the documented nominal X/Y sizes.",
+    "Bent leads are simplified rectangles; only overall span, lead pitch, width, and thickness come from the package table.",
+    "A2 maximum sets model height for a conservative clearance envelope."
+  ]
+}

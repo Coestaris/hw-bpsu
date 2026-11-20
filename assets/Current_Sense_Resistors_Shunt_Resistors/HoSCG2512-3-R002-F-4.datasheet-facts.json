@@ -1,0 +1,151 @@
+{
+  "categories": [
+    "resistor"
+  ],
+  "category_facts": {
+    "resistor": {}
+  },
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "4a95fb47e05d6597d744252e26715d4b0a794c7edce16e06504593ec07d05187",
+          "method": "table",
+          "page": 1,
+          "section": "Part number"
+        }
+      ],
+      "family_members": [
+        "HoSCG2512-3-R002-F-4"
+      ],
+      "package_variant": "2512",
+      "requested_mpn": "HoSCG2512-3-R002-F-4",
+      "status": "exact"
+    },
+    "manufacturer": "Milliohm",
+    "pages": 7,
+    "path": "HoSCG2512-3-R002-F-4.pdf",
+    "sha256": "4a95fb47e05d6597d744252e26715d4b0a794c7edce16e06504593ec07d05187"
+  },
+  "extracted_at": "2026-10-27T20:11:00+00:00",
+  "extractor_version": "manual-2",
+  "family": "HoSCG2512",
+  "manufacturer": "Milliohm",
+  "missing": [
+    "Four-wire Kelvin layout must be verified at PCB level."
+  ],
+  "mpn": "HoSCG2512-3-R002-F-4",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "HoSCG2512-3-R002-F-4"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "4a95fb47e05d6597d744252e26715d4b0a794c7edce16e06504593ec07d05187",
+          "method": "table",
+          "page": 3,
+          "section": "Product structure and size"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "2512",
+      "package_body": {
+        "height_mm": 0.8,
+        "length_mm": 6.4,
+        "width_mm": 3.2
+      },
+      "pin_count": null,
+      "thermal_pad": false
+    }
+  ],
+  "pins": [],
+  "quality": {
+    "base_specs": 85,
+    "category_specs": 70,
+    "evidence": 90,
+    "identity": 95,
+    "overall": 85,
+    "pinout": 100
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "4a95fb47e05d6597d744252e26715d4b0a794c7edce16e06504593ec07d05187",
+          "method": "table",
+          "page": 1,
+          "section": "Part number"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "resistance",
+      "typ": 0.002,
+      "unit": "ohm"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "4a95fb47e05d6597d744252e26715d4b0a794c7edce16e06504593ec07d05187",
+          "method": "table",
+          "page": 1,
+          "section": "Part number"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1,
+      "min": -1,
+      "name": "tolerance",
+      "unit": "percent"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "4a95fb47e05d6597d744252e26715d4b0a794c7edce16e06504593ec07d05187",
+          "method": "table",
+          "page": 3,
+          "section": "Electrical Specifications"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 3,
+      "name": "rated_power",
+      "unit": "W"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "4a95fb47e05d6597d744252e26715d4b0a794c7edce16e06504593ec07d05187",
+          "method": "table",
+          "page": 3,
+          "section": "Electrical Specifications"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 170,
+      "min": -55,
+      "name": "operating_temperature",
+      "unit": "degC"
+    }
+  ],
+  "status": "active"
+}

@@ -1,0 +1,177 @@
+{
+  "categories": [
+    "capacitor"
+  ],
+  "category_facts": {
+    "capacitor": {
+      "dielectric": "X7R"
+    }
+  },
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "15246a554bc21ea32ddc8f4a217d7c18822dd84ab6cfbbd9ff02612b3d0572d9",
+          "method": "table",
+          "page": 1,
+          "section": "Samsung Part Number"
+        }
+      ],
+      "family_members": [
+        "CL05B104KO5NNNC"
+      ],
+      "package_variant": "0402",
+      "requested_mpn": "CL05B104KO5NNNC",
+      "status": "exact"
+    },
+    "manufacturer": "Samsung Electro-Mechanics",
+    "pages": 36,
+    "path": "CL05B104KO5NNNC.pdf",
+    "sha256": "15246a554bc21ea32ddc8f4a217d7c18822dd84ab6cfbbd9ff02612b3d0572d9"
+  },
+  "extracted_at": "2026-10-25T19:17:34.102104+00:00",
+  "extractor_version": "manual-2",
+  "family": "Samsung MLCC",
+  "manufacturer": "Samsung Electro-Mechanics",
+  "missing": [
+    "The manufacturer does not number the two symmetric capacitor terminals.",
+    "The specification PDF does not publish numerical DC-bias capacitance at the intended circuit voltage; use separate characteristic data or application evidence.",
+    "The specification PDF does not give a guaranteed aging rate or guaranteed effective capacitance after bias, temperature, tolerance, and aging.",
+    "No part-specific ESR, ESL, self-resonant frequency, or ripple-current limit is stated as a guaranteed numeric rating.",
+    "No SPICE or S-parameter model is identified in this specification PDF."
+  ],
+  "mpn": "CL05B104KO5NNNC",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "CL05B104KO5NNNC"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "15246a554bc21ea32ddc8f4a217d7c18822dd84ab6cfbbd9ff02612b3d0572d9",
+          "method": "table",
+          "page": 1,
+          "row": "0402",
+          "section": "Samsung Part Number"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "0402",
+      "package_body": {
+        "height_mm": 0.5,
+        "length_mm": 1.0,
+        "width_mm": 0.5
+      },
+      "pin_count": null,
+      "thermal_pad": false
+    }
+  ],
+  "pins": [],
+  "quality": {
+    "base_specs": 90,
+    "category_specs": 70,
+    "evidence": 95,
+    "identity": 95,
+    "overall": 85,
+    "pinout": 100
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "15246a554bc21ea32ddc8f4a217d7c18822dd84ab6cfbbd9ff02612b3d0572d9",
+          "method": "table",
+          "page": 1,
+          "section": "Samsung Part Number"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "capacitance",
+      "typ": 1e-07,
+      "unit": "F"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "15246a554bc21ea32ddc8f4a217d7c18822dd84ab6cfbbd9ff02612b3d0572d9",
+          "method": "table",
+          "page": 1,
+          "section": "Samsung Part Number"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 10,
+      "min": -10,
+      "name": "tolerance",
+      "unit": "percent"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "15246a554bc21ea32ddc8f4a217d7c18822dd84ab6cfbbd9ff02612b3d0572d9",
+          "method": "table",
+          "page": 1,
+          "section": "Samsung Part Number"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 16,
+      "name": "rated_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "15246a554bc21ea32ddc8f4a217d7c18822dd84ab6cfbbd9ff02612b3d0572d9",
+          "method": "table",
+          "page": 1,
+          "section": "Reliability Test"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 125,
+      "min": -55,
+      "name": "operating_temperature",
+      "unit": "degC"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "15246a554bc21ea32ddc8f4a217d7c18822dd84ab6cfbbd9ff02612b3d0572d9",
+          "method": "table",
+          "page": 1,
+          "section": "Temperature Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 15,
+      "min": -15,
+      "name": "temperature_capacitance_change",
+      "unit": "percent"
+    }
+  ],
+  "status": "active"
+}

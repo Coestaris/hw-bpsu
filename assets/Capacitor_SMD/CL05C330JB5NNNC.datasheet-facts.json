@@ -1,0 +1,423 @@
+{
+  "categories": [
+    "capacitor"
+  ],
+  "category_facts": {
+    "capacitor": {
+      "dielectric": "C0G"
+    }
+  },
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c1f6b7649e2dea0ecbf839f004d505aff595a527306fb9a5d934b422956aed69",
+          "method": "table",
+          "page": 1,
+          "section": "Samsung P/N; A. Samsung Part Number; B. Structure & Dimension"
+        }
+      ],
+      "family_members": [
+        "CL05C330JB5NNNC"
+      ],
+      "package_variant": "0402",
+      "requested_mpn": "CL05C330JB5NNNC",
+      "status": "exact"
+    },
+    "manufacturer": "Samsung Electro-Mechanics",
+    "pages": 36,
+    "path": "CL05C330JB5NNNC.pdf",
+    "sha256": "c1f6b7649e2dea0ecbf839f004d505aff595a527306fb9a5d934b422956aed69"
+  },
+  "extracted_at": "2026-11-18T11:03:00.954860+00:00",
+  "extractor_version": "component-review-2026-11-18",
+  "manufacturer": "Samsung Electro-Mechanics",
+  "missing": [
+    "Manufacturer does not designate terminal numbers for this symmetric unpolarized capacitor.",
+    "No exact-MPN ESR, ESL, self-resonant frequency, or ripple-current limit is tabulated.",
+    "Generic manual examples do not provide exact-MPN impedance or SPICE models.",
+    "No exact-MPN capacitance versus frequency or bias table is supplied beyond the stated C0G temperature characteristic."
+  ],
+  "mpn": "CL05C330JB5NNNC",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "CL05C330JB5NNNC"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c1f6b7649e2dea0ecbf839f004d505aff595a527306fb9a5d934b422956aed69",
+          "method": "table",
+          "page": 1,
+          "section": "B. Structure & Dimension"
+        }
+      ],
+      "manufacturer_name": "0402",
+      "package_body": {
+        "height_mm": 0.5,
+        "length_mm": 1.0,
+        "width_mm": 0.5
+      },
+      "pin_count": null
+    }
+  ],
+  "pins": [],
+  "quality": {
+    "base_specs": 95,
+    "category_specs": 85,
+    "evidence": 95,
+    "identity": 100,
+    "overall": 90,
+    "pinout": 80
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "measurement_frequency",
+          "unit": "Hz",
+          "value": 1000000.0
+        },
+        {
+          "operator": "range",
+          "parameter": "ac_test_voltage",
+          "unit": "Vrms",
+          "value": [
+            0.5,
+            5
+          ]
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c1f6b7649e2dea0ecbf839f004d505aff595a527306fb9a5d934b422956aed69",
+          "method": "table",
+          "page": 1,
+          "section": "A. Samsung Part Number; C. Capacitance"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "capacitance",
+      "typ": 3.3e-11,
+      "unit": "F"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c1f6b7649e2dea0ecbf839f004d505aff595a527306fb9a5d934b422956aed69",
+          "method": "table",
+          "page": 1,
+          "section": "A. Capacitance tolerance"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 5,
+      "min": -5,
+      "name": "tolerance",
+      "unit": "percent"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c1f6b7649e2dea0ecbf839f004d505aff595a527306fb9a5d934b422956aed69",
+          "method": "table",
+          "page": 1,
+          "section": "A. Rated Voltage"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 50,
+      "name": "rated_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c1f6b7649e2dea0ecbf839f004d505aff595a527306fb9a5d934b422956aed69",
+          "method": "table",
+          "page": 2,
+          "section": "C. Temperature Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 125,
+      "min": -55,
+      "name": "operating_temperature",
+      "unit": "degC"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "applied_voltage",
+          "unit": "V",
+          "value": 50
+        },
+        {
+          "operator": "range",
+          "parameter": "charging_time",
+          "unit": "s",
+          "value": [
+            60,
+            120
+          ]
+        }
+      ],
+      "confidence": "high",
+      "derivation": {
+        "expression": "min(10000 Mohm, 500 Mohm*uF / 3.3e-05 uF) = 10000 Mohm",
+        "inputs": [
+          "C. Insulation Resistance",
+          "nominal capacitance"
+        ]
+      },
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c1f6b7649e2dea0ecbf839f004d505aff595a527306fb9a5d934b422956aed69",
+          "method": "table",
+          "page": 2,
+          "section": "C. Insulation Resistance"
+        }
+      ],
+      "fact_kind": "derived",
+      "min": 10000000000.0,
+      "name": "insulation_resistance",
+      "unit": "ohm"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "purpose",
+          "unit": null,
+          "value": "Qualification test, not an operating-voltage rating"
+        }
+      ],
+      "confidence": "high",
+      "derivation": {
+        "expression": "3 * 50 V = 150 V",
+        "inputs": [
+          "C. Withstanding Voltage test multiplier",
+          "A. Rated Voltage"
+        ]
+      },
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c1f6b7649e2dea0ecbf839f004d505aff595a527306fb9a5d934b422956aed69",
+          "method": "table",
+          "page": 2,
+          "section": "C. Withstanding Voltage"
+        }
+      ],
+      "fact_kind": "derived",
+      "min": 150,
+      "name": "dielectric_withstand_test_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "board_deflection",
+          "unit": "mm",
+          "value": 1
+        },
+        {
+          "operator": "=",
+          "parameter": "deflection_rate",
+          "unit": "mm/s",
+          "value": 1
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c1f6b7649e2dea0ecbf839f004d505aff595a527306fb9a5d934b422956aed69",
+          "method": "table",
+          "page": 2,
+          "section": "C. Bending Strength"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 5,
+      "min": -5,
+      "name": "bending_capacitance_change",
+      "unit": "percent"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "temperature",
+          "unit": "degC",
+          "value": 40
+        },
+        {
+          "operator": "range",
+          "parameter": "relative_humidity",
+          "unit": "percent",
+          "value": [
+            90,
+            95
+          ]
+        },
+        {
+          "operator": "=",
+          "parameter": "duration",
+          "unit": "h",
+          "value": 500
+        },
+        {
+          "operator": "=",
+          "parameter": "voltage",
+          "unit": "V",
+          "value": 50
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c1f6b7649e2dea0ecbf839f004d505aff595a527306fb9a5d934b422956aed69",
+          "method": "table",
+          "page": 2,
+          "section": "C. Moisture Resistance"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 7.5,
+      "min": -7.5,
+      "name": "moisture_test_capacitance_change",
+      "unit": "percent"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "temperature",
+          "unit": "degC",
+          "value": 125
+        },
+        {
+          "operator": "=",
+          "parameter": "duration",
+          "unit": "h",
+          "value": 1000
+        },
+        {
+          "operator": "=",
+          "parameter": "voltage",
+          "unit": "V",
+          "value": 100
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c1f6b7649e2dea0ecbf839f004d505aff595a527306fb9a5d934b422956aed69",
+          "method": "table",
+          "page": 2,
+          "section": "C. High Temperature Resistance"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 3,
+      "min": -3,
+      "name": "endurance_capacitance_change",
+      "unit": "percent"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "range",
+          "parameter": "temperature",
+          "unit": "degC",
+          "value": [
+            -55,
+            125
+          ]
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c1f6b7649e2dea0ecbf839f004d505aff595a527306fb9a5d934b422956aed69",
+          "method": "table",
+          "page": 2,
+          "section": "C. Temperature Characteristics C0G -55 to 125 C"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 30,
+      "name": "temperature_coefficient_magnitude",
+      "unit": "ppm/degC"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "measurement_frequency",
+          "unit": "Hz",
+          "value": 1000000.0
+        },
+        {
+          "operator": "range",
+          "parameter": "ac_test_voltage",
+          "unit": "Vrms",
+          "value": [
+            0.5,
+            5
+          ]
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c1f6b7649e2dea0ecbf839f004d505aff595a527306fb9a5d934b422956aed69",
+          "method": "table",
+          "page": 2,
+          "section": "C. Q, 1 MHz, 0.5 to 5 Vrms"
+        }
+      ],
+      "fact_kind": "fact",
+      "min": 1000,
+      "name": "quality_factor",
+      "unit": null
+    }
+  ],
+  "warnings": [
+    "Qualification test voltages are not continuous operating ratings."
+  ]
+}

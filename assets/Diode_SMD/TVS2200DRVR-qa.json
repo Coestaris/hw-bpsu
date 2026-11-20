@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "source": {
+    "path": "TVS2200.pdf",
+    "page": "18-19, DRV0006A package outline and land pattern",
+    "manufacturer": "Texas Instruments",
+    "part_number": "TVS2200DRVR",
+    "sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+    "units": "mm"
+  },
+  "coordinate_system": {
+    "origin": "package and exposed-pad center",
+    "x": "right in package bottom view",
+    "y": "up in package bottom view",
+    "z": "positive above PCB seating plane"
+  },
+  "datasheet_bounding_boxes_mm": {
+    "documented_body": {
+      "size": {
+        "x": 2.0,
+        "y": 2.0,
+        "z": 0.75
+      },
+      "tolerance": {
+        "x": 0.1,
+        "y": 0.1,
+        "z": 0.05
+      }
+    },
+    "documented_ep": {
+      "size": {
+        "x": 1.0,
+        "y": 1.6
+      },
+      "tolerance": {
+        "x": 0.1,
+        "y": 0.1
+      }
+    }
+  },
+  "datasheet_projections_mm": {
+    "top": {
+      "axes": [
+        "x",
+        "y"
+      ],
+      "bounds": [
+        -1.0,
+        -1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "front": {
+      "axes": [
+        "x",
+        "z"
+      ],
+      "bounds": [
+        -1.0,
+        0.0,
+        1.0,
+        0.75
+      ]
+    },
+    "side": {
+      "axes": [
+        "y",
+        "z"
+      ],
+      "bounds": [
+        -1.0,
+        0.0,
+        1.0,
+        0.75
+      ]
+    }
+  },
+  "model": {
+    "bbox_mm": {
+      "max": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.75
+      },
+      "min": {
+        "x": -1.0,
+        "y": -1.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 2.0,
+        "y": 2.0,
+        "z": 0.75
+      }
+    },
+    "solid_count": 23,
+    "valid": true,
+    "step_color_count": 2,
+    "connectivity_contract": {
+      "housing": 1,
+      "terminals": 7
+    },
+    "path": "assets/Diode_SMD/TVS2200DRVR.stpz"
+  },
+  "footprint": {
+    "status": "not_available",
+    "reason": "No placed PCB instance was supplied for footprint overlay."
+  },
+  "checks": [
+    {
+      "metric": "size_x",
+      "expected_mm": 2.0,
+      "tolerance_mm": 0.03,
+      "evidence": "page 18 nominal width",
+      "actual_mm": 2.0,
+      "passed": true
+    },
+    {
+      "metric": "size_y",
+      "expected_mm": 2.0,
+      "tolerance_mm": 0.03,
+      "evidence": "page 18 nominal length",
+      "actual_mm": 2.0,
+      "passed": true
+    },
+    {
+      "metric": "max_z",
+      "expected_mm": 0.75,
+      "tolerance_mm": 0.03,
+      "evidence": "page 18 0.7-0.8 mm body height",
+      "actual_mm": 0.75,
+      "passed": true
+    },
+    {
+      "metric": "min_z",
+      "expected_mm": 0.0,
+      "tolerance_mm": 0.02,
+      "evidence": "page 18 seating plane",
+      "actual_mm": 0.0,
+      "passed": true
+    }
+  ],
+  "artifacts": {
+    "top": "assets/Diode_SMD/TVS2200DRVR-top.svg",
+    "front": "assets/Diode_SMD/TVS2200DRVR-front.svg",
+    "side": "assets/Diode_SMD/TVS2200DRVR-side.svg"
+  },
+  "status": "passed"
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "source": {
+    "path": "UJC-H-G-SMT-2-P6-TR.pdf",
+    "page": "2-3, mechanical drawing and recommended PCB layout",
+    "drawing_date": "2024-09-12",
+    "manufacturer": "Same Sky",
+    "part_number": "UJC-H-G-SMT-2-P6-TR",
+    "sha256": "790d409e47ace3bcbf343d73f7772d9d6fde6d9acbfb10730113937141a413ad",
+    "units": "mm"
+  },
+  "coordinate_system": {
+    "origin": "center of the six-contact footprint row",
+    "x": "B12 on negative X, A12 on positive X in page-3 top view",
+    "y": "positive toward the connector mating edge",
+    "z": "positive above PCB seating plane"
+  },
+  "bounding_boxes_mm": {
+    "documented_outer_shell": {"size": {"x": 8.94, "y": 6.90, "z": 3.16}, "tolerance": {"x": 0.20, "y": 0.20, "z": 0.20}},
+    "modeled_shell_stakes": {"z_min": -2.0, "note": "2.0 mm protrusion shown in side view, simplified rectangular stakes"}
+  },
+  "projections_mm": {
+    "top": {"axes": ["x", "y"], "bounds": [-4.47, -0.50, 4.47, 6.40]},
+    "front": {"axes": ["x", "z"], "bounds": [-4.47, -2.0, 4.47, 3.16]},
+    "side": {"axes": ["y", "z"], "bounds": [-0.50, -2.0, 6.40, 3.16]}
+  },
+  "connectivity_contract": {"housing": 1, "shell": 1, "contacts": 6},
+  "checks": [
+    {"metric": "size_x", "expected_mm": 8.94, "tolerance_mm": 0.05, "evidence": "page 2 outer width"},
+    {"metric": "size_y", "expected_mm": 6.90, "tolerance_mm": 0.05, "evidence": "page 2 outer depth"},
+    {"metric": "max_z", "expected_mm": 3.16, "tolerance_mm": 0.03, "evidence": "page 2 side view"},
+    {"metric": "min_z", "expected_mm": -2.0, "tolerance_mm": 0.03, "evidence": "page 2 shell stake below body"}
+  ],
+  "assumptions": [
+    "Shell wall and contact metal thickness are visual approximations.",
+    "Rectangular shell stakes replace formed metal curves; centers match page-3 PCB layout.",
+    "Plastic insert is a visual envelope within the documented shell."
+  ]
+}

@@ -1,0 +1,170 @@
+(footprint
+	"SameSky_UJC-H-G-SMT-2-P6-TR"
+	(version 20241229)
+	(generator "pcbnew")
+	(layer "F.Cu")
+	(descr "")
+	(attr through_hole)
+	(property
+		"Reference"
+		"REF**"
+		(at 0 -3 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property
+		"Value"
+		"SameSky_UJC-H-G-SMT-2-P6-TR"
+		(at 0 3 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -4.47 -0.5)
+		(end 4.47 -0.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start 4.47 -0.5)
+		(end 4.47 6.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start 4.47 6.4)
+		(end -4.47 6.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start -4.47 6.4)
+		(end -4.47 -0.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+	)
+	(pad
+		"B12"
+		smd
+		roundrect
+		(at -2.75 0)
+		(size 0.8 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"B9"
+		smd
+		roundrect
+		(at -1.52 0)
+		(size 0.76 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"A5"
+		smd
+		roundrect
+		(at -0.5 0)
+		(size 0.7 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"B5"
+		smd
+		roundrect
+		(at 0.5 0)
+		(size 0.7 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"A9"
+		smd
+		roundrect
+		(at 1.52 0)
+		(size 0.76 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"A12"
+		smd
+		roundrect
+		(at 2.75 0)
+		(size 0.8 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad
+		"SH"
+		thru_hole
+		oval
+		(at -4.32 0)
+		(size 1.1 1.7)
+		(layers "*.Cu" "*.Mask")
+		(drill oval 0.6 1.2)
+	)
+	(pad
+		"SH"
+		thru_hole
+		oval
+		(at 4.32 0)
+		(size 1.1 1.7)
+		(layers "*.Cu" "*.Mask")
+		(drill oval 0.6 1.2)
+	)
+	(pad
+		"SH"
+		thru_hole
+		oval
+		(at -4.32 3.8)
+		(size 1.1 1.7)
+		(layers "*.Cu" "*.Mask")
+		(drill oval 0.6 1.2)
+	)
+	(pad
+		"SH"
+		thru_hole
+		oval
+		(at 4.32 3.8)
+		(size 1.1 1.7)
+		(layers "*.Cu" "*.Mask")
+		(drill oval 0.6 1.2)
+	)
+
+	(model
+		"${KIPRJMOD}/../../assets/Connector_USB/UJC-H-G-SMT-2-P6-TR.stpz"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	))
