@@ -21,12 +21,14 @@ flowchart LR
 
 ## Sources
 
-- [KiCad 10 project](hardware/rev1/bpsu.kicad_pro) and [detailed architecture notes](hardware/rev1/README.md)
+- [KiCad 10 project](hardware/rev1/bpsu.kicad_pro)
 - [Mechanical sources](mechanical/), including the [5S3P battery assembly](mechanical/battery_5s3p/)
 - Project-owned component models, datasheets, and evidence in [assets](assets/)
+
+The battery connection is intended for a pack with suitable cell protection and balancing. The controller is intended to sequence outputs and shed nonessential loads during a source interruption.
 
 The schematic, layout, and mechanical work remain under development. Existing exported mechanical models are included alongside their source documents.
 
 ## Working with the design
 
-Run `git lfs pull` after cloning. KiCad sources and required assets can be used without initializing `infra`. Maintainer tools require access to the pinned private submodule; see [development tooling](docs/development.md).
+Run `git lfs pull` after cloning. KiCad sources and required assets can be used without initializing `infra`. Maintainer tools require access to the pinned private submodule.
