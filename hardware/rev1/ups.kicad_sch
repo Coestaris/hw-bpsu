@@ -7339,6 +7339,94 @@
 				)
 			)
 		)
+		(property "JLCPCB Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210201001_Samsung-Electro-Mechanics-CL05B104KB5NNNC_C960916.pdf"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Type" "Extended"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CL05B104KB5NNNC"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C960916"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C960916"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL05B104KB5NNNC.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "58fbcabf-9e7d-48c0-8113-6a2548fdff41")
 		)
@@ -7353,95 +7441,7 @@
 				)
 			)
 		)
-	
-		(property
-			"JLCPCB Datasheet"
-			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210201001_Samsung-Electro-Mechanics-CL05B104KB5NNNC_C960916.pdf"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"JLCPCB Part Type"
-			"Extended"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Part Number"
-			"CL05B104KB5NNNC"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer"
-			"Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"LCSC"
-			"C960916"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"LCSC Part #"
-			"C960916"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL05B104KB5NNNC.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 139.7 115.57 0)
@@ -7697,6 +7697,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL21B105KBFNNNE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8f037fc1-5a67-4e1b-859f-366bc31b4e77")
 		)
@@ -7711,29 +7733,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL21B105KBFNNNE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 144.78 212.09 0)
@@ -8028,6 +8028,127 @@
 				(justify left)
 			)
 		)
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0402WGF1502TCE_C25756.pdf"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Type" "Basic"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "0402WGF1502TCE"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25756"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25756"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TCR" "100ppm/°C max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Working Voltage" "50V max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "62.5mW max (ambient_temperature <= 70 degC)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 155°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1502TCE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8d7ed53f-aa0a-4fb1-a4d2-5cae9ca11009")
 		)
@@ -8042,128 +8163,7 @@
 				)
 			)
 		)
-	
-		(property
-			"JLCPCB Datasheet"
-			"https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0402WGF1502TCE_C25756.pdf"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"JLCPCB Part Type"
-			"Basic"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Part Number"
-			"0402WGF1502TCE"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer"
-			"UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"LCSC"
-			"C25756"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"LCSC Part #"
-			"C25756"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"TCR"
-			"100ppm/°C max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Maximum Working Voltage"
-			"50V max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Rated Power"
-			"62.5mW max (ambient_temperature <= 70 degC)"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 155°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1502TCE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 161.29 76.2 0)
@@ -8385,6 +8385,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "abc21d7c-f1ac-42ba-b3b5-3a46efe8f4e3")
 		)
@@ -8399,29 +8421,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 250.19 74.93 0)
@@ -8643,6 +8643,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c41d1838-e26d-4b66-9d6d-bb378afa8785")
 		)
@@ -8657,29 +8679,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 123.19 76.2 0)
@@ -8901,6 +8901,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "6a7c12a7-311e-49b4-a3bd-6fd5b59727a4")
 		)
@@ -8915,29 +8937,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 304.8 163.83 0)
@@ -9327,6 +9327,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8e62d668-cd2a-4573-986d-e6812e9b7d59")
 		)
@@ -9341,29 +9363,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 300.99 74.93 0)
@@ -9585,6 +9585,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "370de849-3dab-488e-9389-685724407ea1")
 		)
@@ -9599,29 +9621,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:L")
 		(at 198.12 105.41 90)
@@ -10185,6 +10185,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "99ac9fc9-8169-42f8-83d7-bc7d9855d0ad")
 		)
@@ -10199,29 +10221,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "BPSU:AO4407A_DGS_Electrical")
 		(at 254 107.95 90)
@@ -10353,6 +10353,61 @@
 				)
 			)
 		)
+		(property "RDS(on)" "8.5mOhm typ, 11mOhm max (gate_source_voltage = -20 V; drain_current = -12 A); 10mOhm typ, 13mOhm max (gate_source_voltage = -10 V; drain_current = -12 A); 12.7mOhm typ, 17mOhm max (gate_source_voltage = -6 V; drain_current = -10 A)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Absolute Maximum VGS" "-25 to 25V"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Absolute Maximum VDS" "-30V min"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Transistor_FET/AO4407A.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "SOIC-8"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "8"
 			(uuid "59a78be3-b4f9-4f4d-ab15-472eae8c52ef")
 		)
@@ -10385,62 +10440,7 @@
 				)
 			)
 		)
-	
-		(property
-			"RDS(on)"
-			"8.5mOhm typ, 11mOhm max (gate_source_voltage = -20 V; drain_current = -12 A); 10mOhm typ, 13mOhm max (gate_source_voltage = -10 V; drain_current = -12 A); 12.7mOhm typ, 17mOhm max (gate_source_voltage = -6 V; drain_current = -10 A)"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Absolute Maximum VGS"
-			"-25 to 25V"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Absolute Maximum VDS"
-			"-30V min"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Transistor_FET/AO4407A.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Package"
-			"SOIC-8"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 246.38 93.98 180)
@@ -10741,6 +10741,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 85°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL31A475KBHNNNE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "10fba764-de1c-4da8-a0b1-01b634f8561a")
 		)
@@ -10755,29 +10777,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 85°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL31A475KBHNNNE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "BPSU:BQ25730RSNR")
 		(at 198.12 176.53 0)
@@ -10836,6 +10836,39 @@
 		)
 		(property "Description" "TI 1-5S NVDC buck-boost charger with BATFET power path, RSN WQFN-32; JLC sourcing unverified"
 			(at 198.12 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WQFN-32, RSN, 4x4mm"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "BQ25730RSNR"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10952,40 +10985,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Package"
-			"WQFN-32, RSN, 4x4mm"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Part Number"
-			"BQ25730RSNR"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer"
-			"Texas Instruments"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 134.62 208.28 0)
@@ -11076,6 +11076,127 @@
 				(justify left)
 			)
 		)
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF4022TCE_C25893.pdf"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Type" "Extended"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "0402WGF4022TCE"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25893"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25893"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TCR" "100ppm/°C max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Working Voltage" "50V max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "62.5mW max (ambient_temperature <= 70 degC)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 155°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF4022TCE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "640f8f02-d13d-4a6c-8a95-260c0463a22c")
 		)
@@ -11090,128 +11211,7 @@
 				)
 			)
 		)
-	
-		(property
-			"JLCPCB Datasheet"
-			"https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF4022TCE_C25893.pdf"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"JLCPCB Part Type"
-			"Extended"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Part Number"
-			"0402WGF4022TCE"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer"
-			"UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"LCSC"
-			"C25893"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"LCSC Part #"
-			"C25893"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"TCR"
-			"100ppm/°C max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Maximum Working Voltage"
-			"50V max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Rated Power"
-			"62.5mW max (ambient_temperature <= 70 degC)"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 155°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF4022TCE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 134.62 223.52 0)
@@ -11511,6 +11511,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e4bee2ff-b435-4ae5-86f5-1fa35de85799")
 		)
@@ -11525,29 +11547,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 96.52 125.73 0)
@@ -11972,6 +11972,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5377ec9e-33ae-4696-872a-f2e8a86abe6f")
 		)
@@ -11986,29 +12008,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 326.39 113.03 0)
@@ -12230,6 +12230,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1a982964-4832-44eb-a22f-54d6a015a399")
 		)
@@ -12244,29 +12266,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 111.76 167.64 90)
@@ -12375,6 +12375,94 @@
 				)
 			)
 		)
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05C101JB5NNNC_C26409.pdf"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Type" "Extended"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CL05C101JB5NNNC"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C26409"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C26409"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL05C101JB5NNNC.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1a96beca-bd3a-41ed-9083-8c5506c54cb6")
 		)
@@ -12389,95 +12477,7 @@
 				)
 			)
 		)
-	
-		(property
-			"JLCPCB Datasheet"
-			"https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05C101JB5NNNC_C26409.pdf"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"JLCPCB Part Type"
-			"Extended"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Part Number"
-			"CL05C101JB5NNNC"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer"
-			"Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"LCSC"
-			"C26409"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"LCSC Part #"
-			"C26409"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL05C101JB5NNNC.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 316.23 120.65 0)
@@ -12777,6 +12777,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 85°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL31A475KBHNNNE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3203753a-7b15-4fa5-bf6a-c6367e74efdf")
 		)
@@ -12791,29 +12813,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 85°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL31A475KBHNNNE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "BPSU:AONR66406_DGS_Electrical")
 		(at 237.49 107.95 270)
@@ -12957,6 +12957,17 @@
 				)
 			)
 		)
+		(property "Package" "DFN-8(3x3)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "426d39fe-811a-4123-a227-dd7dff241811")
 		)
@@ -12992,18 +13003,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Package"
-			"DFN-8(3x3)"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 113.03 223.52 0)
@@ -13381,6 +13381,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a16d1f0d-b246-4117-9ebd-b63dacafb6e6")
 		)
@@ -13395,29 +13417,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 134.62 217.17 0)
@@ -13945,6 +13945,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5246a5e4-5907-439d-8f80-93a8ee3ea9f5")
 		)
@@ -13959,29 +13981,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 97.79 76.2 0)
@@ -14203,6 +14203,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "adb1c701-ca4a-46f3-b116-859460a87954")
 		)
@@ -14217,29 +14239,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_name "AONR66406_DGS_Electrical_2")
 		(lib_id "BPSU:AONR66406_DGS_Electrical")
@@ -14382,6 +14382,17 @@
 				)
 			)
 		)
+		(property "Package" "DFN-8(3x3)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "24b15cdd-aeaa-4e1c-924f-9ebc1a32d866")
 		)
@@ -14417,18 +14428,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Package"
-			"DFN-8(3x3)"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 124.46 212.09 0)
@@ -14540,6 +14540,94 @@
 				)
 			)
 		)
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1811151137_Samsung-Electro-Mechanics-CL05C330JB5NNNC_C70465.pdf"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Type" "Extended"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CL05C330JB5NNNC"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C70465"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C70465"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL05C330JB5NNNC.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "23a0a4e8-0185-497b-963d-0804e034abd7")
 		)
@@ -14554,95 +14642,7 @@
 				)
 			)
 		)
-	
-		(property
-			"JLCPCB Datasheet"
-			"https://www.lcsc.com/datasheet/lcsc_datasheet_1811151137_Samsung-Electro-Mechanics-CL05C330JB5NNNC_C70465.pdf"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"JLCPCB Part Type"
-			"Extended"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Part Number"
-			"CL05C330JB5NNNC"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer"
-			"Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"LCSC"
-			"C70465"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"LCSC Part #"
-			"C70465"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL05C330JB5NNNC.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 111.76 175.26 90)
@@ -14728,6 +14728,127 @@
 				)
 			)
 		)
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205312300_UNI-ROYAL-Uniroyal-Elec-0402WGF1913TCE_C270632.pdf"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Type" "Extended"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "0402WGF1913TCE"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C270632"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C270632"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TCR" "100ppm/°C max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Working Voltage" "50V max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "62.5mW max (ambient_temperature <= 70 degC)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 155°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1913TCE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2724b720-60b4-49be-880d-03f72f956661")
 		)
@@ -14742,128 +14863,7 @@
 				)
 			)
 		)
-	
-		(property
-			"JLCPCB Datasheet"
-			"https://www.lcsc.com/datasheet/lcsc_datasheet_2205312300_UNI-ROYAL-Uniroyal-Elec-0402WGF1913TCE_C270632.pdf"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"JLCPCB Part Type"
-			"Extended"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Part Number"
-			"0402WGF1913TCE"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer"
-			"UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"LCSC"
-			"C270632"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"LCSC Part #"
-			"C270632"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"TCR"
-			"100ppm/°C max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Maximum Working Voltage"
-			"50V max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Rated Power"
-			"62.5mW max (ambient_temperature <= 70 degC)"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 155°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1913TCE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 205.74 118.11 0)
@@ -15531,6 +15531,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL05B103KB5NNNC.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f2378cb9-ea4e-4a58-b094-aa1f46ae0106")
 		)
@@ -15545,29 +15567,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL05B103KB5NNNC.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 304.8 113.03 0)
@@ -15789,6 +15789,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1d9f2c01-aba8-40ad-b482-4efc5e0c0100")
 		)
@@ -15803,29 +15825,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 133.35 173.99 90)
@@ -15934,6 +15934,94 @@
 				)
 			)
 		)
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05C101JB5NNNC_C26409.pdf"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Type" "Extended"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CL05C101JB5NNNC"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C26409"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C26409"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL05C101JB5NNNC.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a0ccea67-a8e7-4952-88a4-b118926b13b4")
 		)
@@ -15948,95 +16036,7 @@
 				)
 			)
 		)
-	
-		(property
-			"JLCPCB Datasheet"
-			"https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05C101JB5NNNC_C26409.pdf"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"JLCPCB Part Type"
-			"Extended"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Part Number"
-			"CL05C101JB5NNNC"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer"
-			"Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"LCSC"
-			"C26409"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"LCSC Part #"
-			"C26409"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL05C101JB5NNNC.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "BPSU:VSYS")
 		(at 246.38 92.71 0)
@@ -16440,6 +16440,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "366d571d-ab07-4308-b1b2-73cfa9cfd634")
 		)
@@ -16454,29 +16476,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_name "RLM25FECR010_1")
 		(lib_id "BPSU:RLM25FECR010")
@@ -16563,6 +16563,116 @@
 				)
 			)
 		)
+		(property "JLCPCB Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_YAGEO-PA2512FKE7T0R01E_C375691.pdf"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Type" "Extended"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "PA2512FKE7T0R01E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C375691"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C375691"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TCR" "-50 to 50ppm/°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "3000mW max (ambient_temperature = 70 degC)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 170°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Current_Sense_Resistors_Shunt_Resistors/PA2512FKE7T0R01E.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "90e4cc41-264f-497c-88a8-0d899e2b99ce")
 		)
@@ -16577,117 +16687,7 @@
 				)
 			)
 		)
-	
-		(property
-			"JLCPCB Datasheet"
-			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_YAGEO-PA2512FKE7T0R01E_C375691.pdf"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"JLCPCB Part Type"
-			"Extended"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Part Number"
-			"PA2512FKE7T0R01E"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer"
-			"YAGEO"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"LCSC"
-			"C375691"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"LCSC Part #"
-			"C375691"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"TCR"
-			"-50 to 50ppm/°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Rated Power"
-			"3000mW max (ambient_temperature = 70 degC)"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 170°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Current_Sense_Resistors_Shunt_Resistors/PA2512FKE7T0R01E.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 275.59 68.58 0)
@@ -17080,6 +17080,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL21B105KBFNNNE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "07f276d4-8dca-456a-af18-aa2ec8dab4f3")
 		)
@@ -17094,29 +17116,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL21B105KBFNNNE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 85.09 76.2 0)
@@ -17338,6 +17338,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9534f79a-71e2-4aad-9590-391a2ac96111")
 		)
@@ -17352,29 +17374,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+BATT")
 		(at 316.23 96.52 0)
@@ -17626,6 +17626,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL05B103KB5NNNC.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "77fccbc6-3b8e-46d0-aada-f3a08d3e1511")
 		)
@@ -17640,29 +17662,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL05B103KB5NNNC.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 199.39 220.98 0)
@@ -17962,6 +17962,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1e3c8790-c4cd-4a29-aff4-0b203eaa783a")
 		)
@@ -17976,29 +17998,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 128.27 115.57 0)
@@ -18375,6 +18375,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ab98b511-3072-49ac-bf14-a5a357add047")
 		)
@@ -18389,29 +18411,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 220.98 132.08 0)
@@ -18789,6 +18789,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "dcf1d3fb-17f5-479d-a019-d3822632dea3")
 		)
@@ -18803,29 +18825,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 100.33 113.03 0)
@@ -19073,6 +19073,17 @@
 				)
 			)
 		)
+		(property "Package" "DFN-8(3x3)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "e820a7c1-c768-4f11-ae0f-2c9ee8a3a314")
 		)
@@ -19108,18 +19119,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Package"
-			"DFN-8(3x3)"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 279.4 182.88 0)
@@ -19602,6 +19602,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0a6fda7f-30fd-40e9-87f0-8e0d66213903")
 		)
@@ -19616,29 +19638,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_name "AONR66406_DGS_Electrical_3")
 		(lib_id "BPSU:AONR66406_DGS_Electrical")
@@ -19782,6 +19782,17 @@
 				)
 			)
 		)
+		(property "Package" "DFN-8(3x3)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "e3ab0b30-5b1a-43b0-9027-a9de63dc7083")
 		)
@@ -19817,18 +19828,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Package"
-			"DFN-8(3x3)"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 304.8 179.07 180)
@@ -20155,6 +20155,50 @@
 				)
 			)
 		)
+		(property "Rated Ripple Current" "2.65A max (frequency = 100000 Hz; temperature = 105 degC)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ESR" "35mΩ max (frequency = 100000 Hz)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 105°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/MA35V47M6X6.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4fa60739-9a01-49b6-9c00-eb2b82af5128")
 		)
@@ -20169,51 +20213,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Rated Ripple Current"
-			"2.65A max (frequency = 100000 Hz; temperature = 105 degC)"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"ESR"
-			"35mΩ max (frequency = 100000 Hz)"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 105°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/MA35V47M6X6.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 135.89 76.2 0)
@@ -20435,6 +20435,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ff2fb6fc-e1bb-43d0-92eb-b61d4db7b71b")
 		)
@@ -20449,29 +20471,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 114.3 125.73 0)
@@ -20819,6 +20819,50 @@
 				)
 			)
 		)
+		(property "Rated Ripple Current" "2.65A max (frequency = 100000 Hz; temperature = 105 degC)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ESR" "35mΩ max (frequency = 100000 Hz)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 105°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/MA35V47M6X6.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a4566492-3e9c-4d19-8f0c-7e4a30a182ec")
 		)
@@ -20833,51 +20877,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Rated Ripple Current"
-			"2.65A max (frequency = 100000 Hz; temperature = 105 degC)"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"ESR"
-			"35mΩ max (frequency = 100000 Hz)"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 105°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/MA35V47M6X6.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 336.55 113.03 0)
@@ -21099,6 +21099,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "17281e50-9c9a-4697-9b6d-cca94211e1f6")
 		)
@@ -21113,29 +21135,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "BPSU:RLM25FECR010")
 		(at 105.41 101.6 270)
@@ -21220,6 +21220,116 @@
 				)
 			)
 		)
+		(property "JLCPCB Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_YAGEO-PA2512FKE7T0R01E_C375691.pdf"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Type" "Extended"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "PA2512FKE7T0R01E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C375691"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C375691"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TCR" "-50 to 50ppm/°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "3000mW max (ambient_temperature = 70 degC)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 170°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Current_Sense_Resistors_Shunt_Resistors/PA2512FKE7T0R01E.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9f0ffe7d-1292-45d4-9d20-c34d1a40b220")
 		)
@@ -21234,117 +21344,7 @@
 				)
 			)
 		)
-	
-		(property
-			"JLCPCB Datasheet"
-			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_YAGEO-PA2512FKE7T0R01E_C375691.pdf"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"JLCPCB Part Type"
-			"Extended"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Part Number"
-			"PA2512FKE7T0R01E"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer"
-			"YAGEO"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"LCSC"
-			"C375691"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"LCSC Part #"
-			"C375691"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"TCR"
-			"-50 to 50ppm/°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Rated Power"
-			"3000mW max (ambient_temperature = 70 degC)"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 170°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Current_Sense_Resistors_Shunt_Resistors/PA2512FKE7T0R01E.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:VBUS")
 		(at 77.47 67.31 0)
@@ -21904,6 +21904,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "320c96f3-fe2a-405d-b448-f975cbd303da")
 		)
@@ -21918,29 +21940,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL32B106KBJNNNE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(sheet_instances
 		(path "/"
 			(page "2")

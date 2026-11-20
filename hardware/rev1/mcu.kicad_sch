@@ -2022,6 +2022,12 @@
 		(uuid "0c9d4e61-ec3f-4792-bd15-4c9a7523e9e9")
 	)
 	(junction
+		(at 320.04 172.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "17f4fb53-b3d5-4c61-bd6c-177bc95f30f8")
+	)
+	(junction
 		(at 256.54 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2154,12 +2160,6 @@
 		(uuid "e95fe77f-45cd-42a7-ad7a-07f83a386904")
 	)
 	(junction
-		(at 320.04 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ed1df284-eb22-4352-a061-f40c67691766")
-	)
-	(junction
 		(at 309.88 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2194,8 +2194,8 @@
 		(uuid "0fd8dac5-e418-40f8-965a-ebdea119368d")
 	)
 	(no_connect
-		(at 227.33 172.72)
-		(uuid "23ae5358-5fa3-4c6e-8399-0d0e91b76035")
+		(at 227.33 154.94)
+		(uuid "bcc7a251-1834-49d1-9666-a2f3845b1ad2")
 	)
 	(wire
 		(pts
@@ -2259,16 +2259,6 @@
 	)
 	(wire
 		(pts
-			(xy 320.04 144.78) (xy 320.04 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c47518f-e01c-4fa2-9f3f-2f84b45d4a2f")
-	)
-	(wire
-		(pts
 			(xy 320.04 81.28) (xy 320.04 86.36)
 		)
 		(stroke
@@ -2296,16 +2286,6 @@
 			(type default)
 		)
 		(uuid "11a5c37a-a3db-4417-92a7-cfc9e9330990")
-	)
-	(wire
-		(pts
-			(xy 320.04 134.62) (xy 320.04 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "15efc4d7-b9b3-4f22-b7d8-40a29362be60")
 	)
 	(wire
 		(pts
@@ -2369,6 +2349,16 @@
 	)
 	(wire
 		(pts
+			(xy 320.04 144.78) (xy 320.04 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "280f9348-f4da-46fa-8cc7-f28a6d8640ca")
+	)
+	(wire
+		(pts
 			(xy 320.04 86.36) (xy 290.83 86.36)
 		)
 		(stroke
@@ -2386,6 +2376,16 @@
 			(type default)
 		)
 		(uuid "2c01cf40-8d77-41b7-b929-6b3d6d816fbe")
+	)
+	(wire
+		(pts
+			(xy 320.04 134.62) (xy 320.04 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d32ee04-bd79-48aa-8292-8a56cc614407")
 	)
 	(wire
 		(pts
@@ -2689,6 +2689,16 @@
 	)
 	(wire
 		(pts
+			(xy 227.33 152.4) (xy 340.36 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "788e48aa-f47a-4181-bf0a-7bd66e374ed3")
+	)
+	(wire
+		(pts
 			(xy 134.62 86.36) (xy 134.62 88.9)
 		)
 		(stroke
@@ -2706,6 +2716,16 @@
 			(type default)
 		)
 		(uuid "80f212aa-282f-43ce-984f-00bcbc829f3d")
+	)
+	(wire
+		(pts
+			(xy 227.33 172.72) (xy 320.04 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88324801-4ca6-41eb-8c3b-c342497ad8f7")
 	)
 	(wire
 		(pts
@@ -2739,7 +2759,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 187.96) (xy 247.65 144.78)
+			(xy 247.65 144.78) (xy 247.65 187.96)
 		)
 		(stroke
 			(width 0)
@@ -2936,16 +2956,6 @@
 			(type default)
 		)
 		(uuid "c04449b3-2276-4896-964d-8ac974724d22")
-	)
-	(wire
-		(pts
-			(xy 227.33 154.94) (xy 340.36 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c3d95201-06e0-4ecf-a1ab-49a88ae5d646")
 	)
 	(wire
 		(pts
@@ -3159,16 +3169,6 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 152.4) (xy 340.36 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f1249a2f-69d5-48c7-9341-0b38efdfb927")
-	)
-	(wire
-		(pts
 			(xy 161.29 147.32) (xy 161.29 157.48)
 		)
 		(stroke
@@ -3196,6 +3196,16 @@
 			(type default)
 		)
 		(uuid "fcac9989-e3f7-4bd1-af5d-7537a47e5ce3")
+	)
+	(wire
+		(pts
+			(xy 320.04 172.72) (xy 340.36 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe034cad-5331-4589-841b-62cd3d2f1eb5")
 	)
 	(global_label "ISO_IN_I2C_SCL"
 		(shape input)
@@ -3282,6 +3292,30 @@
 		(uuid "0f253e96-5f52-4877-8b26-2ce55ff9b7f6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 361.609 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MCU_SINK_PLUG_EVENT"
+		(shape input)
+		(at 340.36 172.72 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "113b70b0-83bb-4a39-926d-c2a061c16af4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 365.298 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4085,19 +4119,21 @@
 			)
 		)
 	)
-	(global_label "MCU_SINK_PLUG_EVENT"
-		(shape input)
-		(at 340.36 154.94 0)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 320.04 134.62 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
 		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f6219cd3-0582-439c-8c06-7c43b6f90f35")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 365.298 154.94 0)
+		(uuid "0030c9d1-d667-4758-8643-65723078d54e")
+		(property "Reference" "#PWR0121"
+			(at 320.04 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4105,7 +4141,60 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 320.04 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 320.04 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 320.04 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 320.04 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fe8a4fbb-0091-4035-beaf-11618649abf3")
+		)
+		(instances
+			(project "bpsu"
+				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/5ec59a53-8e26-4715-ad40-ef8bfdba2874"
+					(reference "#PWR0121")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -4264,6 +4353,61 @@
 				)
 			)
 		)
+		(property "TCR" "100ppm/°C max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Working Voltage" "50V max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "62.5mW max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 155°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "880539ea-bb80-42ff-8446-c56294dfbeee")
 		)
@@ -4278,62 +4422,7 @@
 				)
 			)
 		)
-	
-		(property
-			"TCR"
-			"100ppm/°C max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Maximum Working Voltage"
-			"50V max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Rated Power"
-			"62.5mW max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 155°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 161.29 147.32 0)
@@ -4711,6 +4800,17 @@
 				)
 			)
 		)
+		(property "Package" "VSSOP-8-0.65mm"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "8"
 			(uuid "4abb41d7-748f-4d96-b457-390fc5d659df")
 		)
@@ -4743,18 +4843,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Package"
-			"VSSOP-8-0.65mm"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 119.38 134.62 0)
@@ -5147,6 +5236,61 @@
 				)
 			)
 		)
+		(property "TCR" "100ppm/°C max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Working Voltage" "50V max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "62.5mW max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 155°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "28ed756b-bced-4c82-8b32-f2e1e0cf2482")
 		)
@@ -5161,62 +5305,7 @@
 				)
 			)
 		)
-	
-		(property
-			"TCR"
-			"100ppm/°C max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Maximum Working Voltage"
-			"50V max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Rated Power"
-			"62.5mW max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 155°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 134.62 86.36 0)
@@ -5463,6 +5552,61 @@
 				)
 			)
 		)
+		(property "TCR" "100ppm/°C max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Working Voltage" "50V max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "62.5mW max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 155°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "6c573ee6-27ca-4db2-9ba5-3d42ebf5aacc")
 		)
@@ -5477,62 +5621,7 @@
 				)
 			)
 		)
-	
-		(property
-			"TCR"
-			"100ppm/°C max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Maximum Working Voltage"
-			"50V max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Rated Power"
-			"62.5mW max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 155°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 110.49 134.62 0)
@@ -5768,6 +5857,61 @@
 				)
 			)
 		)
+		(property "TCR" "100ppm/°C max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Working Voltage" "50V max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "62.5mW max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 155°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF2201TCE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3575ae03-388b-4087-8006-cd0ff28882a2")
 		)
@@ -5782,62 +5926,7 @@
 				)
 			)
 		)
-	
-		(property
-			"TCR"
-			"100ppm/°C max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Maximum Working Voltage"
-			"50V max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Rated Power"
-			"62.5mW max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 155°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF2201TCE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 161.29 194.31 0)
@@ -6071,6 +6160,61 @@
 				)
 			)
 		)
+		(property "TCR" "100ppm/°C max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Working Voltage" "50V max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "62.5mW max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 155°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5513a359-47f8-4c77-a9d6-a86ac1268f7e")
 		)
@@ -6085,62 +6229,7 @@
 				)
 			)
 		)
-	
-		(property
-			"TCR"
-			"100ppm/°C max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Maximum Working Voltage"
-			"50V max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Rated Power"
-			"62.5mW max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 155°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 274.32 134.62 0)
@@ -6299,231 +6388,6 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:R")
-		(at 320.04 140.97 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "478bb5eb-e072-493a-95c8-b634bb3216bc")
-		(property "Reference" "R79"
-			(at 322.58 139.6999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 322.58 142.2399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 318.262 140.97 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.royalohm.com/assets/pdf/products/smd/1.pdf"
-			(at 320.04 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 320.04 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 320.04 142.24 90)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Package" "0402"
-			(at 322.58 144.0399 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
-			(at 95.25 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part Type" "Basic"
-			(at 95.25 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "0402WGF1002TCE"
-			(at 95.25 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 95.25 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25744"
-			(at 95.25 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C25744"
-			(at 95.25 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "bbdc437e-0c76-4715-a766-725be9e632cb")
-		)
-		(pin "1"
-			(uuid "d638fc46-06ef-4f5e-8567-58b2ce87aaf3")
-		)
-		(instances
-			(project "bpsu"
-				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/5ec59a53-8e26-4715-ad40-ef8bfdba2874"
-					(reference "R79")
-					(unit 1)
-				)
-			)
-		)
-	
-		(property
-			"TCR"
-			"100ppm/°C max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Maximum Working Voltage"
-			"50V max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Rated Power"
-			"62.5mW max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 155°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
 	(symbol
 		(lib_id "power:+3V3")
 		(at 128.27 134.62 0)
@@ -6759,6 +6623,61 @@
 				)
 			)
 		)
+		(property "TCR" "100ppm/°C max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Working Voltage" "50V max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "62.5mW max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 155°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7410dc57-3a9b-443d-8eac-7f6e29bc9078")
 		)
@@ -6773,62 +6692,7 @@
 				)
 			)
 		)
-	
-		(property
-			"TCR"
-			"100ppm/°C max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Maximum Working Voltage"
-			"50V max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Rated Power"
-			"62.5mW max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 155°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 158.75 162.56 0)
@@ -7230,6 +7094,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 85°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL31A475KBHNNNE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d3109dfc-1446-4115-845b-e66ba486b9f2")
 		)
@@ -7244,29 +7130,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 85°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL31A475KBHNNNE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 261.62 66.04 0)
@@ -7570,6 +7434,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL05B104KO5NNNC.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "65b42375-04f8-42ec-805a-b82530a9e02a")
 		)
@@ -7584,29 +7470,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL05B104KO5NNNC.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 251.46 170.18 0)
@@ -8057,6 +7921,61 @@
 				)
 			)
 		)
+		(property "TCR" "100ppm/°C max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Working Voltage" "50V max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "62.5mW max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 155°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b448fce6-feeb-4174-8963-7ef9969dd68b")
 		)
@@ -8071,62 +7990,232 @@
 				)
 			)
 		)
-	
-		(property
-			"TCR"
-			"100ppm/°C max"
-			(at 0 0 0)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 320.04 140.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "768de94c-b901-4c20-a84c-f263937b3c8c")
+		(property "Reference" "R79"
+			(at 322.58 139.6999 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left)
 			)
 		)
-		(property
-			"Maximum Working Voltage"
-			"50V max"
-			(at 0 0 0)
+		(property "Value" "10k"
+			(at 322.58 142.2399 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left)
 			)
 		)
-		(property
-			"Manufacturer Rated Power"
-			"62.5mW max"
-			(at 0 0 0)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 318.262 140.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property
-			"Operating Temperature"
-			"-55 to 155°C"
-			(at 0 0 0)
+		(property "Datasheet" "https://www.royalohm.com/assets/pdf/products/smd/1.pdf"
+			(at 320.04 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
-			(at 0 0 0)
+		(property "Description" "Resistor"
+			(at 320.04 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
-		))
+		)
+		(property "Tolerance" "1%"
+			(at 320.04 142.24 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Package" "0402"
+			(at 322.58 144.0399 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+			(at 95.25 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Type" "Basic"
+			(at 95.25 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "0402WGF1002TCE"
+			(at 95.25 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 95.25 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 95.25 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25744"
+			(at 95.25 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TCR" "100ppm/°C max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Working Voltage" "50V max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "62.5mW max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 155°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7a1cdde6-39e9-48fe-ab45-1c2497a527c4")
+		)
+		(pin "1"
+			(uuid "170597f8-29c8-4337-bac3-7168fece676b")
+		)
+		(instances
+			(project "bpsu"
+				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/5ec59a53-8e26-4715-ad40-ef8bfdba2874"
+					(reference "R79")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 177.8 100.33 0)
@@ -8516,6 +8605,61 @@
 				)
 			)
 		)
+		(property "TCR" "100ppm/°C max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Working Voltage" "50V max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "62.5mW max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 155°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "97374887-9ea3-4434-956b-2c278e8cc8b5")
 		)
@@ -8530,62 +8674,7 @@
 				)
 			)
 		)
-	
-		(property
-			"TCR"
-			"100ppm/°C max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Maximum Working Voltage"
-			"50V max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Rated Power"
-			"62.5mW max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 155°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 311.15 134.62 0)
@@ -8822,6 +8911,61 @@
 				)
 			)
 		)
+		(property "TCR" "100ppm/°C max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Working Voltage" "50V max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "62.5mW max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 155°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "cd6fe14d-f7ff-4590-bbff-3add34a8164e")
 		)
@@ -8836,62 +8980,7 @@
 				)
 			)
 		)
-	
-		(property
-			"TCR"
-			"100ppm/°C max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Maximum Working Voltage"
-			"50V max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Rated Power"
-			"62.5mW max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 155°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 115.57 78.74 0)
@@ -9362,6 +9451,61 @@
 				)
 			)
 		)
+		(property "TCR" "100ppm/°C max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Working Voltage" "50V max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "62.5mW max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 155°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "59f6ccf5-84c7-410c-ad30-70a46bace2c4")
 		)
@@ -9376,62 +9520,7 @@
 				)
 			)
 		)
-	
-		(property
-			"TCR"
-			"100ppm/°C max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Maximum Working Voltage"
-			"50V max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Rated Power"
-			"62.5mW max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 155°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 101.6 134.62 0)
@@ -9665,6 +9754,61 @@
 				)
 			)
 		)
+		(property "TCR" "100ppm/°C max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Working Voltage" "50V max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "62.5mW max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 155°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "aef7603e-4dfa-4bfa-b2f4-490a7e4a98cf")
 		)
@@ -9679,62 +9823,7 @@
 				)
 			)
 		)
-	
-		(property
-			"TCR"
-			"100ppm/°C max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Maximum Working Voltage"
-			"50V max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Rated Power"
-			"62.5mW max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 155°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 256.54 134.62 0)
@@ -10049,6 +10138,61 @@
 				)
 			)
 		)
+		(property "TCR" "100ppm/°C max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Working Voltage" "50V max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "62.5mW max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 155°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "fd4b2ba5-6283-4d4b-ba34-bd801ef28af2")
 		)
@@ -10063,62 +10207,7 @@
 				)
 			)
 		)
-	
-		(property
-			"TCR"
-			"100ppm/°C max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Maximum Working Voltage"
-			"50V max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Rated Power"
-			"62.5mW max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 155°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 137.16 134.62 0)
@@ -10590,6 +10679,61 @@
 				)
 			)
 		)
+		(property "TCR" "100ppm/°C max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Working Voltage" "50V max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "62.5mW max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 155°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7a6e2764-6b2d-47a4-9db6-11e6e87222ee")
 		)
@@ -10604,62 +10748,7 @@
 				)
 			)
 		)
-	
-		(property
-			"TCR"
-			"100ppm/°C max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Maximum Working Voltage"
-			"50V max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Rated Power"
-			"62.5mW max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 155°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 233.68 85.09 0)
@@ -11005,6 +11094,61 @@
 				)
 			)
 		)
+		(property "TCR" "100ppm/°C max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Working Voltage" "50V max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "62.5mW max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 155°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF2201TCE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9b9d3bb8-69b1-4e94-9740-6d5f58e5a9d7")
 		)
@@ -11019,62 +11163,7 @@
 				)
 			)
 		)
-	
-		(property
-			"TCR"
-			"100ppm/°C max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Maximum Working Voltage"
-			"50V max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Rated Power"
-			"62.5mW max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 155°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF2201TCE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 256.54 140.97 0)
@@ -11231,6 +11320,61 @@
 				)
 			)
 		)
+		(property "TCR" "100ppm/°C max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Working Voltage" "50V max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "62.5mW max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 155°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF2201TCE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "423fb820-2b34-4356-a1cb-f4ca6bdc0eab")
 		)
@@ -11245,62 +11389,7 @@
 				)
 			)
 		)
-	
-		(property
-			"TCR"
-			"100ppm/°C max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Maximum Working Voltage"
-			"50V max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Rated Power"
-			"62.5mW max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 155°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF2201TCE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 283.21 134.62 0)
@@ -11536,6 +11625,61 @@
 				)
 			)
 		)
+		(property "TCR" "100ppm/°C max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Working Voltage" "50V max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "62.5mW max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 155°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1001TCE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "50366c3e-070d-4849-b46f-3a3de3290657")
 		)
@@ -11546,140 +11690,6 @@
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/5ec59a53-8e26-4715-ad40-ef8bfdba2874"
 					(reference "R76")
-					(unit 1)
-				)
-			)
-		)
-	
-		(property
-			"TCR"
-			"100ppm/°C max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Maximum Working Voltage"
-			"50V max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Rated Power"
-			"62.5mW max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 155°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1001TCE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
-	(symbol
-		(lib_id "power:+3V3")
-		(at 320.04 134.62 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e2140cc4-8b48-48ff-a060-82060bc4705c")
-		(property "Reference" "#PWR0121"
-			(at 320.04 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 320.04 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 320.04 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 320.04 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 320.04 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "060b922a-962c-4017-9219-fecc5789183f")
-		)
-		(instances
-			(project "bpsu"
-				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/5ec59a53-8e26-4715-ad40-ef8bfdba2874"
-					(reference "#PWR0121")
 					(unit 1)
 				)
 			)
@@ -11840,6 +11850,61 @@
 				)
 			)
 		)
+		(property "TCR" "100ppm/°C max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Working Voltage" "50V max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "62.5mW max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 155°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "80d4c4b1-baf6-4497-8cab-0f26fd45bec7")
 		)
@@ -11854,62 +11919,7 @@
 				)
 			)
 		)
-	
-		(property
-			"TCR"
-			"100ppm/°C max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Maximum Working Voltage"
-			"50V max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Rated Power"
-			"62.5mW max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 155°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "BPSU:STM32C051K6T6")
 		(at 204.47 168.91 0)
@@ -12041,6 +12051,17 @@
 				)
 			)
 		)
+		(property "Package" "LQFP-32(7x7)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "30"
 			(uuid "efbffac6-4c60-4f55-933c-9deeffeb2f7b")
 		)
@@ -12145,18 +12166,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Package"
-			"LQFP-32(7x7)"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 255.27 58.42 0)
@@ -12413,6 +12423,28 @@
 				)
 			)
 		)
+		(property "Operating Temperature" "-55 to 125°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL05B104KO5NNNC.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "543fc8e2-41a3-48b4-9373-80e652dfe3e9")
 		)
@@ -12427,29 +12459,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Operating Temperature"
-			"-55 to 125°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL05B104KO5NNNC.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 320.04 77.47 0)
@@ -12606,6 +12616,61 @@
 				)
 			)
 		)
+		(property "TCR" "100ppm/°C max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Working Voltage" "50V max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "62.5mW max"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 155°C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1001TCE.datasheet-facts.json"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "cfbb4cc5-40cb-4fc8-869b-49b63946a2ed")
 		)
@@ -12620,62 +12685,7 @@
 				)
 			)
 		)
-	
-		(property
-			"TCR"
-			"100ppm/°C max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Maximum Working Voltage"
-			"50V max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Manufacturer Rated Power"
-			"62.5mW max"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Operating Temperature"
-			"-55 to 155°C"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Datasheet Facts"
-			"${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1001TCE.datasheet-facts.json"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(sheet_instances
 		(path "/"
 			(page "5")

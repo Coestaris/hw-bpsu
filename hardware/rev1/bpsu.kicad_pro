@@ -723,18 +723,6 @@
       "Converters"
     ],
     [
-      "30491d0f-ed13-4159-b4d3-6f234b33bdb9",
-      "IO & Mechanics"
-    ],
-    [
-      "5ec59a53-8e26-4715-ad40-ef8bfdba2874",
-      "MCU"
-    ],
-    [
-      "6bf9de5d-da7b-4ad8-9b53-dc38004c3e61",
-      "Converters"
-    ],
-    [
       "aea7de38-ba90-480f-9d15-ea5d40d0ee61",
       "PD Sink"
     ],
@@ -743,8 +731,20 @@
       "UPS"
     ],
     [
+      "6bf9de5d-da7b-4ad8-9b53-dc38004c3e61",
+      "Converters"
+    ],
+    [
       "c312a5e9-cbf9-4234-8da3-b6cf867d2784",
       "eFuse & Monitors"
+    ],
+    [
+      "5ec59a53-8e26-4715-ad40-ef8bfdba2874",
+      "MCU"
+    ],
+    [
+      "30491d0f-ed13-4159-b4d3-6f234b33bdb9",
+      "IO & Mechanics"
     ]
   ],
   "text_variables": {},
