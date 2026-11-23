@@ -1,0 +1,882 @@
+{
+  "application_notes": [
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "prose",
+          "page": 3,
+          "section": "Pin Functions"
+        }
+      ],
+      "text": "Tie the three SW pads together and the three VIN pads together. Ground PGND/exposed pad and connect AGND according to the local return layout. RT open selects the 500 kHz default."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "prose",
+          "page": 3,
+          "section": "Pin Functions"
+        }
+      ],
+      "text": "Provide a pull-up on the open-drain PG output. Drive EN above or below its specified thresholds."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "prose",
+          "page": 21,
+          "section": "9.2.2 Detailed Design Procedure"
+        }
+      ],
+      "text": "Choose inductance and output capacitance for the operating VIN and VOUT. Account for the converter minimum on-time and loss at the selected frequency."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "prose",
+          "page": 26,
+          "section": "Layout"
+        }
+      ],
+      "text": "Keep the VIN-to-PGND input loop short and provide a thermal return under the exposed pad."
+    }
+  ],
+  "categories": [
+    "converter"
+  ],
+  "document": {
+    "document_number": "SLUSEP7",
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 31,
+          "section": "Orderable addendum, exact LMR51440SDRRR, WSON DRR, marking L5144S"
+        }
+      ],
+      "family_members": [
+        "LMR51440SDRRR"
+      ],
+      "package_variant": "DRR0012G WSON-12 with exposed pad",
+      "requested_mpn": "LMR51440SDRRR",
+      "status": "exact"
+    },
+    "manufacturer": "Texas Instruments",
+    "pages": 39,
+    "path": "LMR51440SDRRR.pdf",
+    "revision": null,
+    "revision_date": "2022-12",
+    "sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216"
+  },
+  "extracted_at": "2026-11-23T12:37:40+00:00",
+  "extractor_version": "reviewed-pdf-v1",
+  "family": "LMR514x0",
+  "manufacturer": "Texas Instruments",
+  "missing": [
+    "The manufacturer's thermal data do not establish BPSU's 4 A continuous capability.",
+    "No guaranteed transient response or stability across the board's selectable output configurations is supplied.",
+    "No simulation-model archive or mapping is included in the retained PDF."
+  ],
+  "models": [],
+  "mpn": "LMR51440SDRRR",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "LMR51440SDRRR"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 36,
+          "section": "DRR0012G package outline and pin-1 index"
+        }
+      ],
+      "exposed_pad": true,
+      "manufacturer_name": "DRR0012G WSON-12 with exposed pad",
+      "package_body": {
+        "height_mm": null,
+        "length_mm": 3,
+        "width_mm": 3
+      },
+      "pin_count": 13,
+      "pitch_mm": 0.5,
+      "recommended_land_pattern": {
+        "dimensions": {
+          "ep_mm": [
+            1.5,
+            2.5
+          ],
+          "pitch_mm": 0.5
+        },
+        "evidence": [
+          {
+            "confidence": "high",
+            "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+            "method": "table",
+            "page": 37,
+            "section": "DRR0012G WSON-12 with exposed pad PCB land pattern"
+          }
+        ],
+        "page": 37
+      },
+      "thermal_pad": true
+    }
+  ],
+  "pins": [
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 3,
+          "section": "Figure 6-1 and Table 6-1, DRR top view"
+        }
+      ],
+      "name": "SW",
+      "numbers": [
+        "1",
+        "2",
+        "3"
+      ],
+      "type": "output"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 3,
+          "section": "Figure 6-1 and Table 6-1, DRR top view"
+        }
+      ],
+      "functions": [
+        "High-side driver bootstrap"
+      ],
+      "name": "BOOT",
+      "numbers": [
+        "4"
+      ],
+      "type": "power_in"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 3,
+          "section": "Figure 6-1 and Table 6-1, DRR top view"
+        }
+      ],
+      "name": "PG",
+      "numbers": [
+        "5"
+      ],
+      "output_structure": "open_drain",
+      "type": "output"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 3,
+          "section": "Figure 6-1 and Table 6-1, DRR top view"
+        }
+      ],
+      "functions": [
+        "Set switching frequency"
+      ],
+      "name": "RT",
+      "numbers": [
+        "6"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 3,
+          "section": "Figure 6-1 and Table 6-1, DRR top view"
+        }
+      ],
+      "name": "FB",
+      "numbers": [
+        "7"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 3,
+          "section": "Figure 6-1 and Table 6-1, DRR top view"
+        }
+      ],
+      "name": "AGND",
+      "numbers": [
+        "8"
+      ],
+      "type": "ground"
+    },
+    {
+      "active_level": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 3,
+          "section": "Figure 6-1 and Table 6-1, DRR top view"
+        }
+      ],
+      "name": "EN",
+      "numbers": [
+        "9"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 3,
+          "section": "Figure 6-1 and Table 6-1, DRR top view"
+        }
+      ],
+      "name": "VIN",
+      "numbers": [
+        "10",
+        "11",
+        "12"
+      ],
+      "type": "power_in"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 3,
+          "section": "Figure 6-1 and Table 6-1, DRR top view"
+        }
+      ],
+      "functions": [
+        "Exposed die attach pad"
+      ],
+      "name": "PGND",
+      "numbers": [
+        "13"
+      ],
+      "type": "ground"
+    }
+  ],
+  "quality": {
+    "base_specs": 85,
+    "category_specs": 80,
+    "evidence": 95,
+    "identity": 95,
+    "overall": 85,
+    "pinout": 95
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51440SDRRR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 4,
+          "section": "7.2"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 36,
+      "min": 4,
+      "name": "input_voltage",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51440SDRRR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 4,
+          "section": "7.1"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 38,
+      "min": -0.3,
+      "name": "input_voltage",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51440SDRRR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 4,
+          "section": "7.1"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 38,
+      "min": -0.3,
+      "name": "switch_voltage",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51440SDRRR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "duration",
+          "unit": null,
+          "value": "<10 ns"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 4,
+          "section": "7.1"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 40,
+      "min": -4,
+      "name": "switch_voltage",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51440SDRRR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "reference",
+          "unit": null,
+          "value": "SW"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 4,
+          "section": "7.1"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 5.5,
+      "min": -0.3,
+      "name": "bootstrap_voltage",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51440SDRRR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "part",
+          "unit": null,
+          "value": "4 A PFM spread-spectrum option"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 3,
+          "section": "5 Device Comparison"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 4,
+      "name": "rated_output_current",
+      "unit": "A"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51440SDRRR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 4,
+          "section": "7.2"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 150,
+      "min": -40,
+      "name": "junction_temperature",
+      "unit": "degC"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51440SDRRR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "TJ",
+          "unit": null,
+          "value": "25 C"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 5,
+          "section": "7.4"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.808,
+      "min": 0.792,
+      "name": "feedback_reference",
+      "typ": 0.8,
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51440SDRRR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 5,
+          "section": "7.4"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1.4,
+      "min": 1.1,
+      "name": "enable_rising_threshold",
+      "typ": 1.25,
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51440SDRRR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 5,
+          "section": "7.4"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1.12,
+      "min": 0.8,
+      "name": "enable_falling_threshold",
+      "typ": 1,
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51440SDRRR"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 5,
+          "section": "7.4"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "input_uvlo_rising",
+      "typ": 3.9,
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51440SDRRR"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "VEN=3.3 V; PFM; non-switching"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 5,
+          "section": "7.4"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "input_quiescent_current",
+      "typ": 25,
+      "unit": "uA"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51440SDRRR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "VEN=0 V; VIN=24 V"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 5,
+          "section": "7.4"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 6,
+      "name": "shutdown_current",
+      "typ": 3,
+      "unit": "uA"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51440SDRRR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "RT",
+          "unit": null,
+          "value": "open or pulled above 1 V; CCM"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 6,
+          "section": "7.4 continued"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 550,
+      "min": 450,
+      "name": "frequency",
+      "typ": 500,
+      "unit": "kHz"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51440SDRRR"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "RT",
+          "unit": null,
+          "value": "short to GND; CCM"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 6,
+          "section": "7.4 continued"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "frequency",
+      "typ": 1000,
+      "unit": "kHz"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51440SDRRR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 6,
+          "section": "7.4 continued"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 115,
+      "min": 110,
+      "name": "power_good_upper_rising",
+      "typ": 112,
+      "unit": "%"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51440SDRRR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 6,
+          "section": "7.4 continued"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 92,
+      "min": 88,
+      "name": "power_good_lower_falling",
+      "typ": 90,
+      "unit": "%"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51440SDRRR"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "VIN=24 V; IOUT=1 A"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 6,
+          "section": "7.4 continued"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "minimum_on_time",
+      "typ": 75,
+      "unit": "ns"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51440SDRRR"
+        ]
+      },
+      "classification": "thermal_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 5,
+          "section": "7.3 Thermal Information"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "theta_ja",
+      "typ": 47.4,
+      "unit": "degC/W"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51440SDRRR"
+        ]
+      },
+      "classification": "thermal_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "fixture",
+          "unit": null,
+          "value": "TI evaluation board"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 5,
+          "section": "7.3 Thermal Information"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "theta_ja",
+      "typ": 23,
+      "unit": "degC/W"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51440SDRRR"
+        ]
+      },
+      "classification": "thermal_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "9642320909ec2a738949c7dce5c16b9e5fc62d5629c2fc972fd051503dbf1216",
+          "method": "table",
+          "page": 5,
+          "section": "7.3 Thermal Information"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "theta_jc_bottom",
+      "typ": 6.3,
+      "unit": "degC/W"
+    }
+  ],
+  "status": "candidate"
+}

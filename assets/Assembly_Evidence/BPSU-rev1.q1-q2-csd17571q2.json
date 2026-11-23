@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "kind": "component_compatibility_evidence",
+  "part": {
+    "mpn": "CSD17571Q2",
+    "manufacturer": "Texas Instruments",
+    "lcsc_part": "C962382"
+  },
+  "scope": "Schematic and library assessment before updating the routed PCB.",
+  "schematic": {
+    "path": "hardware/rev1/pd_sink.kicad_sch",
+    "sha256": "9f82aea262e174d6eb81935a378935d6f57cb76b897318b5f5b9664efd6e662d"
+  },
+  "footprint": {
+    "path": "hardware/rev1/BPSU.pretty/Texas_DQK0006C_WSON-6_2x2mm.kicad_mod",
+    "sha256": "103ba32f7e059a2cc0b2545933d41dae2d13c64b27be36ade8c795380497bdf5"
+  },
+  "model": {
+    "path": "assets/Transistor_FET/Texas_DQK0006A.stpz",
+    "sha256": "602df0a4813acbc6b8eea2a612162afe1efc1cbdf2079900a41eceeb08ab98f8"
+  },
+  "sources": {
+    "datasheet": "https://www.ti.com/lit/ds/symlink/csd17571q2.pdf",
+    "package_land_pattern": "https://www.ti.com/lit/ds/symlink/csd17318q2.pdf#page=10",
+    "controller_timing": "https://www.ti.com/lit/ds/symlink/tps25730.pdf#page=14",
+    "jlcpcb": "https://jlcpcb.com/partdetail/TexasInstruments-CSD17571Q2/C962382",
+    "supplied_archive": {
+      "name": "ul_CSD17571Q2.zip",
+      "sha256": "76570e3344d811be5b86f620fa04f91a78e1942283f8ae646c53bdab6dfc6688"
+    }
+  },
+  "pinout": {
+    "gate": [
+      "3"
+    ],
+    "source": [
+      "4",
+      "7"
+    ],
+    "drain": [
+      "1",
+      "2",
+      "5",
+      "6",
+      "8"
+    ]
+  },
+  "package": {
+    "name": "DQK0006C WSON-6",
+    "body_mm": [
+      2,
+      2,
+      0.8
+    ],
+    "pin_pitch_mm": 0.65,
+    "drain_land": "8",
+    "source_land": "7",
+    "pad_geometry": [
+      {
+        "number": "1",
+        "at": [
+          -0.975,
+          -0.65
+        ],
+        "size": [
+          0.45,
+          0.3
+        ],
+        "shape": "rect",
+        "paste": true
+      },
+      {
+        "number": "2",
+        "at": [
+          -0.975,
+          0.0
+        ],
+        "size": [
+          0.45,
+          0.3
+        ],
+        "shape": "rect",
+        "paste": true
+      },
+      {
+        "number": "3",
+        "at": [
+          -0.975,
+          0.65
+        ],
+        "size": [
+          0.45,
+          0.3
+        ],
+        "shape": "rect",
+        "paste": true
+      },
+      {
+        "number": "4",
+        "at": [
+          0.975,
+          0.65
+        ],
+        "size": [
+          0.45,
+          0.3
+        ],
+        "shape": "rect",
+        "paste": true
+      },
+      {
+        "number": "5",
+        "at": [
+          0.975,
+          0.0
+        ],
+        "size": [
+          0.45,
+          0.3
+        ],
+        "shape": "rect",
+        "paste": true
+      },
+      {
+        "number": "6",
+        "at": [
+          0.975,
+          -0.65
+        ],
+        "size": [
+          0.45,
+          0.3
+        ],
+        "shape": "rect",
+        "paste": true
+      },
+      {
+        "number": "7",
+        "at": [
+          0.095,
+          0.65
+        ],
+        "size": [
+          0.75,
+          0.3
+        ],
+        "shape": "rect",
+        "paste": false
+      },
+      {
+        "number": "8",
+        "at": [
+          0.0,
+          -0.325
+        ],
+        "size": [
+          1.0,
+          0.95
+        ],
+        "shape": "rect",
+        "paste": false
+      }
+    ]
+  },
+  "assembly_orientation": {
+    "source_url": "https://easyeda.com/api/products/C962382/components?version=6.4.19.5",
+    "response_sha256": "c11e14d55784489e0634dc8a80faf3df17d77b960bbd0c34c2b14cdf23cb9ce8",
+    "catalog_footprint": "WSON-6_L2.0-W2.0-P0.65-BL_CSD17571Q2",
+    "catalog_footprint_uuid": "a7c0d320414a4b1299522cf9842ca327",
+    "rotation_ccw_deg": 270,
+    "peripheral_pad_match": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "catalog_to_kicad_exposed_pad_numbers": {
+      "7": "8",
+      "8": "7"
+    },
+    "pad_center_residual_mm": {
+      "1": 0.01514,
+      "2": 0.01513,
+      "3": 0.01515,
+      "4": 0.01515,
+      "5": 0.01514,
+      "6": 0.01514,
+      "8": 0.00029,
+      "7": 0.04497
+    }
+  },
+  "connectivity": {
+    "references": [
+      "Q1",
+      "Q2"
+    ],
+    "q1_source_net": "/vbus_raw",
+    "q2_source_net": "/V_USB",
+    "gate_endpoints": {
+      "Q1.3": "U3.21",
+      "Q2.3": "U3.20"
+    },
+    "drain_connection": "Common drain, both devices.",
+    "original_to_replacement_pins": {
+      "1": {
+        "retire_to": "2"
+      },
+      "2": [
+        "7"
+      ],
+      "3": [
+        "4"
+      ],
+      "4": [
+        "3"
+      ],
+      "5": [
+        "1",
+        "8"
+      ],
+      "6": [
+        "2"
+      ],
+      "7": [
+        "5"
+      ],
+      "8": [
+        "6"
+      ]
+    },
+    "retained_full_project_nets": 192
+  },
+  "electrical": {
+    "schematic_review": "TI uses this exact MOSFET pair in the TPS25730 power-path timing test. The schematic preserves the common-drain topology and both source sense connections.",
+    "layout_review_pending": "Check the board implementation for transients, copper-dependent dissipation, linear-region SOA, common drain and source return routing after footprint placement.",
+    "complete": false
+  }
+}

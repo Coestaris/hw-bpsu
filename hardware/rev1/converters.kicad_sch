@@ -6,6 +6,11 @@
 	(paper "B")
 	(title_block
 		(title "Converters")
+		(date "2026-11-23")
+		(rev "1")
+		(company "Coestaris")
+		(comment 1 "Author: Kurylko Maxim <kurylko.maxim@gmail.com>")
+		(comment 4 "BUILD 888888")
 	)
 	(lib_symbols
 		(symbol "BPSU:ANR5040T8R2M"
@@ -1598,173 +1603,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "XR0630-4R7M_1"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "L"
-				(at 10.16 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "XR0630-4R7M"
-				(at 22.86 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "BPSU:XR0630_7.0x6.6mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2403281214_XR-XR0630-4R7M_C5307631.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "XR 4.7 uH molded power inductor, 6 A, 9 A Isat; LCSC C5307631"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC" "C5307631"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "XR0630-4R7M_1_0_1"
-				(arc
-					(start 0 2.54)
-					(mid 1.27 1.905)
-					(end 0 1.27)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 1.27)
-					(mid 1.27 0.635)
-					(end 0 0)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 0)
-					(mid 1.27 -0.635)
-					(end 0 -1.27)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -1.27)
-					(mid 1.27 -1.905)
-					(end 0 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "XR0630-4R7M_1_1_1"
-				(pin passive line
-					(at 0 7.62 270)
-					(length 5.08)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -7.62 90)
-					(length 5.08)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:+3V3"
 			(power global)
 			(pin_numbers
@@ -2957,6 +2795,16 @@
 	)
 	(wire
 		(pts
+			(xy 224.79 40.64) (xy 220.98 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c42babf-0c06-4fd6-9abc-9600dc646131")
+	)
+	(wire
+		(pts
 			(xy 265.43 40.64) (xy 265.43 44.45)
 		)
 		(stroke
@@ -3334,6 +3182,16 @@
 			(type default)
 		)
 		(uuid "3ef98c3f-7543-4577-8651-08bdf3b0a134")
+	)
+	(wire
+		(pts
+			(xy 232.41 40.64) (xy 236.22 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fd415d5-cf94-4d99-b93a-40ce2cdeba91")
 	)
 	(wire
 		(pts
@@ -8148,7 +8006,6 @@
 		)
 	)
 	(symbol
-		(lib_name "XR0630-4R7M_1")
 		(lib_id "Device:L")
 		(at 228.6 40.64 90)
 		(unit 1)

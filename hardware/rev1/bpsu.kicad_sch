@@ -5,7 +5,12 @@
 	(uuid "a5c5100f-7128-4d9b-b015-0cecfa757687")
 	(paper "A5")
 	(title_block
-		(title "Converters")
+		(title "BPSU Battery-Backed Power Supply")
+		(date "2026-11-23")
+		(rev "1")
+		(company "Coestaris")
+		(comment 1 "Author: Kurylko Maxim <kurylko.maxim@gmail.com>")
+		(comment 4 "BUILD 888888")
 	)
 	(lib_symbols)
 	(text_box "Power path:\n\nPD Sink IN: 20 V, 4.5 A operating / 5 A maximum request\nContract and cable rating must support the actual load.\n          |\n          v\n   Input eFuse: 4.45 A nominal (3.96 A minimum)\n          |\n          v\n   BQ25730 input limit: approximately 3.24 A nominal\n          |\n          v\n   VSYS: battery-backed system rail, not a fixed 20 V supply\n\nVSYS -> LMR51440S (4 A rated) -> 12.05 V -> 4 A nominal fused -> XT30\nVSYS -> LMR51440S (4 A rated) -> 5.055 V -> 4 A nominal fused -> XT30 (5_9V)\nVSYS -> LMR51440S (4 A rated) -> 5.055 V -> 4 A nominal fused -> XT30 + SBC (5V)\nVSYS -> LMR51410Y (1 A device; 0.5 A budget) -> 3.3 V -> Internal MCU supply"

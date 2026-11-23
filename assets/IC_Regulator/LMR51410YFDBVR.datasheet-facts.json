@@ -1,0 +1,791 @@
+{
+  "application_notes": [
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "prose",
+          "page": 3,
+          "section": "Pin functions"
+        }
+      ],
+      "text": "CB requires the bootstrap capacitor to SW. Never float EN. The FB divider sets output voltage."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "prose",
+          "page": 18,
+          "section": "Bootstrap capacitor"
+        }
+      ],
+      "text": "Use the recommended 100 nF X5R or X7R bootstrap capacitor rated at least 16 V."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "prose",
+          "page": 22,
+          "section": "Layout example"
+        }
+      ],
+      "text": "Minimize the input and switch-node loops and keep the feedback divider close to FB."
+    }
+  ],
+  "categories": [
+    "converter"
+  ],
+  "document": {
+    "document_number": "ZHCSUE5",
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 25,
+          "section": "Orderable addendum, exact LMR51410YFDBVR, DBV, marking 46YF"
+        }
+      ],
+      "family_members": [
+        "LMR51410YFDBVR"
+      ],
+      "package_variant": "DBV0006A SOT-23-6",
+      "requested_mpn": "LMR51410YFDBVR",
+      "status": "exact"
+    },
+    "manufacturer": "Texas Instruments",
+    "pages": 30,
+    "path": "LMR51410YFDBVR.pdf",
+    "revision": null,
+    "revision_date": null,
+    "sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449"
+  },
+  "extracted_at": "2026-11-23T12:40:36+00:00",
+  "extractor_version": "reviewed-pdf-v1",
+  "family": "LMR514xx",
+  "manufacturer": "Texas Instruments",
+  "missing": [
+    "Board-specific thermal derating and loop/transient behavior require a separate circuit check.",
+    "The retained PDF does not include a simulation-model file or model pin mapping."
+  ],
+  "models": [],
+  "mpn": "LMR51410YFDBVR",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "LMR51410YFDBVR"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 27,
+          "section": "DBV0006A package outline and index"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "DBV0006A SOT-23-6",
+      "package_body": {
+        "height_mm": null,
+        "length_mm": 2.9,
+        "width_mm": 1.6
+      },
+      "pin_count": 6,
+      "pitch_mm": 0.95,
+      "recommended_land_pattern": {
+        "dimensions": {
+          "body_height_max_mm": 1.45,
+          "pitch_mm": 0.95
+        },
+        "evidence": [
+          {
+            "confidence": "high",
+            "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+            "method": "table",
+            "page": 28,
+            "section": "DBV0006A SOT-23-6 PCB land pattern"
+          }
+        ],
+        "page": 28
+      },
+      "thermal_pad": false
+    }
+  ],
+  "pins": [
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 3,
+          "section": "Table 5-1, DBV top view"
+        }
+      ],
+      "functions": [
+        "High-side driver bootstrap"
+      ],
+      "name": "CB",
+      "numbers": [
+        "1"
+      ],
+      "type": "power_in"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 3,
+          "section": "Table 5-1, DBV top view"
+        }
+      ],
+      "name": "GND",
+      "numbers": [
+        "2"
+      ],
+      "type": "ground"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 3,
+          "section": "Table 5-1, DBV top view"
+        }
+      ],
+      "name": "FB",
+      "numbers": [
+        "3"
+      ],
+      "type": "input"
+    },
+    {
+      "active_level": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 3,
+          "section": "Table 5-1, DBV top view"
+        }
+      ],
+      "name": "EN",
+      "numbers": [
+        "4"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 3,
+          "section": "Table 5-1, DBV top view"
+        }
+      ],
+      "name": "VIN",
+      "numbers": [
+        "5"
+      ],
+      "type": "power_in"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 3,
+          "section": "Table 5-1, DBV top view"
+        }
+      ],
+      "name": "SW",
+      "numbers": [
+        "6"
+      ],
+      "type": "output"
+    }
+  ],
+  "quality": {
+    "base_specs": 85,
+    "category_specs": 80,
+    "evidence": 95,
+    "identity": 95,
+    "overall": 85,
+    "pinout": 95
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51410YFDBVR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 4,
+          "section": "6.3"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 42,
+      "min": 4,
+      "name": "input_voltage",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51410YFDBVR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 4,
+          "section": "6.1"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 45,
+      "min": -0.3,
+      "name": "input_voltage",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51410YFDBVR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "limit",
+          "unit": null,
+          "value": "LMR51410; derate for frequency and temperature"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 4,
+          "section": "6.3"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1,
+      "name": "output_current",
+      "unit": "A"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51410YFDBVR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 4,
+          "section": "6.3"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 150,
+      "min": -40,
+      "name": "junction_temperature",
+      "unit": "degC"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51410YFDBVR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 4,
+          "section": "6.1"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 150,
+      "min": -55,
+      "name": "storage_temperature",
+      "unit": "degC"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51410YFDBVR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 4,
+          "section": "6.1"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 45,
+      "min": -0.3,
+      "name": "switch_voltage",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51410YFDBVR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "duration",
+          "unit": null,
+          "value": "<10 ns"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 4,
+          "section": "6.1"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 50,
+      "min": -5,
+      "name": "switch_voltage",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51410YFDBVR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "reference",
+          "unit": null,
+          "value": "SW"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 4,
+          "section": "6.1"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 5.5,
+      "min": -0.3,
+      "name": "bootstrap_voltage",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51410YFDBVR"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "mode",
+          "unit": null,
+          "value": "FPWM"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 3,
+          "section": "4 Device Comparison"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "frequency",
+      "typ": 1100,
+      "unit": "kHz"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51410YFDBVR"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 9,
+          "section": "Precision voltage reference"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "feedback_reference",
+      "typ": 0.8,
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51410YFDBVR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 5,
+          "section": "6.5"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1.36,
+      "min": 1.1,
+      "name": "enable_rising_threshold",
+      "typ": 1.227,
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51410YFDBVR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 5,
+          "section": "6.5"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1.15,
+      "min": 0.85,
+      "name": "enable_falling_threshold",
+      "typ": 1,
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51410YFDBVR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 5,
+          "section": "6.5"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 4,
+      "name": "input_uvlo_rising",
+      "typ": 3.82,
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51410YFDBVR"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "VEN=3 V; FPWM"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 5,
+          "section": "6.5"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "input_quiescent_current",
+      "typ": 420,
+      "unit": "uA"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51410YFDBVR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "VEN=0 V"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 5,
+          "section": "6.5"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 3,
+      "name": "shutdown_current",
+      "typ": 0.8,
+      "unit": "uA"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51410YFDBVR"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "VIN=12 V; IOUT=0.1 A"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 5,
+          "section": "6.5"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "minimum_on_time",
+      "typ": 80,
+      "unit": "ns"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51410YFDBVR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 6,
+          "section": "6.5 continued"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1.95,
+      "min": 1.25,
+      "name": "high_side_peak_limit",
+      "typ": 1.6,
+      "unit": "A"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51410YFDBVR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 6,
+          "section": "6.5 continued"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1.3,
+      "min": 0.9,
+      "name": "low_side_valley_limit",
+      "typ": 1.1,
+      "unit": "A"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51410YFDBVR"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 6,
+          "section": "6.5 continued"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "thermal_shutdown",
+      "typ": 165,
+      "unit": "degC"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51410YFDBVR"
+        ]
+      },
+      "classification": "thermal_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 5,
+          "section": "6.4 Thermal Information"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "theta_ja",
+      "typ": 147.8,
+      "unit": "degC/W"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "LMR51410YFDBVR"
+        ]
+      },
+      "classification": "thermal_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "fixture",
+          "unit": null,
+          "value": "TI evaluation board"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c9e4cc6df5596e1128803be60a378391eefb46921d8c5d564d64cbb1237bb449",
+          "method": "table",
+          "page": 5,
+          "section": "6.4 Thermal Information"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "theta_ja",
+      "typ": 95,
+      "unit": "degC/W"
+    }
+  ],
+  "status": "candidate"
+}

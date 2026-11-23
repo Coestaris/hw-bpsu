@@ -1,0 +1,778 @@
+{
+  "application_notes": [
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "prose",
+          "page": 3,
+          "section": "Pin Functions"
+        }
+      ],
+      "text": "Provide external pull-ups on A. Do not add pull-ups or additional current sources on B. The EN threshold is referenced to VCCA."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "prose",
+          "page": 11,
+          "section": "Functional Block Diagram"
+        }
+      ],
+      "text": "The B-side current source is internal. The logic recognizes a B-side pull-down by its current and allowed low-level resistance."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "prose",
+          "page": 16,
+          "section": "Application and Implementation"
+        }
+      ],
+      "text": "Observe the permitted B-side loading and bus rise time for the selected speed. Partial power-down is specified under the published leakage conditions."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "prose",
+          "page": 30,
+          "section": "Layout"
+        }
+      ],
+      "text": "Place local supply bypass capacitors close to the two supply pins."
+    }
+  ],
+  "categories": [
+    "logic"
+  ],
+  "document": {
+    "document_number": "SCPS266B",
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 32,
+          "section": "Package option addendum, exact TCA9802DGKR; DGK; active; marking 14Z"
+        }
+      ],
+      "family_members": [
+        "TCA9802DGKR"
+      ],
+      "package_variant": "DGK0008A VSSOP",
+      "requested_mpn": "TCA9802DGKR",
+      "status": "exact"
+    },
+    "manufacturer": "Texas Instruments",
+    "pages": 38,
+    "path": "TCA9802DGKR.pdf",
+    "revision": "B",
+    "revision_date": null,
+    "sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23"
+  },
+  "extracted_at": "2026-11-23T12:37:40+00:00",
+  "extractor_version": "reviewed-pdf-v1",
+  "family": "TCA980x",
+  "manufacturer": "Texas Instruments",
+  "missing": [
+    "No board-specific cable or remote host pull-up load is validated by the datasheet.",
+    "The device is an I2C repeater, not a general voltage-tolerant push-pull translator.",
+    "No downloadable simulation model or pin-order mapping is included in the retained PDF."
+  ],
+  "models": [],
+  "mpn": "TCA9802DGKR",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "TCA9802DGKR"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 35,
+          "section": "DGK0008A package outline and index area"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "DGK0008A VSSOP",
+      "package_body": {
+        "height_mm": null,
+        "length_mm": 3,
+        "width_mm": 3
+      },
+      "pin_count": 8,
+      "pitch_mm": 0.65,
+      "recommended_land_pattern": {
+        "dimensions": {
+          "body_height_max_mm": 1.1,
+          "lead_pitch_mm": 0.65
+        },
+        "evidence": [
+          {
+            "confidence": "high",
+            "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+            "method": "table",
+            "page": 36,
+            "section": "DGK0008A VSSOP PCB land pattern"
+          }
+        ],
+        "page": 36
+      },
+      "thermal_pad": false
+    }
+  ],
+  "pins": [
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 3,
+          "section": "6 Pin Configuration and Functions"
+        }
+      ],
+      "name": "VCCA",
+      "numbers": [
+        "1"
+      ],
+      "type": "power_in"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 3,
+          "section": "6 Pin Configuration and Functions"
+        }
+      ],
+      "name": "SCLA",
+      "numbers": [
+        "2"
+      ],
+      "output_structure": "open_drain",
+      "power_domain": "VCCA",
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 3,
+          "section": "6 Pin Configuration and Functions"
+        }
+      ],
+      "name": "SDAA",
+      "numbers": [
+        "3"
+      ],
+      "output_structure": "open_drain",
+      "power_domain": "VCCA",
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 3,
+          "section": "6 Pin Configuration and Functions"
+        }
+      ],
+      "name": "GND",
+      "numbers": [
+        "4"
+      ],
+      "type": "ground"
+    },
+    {
+      "active_level": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 3,
+          "section": "6 Pin Configuration and Functions"
+        }
+      ],
+      "name": "EN",
+      "numbers": [
+        "5"
+      ],
+      "power_domain": "VCCA",
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 3,
+          "section": "6 Pin Configuration and Functions"
+        }
+      ],
+      "functions": [
+        "Internal B-side current source"
+      ],
+      "name": "SDAB",
+      "numbers": [
+        "6"
+      ],
+      "power_domain": "VCCB",
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 3,
+          "section": "6 Pin Configuration and Functions"
+        }
+      ],
+      "functions": [
+        "Internal B-side current source"
+      ],
+      "name": "SCLB",
+      "numbers": [
+        "7"
+      ],
+      "power_domain": "VCCB",
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 3,
+          "section": "6 Pin Configuration and Functions"
+        }
+      ],
+      "name": "VCCB",
+      "numbers": [
+        "8"
+      ],
+      "type": "power_in"
+    }
+  ],
+  "quality": {
+    "base_specs": 85,
+    "category_specs": 80,
+    "evidence": 95,
+    "identity": 95,
+    "overall": 85,
+    "pinout": 95
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "applicability": {
+        "mpns": [
+          "TCA9802DGKR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 4,
+          "section": "7.3"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 3.6,
+      "min": 0.8,
+      "name": "vcca",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TCA9802DGKR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 4,
+          "section": "7.3"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 3.6,
+      "min": 1.65,
+      "name": "vccb",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TCA9802DGKR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 4,
+          "section": "7.1"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 4,
+      "min": -0.5,
+      "name": "vcca",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TCA9802DGKR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 4,
+          "section": "7.1"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 4,
+      "min": -0.5,
+      "name": "vccb",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TCA9802DGKR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 4,
+          "section": "7.3"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 125,
+      "min": -40,
+      "name": "ambient_temperature",
+      "unit": "degC"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TCA9802DGKR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 4,
+          "section": "7.1"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 130,
+      "name": "junction_temperature",
+      "unit": "degC"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TCA9802DGKR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 4,
+          "section": "7.1"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 150,
+      "min": -60,
+      "name": "storage_temperature",
+      "unit": "degC"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TCA9802DGKR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 4,
+          "section": "7.1"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 20,
+      "name": "a_side_sink_current",
+      "unit": "mA"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TCA9802DGKR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 5,
+          "section": "7.5"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 200,
+      "min": 0,
+      "name": "b_side_external_leakage",
+      "unit": "uA"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TCA9802DGKR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 5,
+          "section": "7.5"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 400,
+      "min": 0,
+      "name": "b_side_bus_capacitance",
+      "unit": "pF"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TCA9802DGKR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "IOL=6 mA; VILB=0 V"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 5,
+          "section": "7.5"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.13,
+      "name": "a_side_vol",
+      "typ": 0.04,
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TCA9802DGKR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "VIA=0 V"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 5,
+          "section": "7.5"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.26,
+      "name": "b_side_vol",
+      "typ": 0.22,
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TCA9802DGKR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "VCCA rising and falling; VCCB operating"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 5,
+          "section": "7.5"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.8,
+      "min": 0.3,
+      "name": "vcca_uvlo",
+      "typ": 0.55,
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TCA9802DGKR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 5,
+          "section": "7.5"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1.6,
+      "min": 1.3,
+      "name": "vccb_uvlo_rising",
+      "typ": 1.51,
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TCA9802DGKR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "VCCB=3.6 V; both channels high; EN=VCCA"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 5,
+          "section": "7.5"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 75,
+      "name": "vccb_quiescent_current",
+      "typ": 41,
+      "unit": "uA"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TCA9802DGKR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "VI=0 V or 3.3 V; 1 MHz"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 6,
+          "section": "7.5 continued"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 10,
+      "name": "a_side_pin_capacitance",
+      "typ": 2,
+      "unit": "pF"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TCA9802DGKR"
+        ]
+      },
+      "classification": "thermal_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 4,
+          "section": "7.4"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "theta_ja",
+      "typ": 174.1,
+      "unit": "degC/W"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TCA9802DGKR"
+        ]
+      },
+      "classification": "thermal_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 4,
+          "section": "7.4"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "theta_jb",
+      "typ": 104.4,
+      "unit": "degC/W"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TCA9802DGKR"
+        ]
+      },
+      "classification": "package_mechanical_limit",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "c31cb4a7b0a39d2019318d6567290e2f7ffede71f95365d10d31b7a5f0da3b23",
+          "method": "table",
+          "page": 35,
+          "section": "DGK0008A"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1.1,
+      "name": "package_height",
+      "unit": "mm"
+    }
+  ],
+  "status": "candidate"
+}

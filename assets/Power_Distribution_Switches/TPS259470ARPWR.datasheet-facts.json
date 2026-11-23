@@ -1,0 +1,918 @@
+{
+  "application_notes": [
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "prose",
+          "page": 5,
+          "section": "Pin Functions"
+        }
+      ],
+      "text": "TPS259470x uses OVLO, AUXOFF and active-low FLT. Other family suffixes use alternative functions on the same pads."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "prose",
+          "page": 6,
+          "section": "Pin Functions continued"
+        }
+      ],
+      "text": "Select ILM resistor and ITIMER capacitor for the actual load current and overload interval."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "prose",
+          "page": 8,
+          "section": "Recommended Operating Conditions"
+        }
+      ],
+      "text": "For EN pull-up to an input greater than 5 V, heed the 350 k\u03a9 minimum pull-up recommendation and reverse-polarity conditions."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "prose",
+          "page": 42,
+          "section": "Application and Implementation"
+        }
+      ],
+      "text": "Check inrush, transient voltage and the programmed current limit against the continuous-current and thermal limits."
+    }
+  ],
+  "categories": [
+    "power_distribution_switch"
+  ],
+  "document": {
+    "document_number": "SLVSFC9C",
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 68,
+          "section": "Orderable addendum, TPS259470ARPWR / RPW / production"
+        }
+      ],
+      "family_members": [
+        "TPS259470ARPWR"
+      ],
+      "package_variant": "RPW0010A VQFN-HR",
+      "requested_mpn": "TPS259470ARPWR",
+      "status": "exact"
+    },
+    "manufacturer": "Texas Instruments",
+    "pages": 75,
+    "path": "TPS259470ARPWR.pdf",
+    "revision": "C",
+    "revision_date": "2026-05",
+    "sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4"
+  },
+  "extracted_at": "2026-11-23T12:37:40+00:00",
+  "extractor_version": "reviewed-pdf-v1",
+  "family": "TPS25947",
+  "manufacturer": "Texas Instruments",
+  "missing": [
+    "No guaranteed board-level thermal or transient margin is established by the package rating.",
+    "A current-limit threshold is distinct from guaranteed continuous load current.",
+    "No simulator file or pin mapping is included in the retained PDF."
+  ],
+  "models": [],
+  "mpn": "TPS259470ARPWR",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "TPS259470ARPWR"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 72,
+          "section": "RPW0010A package outline and index"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "RPW0010A VQFN-HR",
+      "package_body": {
+        "height_mm": null,
+        "length_mm": 2,
+        "width_mm": 2
+      },
+      "pin_count": 10,
+      "pitch_mm": 0.45,
+      "recommended_land_pattern": {
+        "dimensions": {
+          "center_power_terminals": [
+            "5",
+            "6"
+          ],
+          "lead_pitch_mm": 0.45
+        },
+        "evidence": [
+          {
+            "confidence": "high",
+            "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+            "method": "table",
+            "page": 73,
+            "section": "RPW0010A VQFN-HR PCB land pattern"
+          }
+        ],
+        "page": 73
+      },
+      "thermal_pad": false
+    }
+  ],
+  "pins": [
+    {
+      "active_level": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 5,
+          "section": "Figure 5-1 and Table 5-1, TPS259470x-specific functions"
+        }
+      ],
+      "name": "EN/UVLO",
+      "numbers": [
+        "1"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 5,
+          "section": "Figure 5-1 and Table 5-1, TPS259470x-specific functions"
+        }
+      ],
+      "name": "OVLO",
+      "numbers": [
+        "2"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 5,
+          "section": "Figure 5-1 and Table 5-1, TPS259470x-specific functions"
+        }
+      ],
+      "name": "AUXOFF",
+      "numbers": [
+        "3"
+      ],
+      "output_structure": "open_drain",
+      "type": "output"
+    },
+    {
+      "active_level": "low",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 5,
+          "section": "Figure 5-1 and Table 5-1, TPS259470x-specific functions"
+        }
+      ],
+      "name": "FLT",
+      "numbers": [
+        "4"
+      ],
+      "output_structure": "open_drain",
+      "type": "output"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 5,
+          "section": "Figure 5-1 and Table 5-1, TPS259470x-specific functions"
+        }
+      ],
+      "name": "IN",
+      "numbers": [
+        "5"
+      ],
+      "type": "power_in"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 5,
+          "section": "Figure 5-1 and Table 5-1, TPS259470x-specific functions"
+        }
+      ],
+      "name": "OUT",
+      "numbers": [
+        "6"
+      ],
+      "type": "power_out"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 5,
+          "section": "Figure 5-1 and Table 5-1, TPS259470x-specific functions"
+        }
+      ],
+      "functions": [
+        "Slew-rate capacitor node"
+      ],
+      "name": "DVDT",
+      "numbers": [
+        "7"
+      ],
+      "type": "output"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 5,
+          "section": "Figure 5-1 and Table 5-1, TPS259470x-specific functions"
+        }
+      ],
+      "name": "GND",
+      "numbers": [
+        "8"
+      ],
+      "type": "ground"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 6,
+          "section": "Table 5-1 continued"
+        }
+      ],
+      "functions": [
+        "Current limit and monitoring"
+      ],
+      "name": "ILM",
+      "numbers": [
+        "9"
+      ],
+      "type": "output"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 6,
+          "section": "Table 5-1 continued"
+        }
+      ],
+      "functions": [
+        "Overcurrent blanking capacitor node"
+      ],
+      "name": "ITIMER",
+      "numbers": [
+        "10"
+      ],
+      "type": "output"
+    }
+  ],
+  "quality": {
+    "base_specs": 85,
+    "category_specs": 80,
+    "evidence": 95,
+    "identity": 95,
+    "overall": 85,
+    "pinout": 95
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "applicability": {
+        "mpns": [
+          "TPS259470ARPWR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 8,
+          "section": "6.3"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 23,
+      "min": 2.7,
+      "name": "input_voltage",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS259470ARPWR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "TPS259470x; check output-dependent negative limit"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 7,
+          "section": "6.1"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 28,
+      "name": "input_voltage",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS259470ARPWR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "TJ",
+          "unit": null,
+          "value": "<=125 C"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 8,
+          "section": "6.3"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 5.5,
+      "name": "continuous_switch_current",
+      "unit": "A"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS259470ARPWR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 8,
+          "section": "6.3"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 125,
+      "min": -40,
+      "name": "junction_temperature",
+      "unit": "degC"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS259470ARPWR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 7,
+          "section": "6.1"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 150,
+      "min": -65,
+      "name": "storage_temperature",
+      "unit": "degC"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS259470ARPWR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 8,
+          "section": "6.3"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 6650,
+      "min": 549,
+      "name": "ilm_resistance",
+      "unit": "ohm"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS259470ARPWR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 8,
+          "section": "6.3"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1.5,
+      "min": 0.5,
+      "name": "ovlo_voltage",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS259470ARPWR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 8,
+          "section": "6.3"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 5,
+      "name": "enable_voltage",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS259470ARPWR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 8,
+          "section": "6.3"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 5,
+      "name": "fault_pin_voltage",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS259470ARPWR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 8,
+          "section": "6.3"
+        }
+      ],
+      "fact_kind": "fact",
+      "min": 5,
+      "name": "dvdt_capacitor_rating_above_vin",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS259470ARPWR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 8,
+          "section": "6.3"
+        }
+      ],
+      "fact_kind": "fact",
+      "min": 4,
+      "name": "itimer_capacitor_voltage_rating",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS259470ARPWR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 9,
+          "section": "6.5 continued"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1.223,
+      "min": 1.183,
+      "name": "uvlo_rising_threshold",
+      "typ": 1.2,
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS259470ARPWR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 9,
+          "section": "6.5 continued"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1.116,
+      "min": 1.076,
+      "name": "uvlo_falling_threshold",
+      "typ": 1.09,
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS259470ARPWR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 9,
+          "section": "6.5 continued"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1.223,
+      "min": 1.183,
+      "name": "ovlo_rising_threshold",
+      "typ": 1.2,
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS259470ARPWR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 9,
+          "section": "6.5 continued"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1.116,
+      "min": 1.076,
+      "name": "ovlo_falling_threshold",
+      "typ": 1.09,
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS259470ARPWR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "TPS259470x, VIN=12 V, OUT open"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 9,
+          "section": "6.5 continued"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 610,
+      "name": "quiescent_current",
+      "typ": 428,
+      "unit": "uA"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS259470ARPWR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "VEN below shutdown threshold"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 9,
+          "section": "6.5 continued"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 28.7,
+      "name": "shutdown_current",
+      "typ": 4.4,
+      "unit": "uA"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS259470ARPWR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "RILM",
+          "unit": null,
+          "value": "6650 ohm"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 9,
+          "section": "6.5 continued"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.575,
+      "min": 0.425,
+      "name": "overcurrent_threshold",
+      "typ": 0.5,
+      "unit": "A"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS259470ARPWR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "RILM",
+          "unit": null,
+          "value": "3320 ohm"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 9,
+          "section": "6.5 continued"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1.15,
+      "min": 0.85,
+      "name": "overcurrent_threshold",
+      "typ": 1.007,
+      "unit": "A"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS259470ARPWR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "RILM",
+          "unit": null,
+          "value": "1650 ohm"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 9,
+          "section": "6.5 continued"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 2.2,
+      "min": 1.8,
+      "name": "overcurrent_threshold",
+      "typ": 2.028,
+      "unit": "A"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS259470ARPWR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "RILM",
+          "unit": null,
+          "value": "750 ohm"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 9,
+          "section": "6.5 continued"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 4.84,
+      "min": 3.96,
+      "name": "overcurrent_threshold",
+      "typ": 4.452,
+      "unit": "A"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS259470ARPWR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "RILM",
+          "unit": null,
+          "value": "549 ohm"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "method": "table",
+          "page": 9,
+          "section": "6.5 continued"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 6.6,
+      "min": 5.4,
+      "name": "overcurrent_threshold",
+      "typ": 6.068,
+      "unit": "A"
+    }
+  ],
+  "status": "candidate"
+}

@@ -5,7 +5,12 @@
 	(uuid "9f2725e6-03d7-4052-9f54-f819c3b8971a")
 	(paper "B")
 	(title_block
-		(title "Converters")
+		(title "MCU")
+		(date "2026-11-23")
+		(rev "1")
+		(company "Coestaris")
+		(comment 1 "Author: Kurylko Maxim <kurylko.maxim@gmail.com>")
+		(comment 4 "BUILD 888888")
 	)
 	(lib_symbols
 		(symbol "BPSU:STM32C051K6T6"

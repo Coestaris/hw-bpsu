@@ -5,7 +5,12 @@
 	(uuid "0769b6be-6ea2-45c4-b2b0-96586328c7d3")
 	(paper "A4")
 	(title_block
-		(title "Converters")
+		(title "I/O and Mechanics")
+		(date "2026-11-23")
+		(rev "1")
+		(company "Coestaris")
+		(comment 1 "Author: Kurylko Maxim <kurylko.maxim@gmail.com>")
+		(comment 4 "BUILD 888888")
 	)
 	(lib_symbols
 		(symbol "BPSU:BPI_M1_PLUS_CON3"

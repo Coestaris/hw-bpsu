@@ -1,0 +1,968 @@
+{
+  "application_notes": [
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "prose",
+          "page": 7,
+          "section": "TPS25730S Pin Functions"
+        }
+      ],
+      "text": "ADCIN1\u20134 strap configuration to LDO_3V3. LDO_1V5 is core-only. Connect the target I2C lines to pull-ups and ground the listed ground pads."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "prose",
+          "page": 7,
+          "section": "TPS25730S Pin Functions"
+        }
+      ],
+      "text": "GATE_VBUS and GATE_VSYS drive external N-channel FETs on their respective source nodes. The enabled sink indicator and fault input are active low."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "prose",
+          "page": 14,
+          "section": "TPS25730S external gate driver timing"
+        }
+      ],
+      "text": "Published fast/normal shutdown timing uses a 40 nC FET or stated capacitive load. The listed test circuit uses two CSD17571Q2. A higher total gate charge falls outside the stated timing characterization."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "prose",
+          "page": 8,
+          "section": "Absolute Maximum Ratings, footnote 4"
+        }
+      ],
+      "text": "TI gives TVS2200 as an example of a TVS with breakdown between recommended and absolute maximum voltage."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "prose",
+          "page": 22,
+          "section": "Functional block diagram"
+        }
+      ],
+      "text": "Use the S-variant external switch design rather than the D-variant integrated switch topology."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "prose",
+          "page": 53,
+          "section": "Layout"
+        }
+      ],
+      "text": "Follow layout examples for VBUS, CC, ground and the external MOSFET paths."
+    }
+  ],
+  "categories": [
+    "usb_pd"
+  ],
+  "document": {
+    "document_number": "SLVSGP9",
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 60,
+          "section": "Orderable addendum, TPS25730SRSMR / RSM / production"
+        }
+      ],
+      "family_members": [
+        "TPS25730SRSMR"
+      ],
+      "package_variant": "RSM0032B VQFN-32 with exposed pad",
+      "requested_mpn": "TPS25730SRSMR",
+      "status": "exact"
+    },
+    "manufacturer": "Texas Instruments",
+    "pages": 71,
+    "path": "TPS25730SRSMR.pdf",
+    "revision": null,
+    "revision_date": "2023-10",
+    "sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b"
+  },
+  "extracted_at": "2026-11-23T12:40:36+00:00",
+  "extractor_version": "reviewed-pdf-v1",
+  "family": "TPS25730S",
+  "manufacturer": "Texas Instruments",
+  "missing": [
+    "External switch shutdown timing is not guaranteed for the board's different MOSFET gate charge.",
+    "The retained document does not package a simulation model or pin mapping.",
+    "Cable capability and negotiated contract availability are system conditions, not guaranteed by the controller alone."
+  ],
+  "models": [],
+  "mpn": "TPS25730SRSMR",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "TPS25730SRSMR"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 68,
+          "section": "RSM0032B outline and pin-1 index"
+        }
+      ],
+      "exposed_pad": true,
+      "manufacturer_name": "RSM0032B VQFN-32 with exposed pad",
+      "package_body": {
+        "height_mm": null,
+        "length_mm": 4,
+        "width_mm": 4
+      },
+      "pin_count": 33,
+      "pitch_mm": 0.4,
+      "recommended_land_pattern": {
+        "dimensions": {
+          "ep_mm": [
+            2.8,
+            2.8
+          ],
+          "height_max_mm": 1,
+          "pitch_mm": 0.4
+        },
+        "evidence": [
+          {
+            "confidence": "high",
+            "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+            "method": "table",
+            "page": 69,
+            "section": "RSM0032B VQFN-32 with exposed pad PCB land pattern"
+          }
+        ],
+        "page": 69
+      },
+      "thermal_pad": true
+    }
+  ],
+  "pins": [
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 7,
+          "section": "Table 5-2, TPS25730S Pin Functions"
+        }
+      ],
+      "name": "LDO_3V3",
+      "numbers": [
+        "1"
+      ],
+      "type": "power_out"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 7,
+          "section": "Table 5-2, TPS25730S Pin Functions"
+        }
+      ],
+      "name": "ADCIN1",
+      "numbers": [
+        "2"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 7,
+          "section": "Table 5-2, TPS25730S Pin Functions"
+        }
+      ],
+      "name": "ADCIN2",
+      "numbers": [
+        "3"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 7,
+          "section": "Table 5-2, TPS25730S Pin Functions"
+        }
+      ],
+      "name": "LDO_1V5",
+      "numbers": [
+        "4"
+      ],
+      "type": "power_out"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 7,
+          "section": "Table 5-2, TPS25730S Pin Functions"
+        }
+      ],
+      "name": "ADCIN3",
+      "numbers": [
+        "5"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 7,
+          "section": "Table 5-2, TPS25730S Pin Functions"
+        }
+      ],
+      "name": "CAP_MIS",
+      "numbers": [
+        "6"
+      ],
+      "output_structure": "open_drain",
+      "type": "output"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 7,
+          "section": "Table 5-2, TPS25730S Pin Functions"
+        }
+      ],
+      "name": "ADCIN4",
+      "numbers": [
+        "7"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 7,
+          "section": "Table 5-2, TPS25730S Pin Functions"
+        }
+      ],
+      "name": "I2Ct_SDA",
+      "numbers": [
+        "8"
+      ],
+      "output_structure": "open_drain",
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 7,
+          "section": "Table 5-2, TPS25730S Pin Functions"
+        }
+      ],
+      "name": "I2Ct_SCL",
+      "numbers": [
+        "9"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 7,
+          "section": "Table 5-2, TPS25730S Pin Functions"
+        }
+      ],
+      "name": "DBG_ACC",
+      "numbers": [
+        "10"
+      ],
+      "output_structure": "open_drain",
+      "type": "output"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 7,
+          "section": "Table 5-2, TPS25730S Pin Functions"
+        }
+      ],
+      "name": "GND",
+      "numbers": [
+        "11",
+        "12",
+        "14",
+        "15",
+        "16",
+        "28",
+        "29"
+      ],
+      "type": "ground"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 7,
+          "section": "Table 5-2, TPS25730S Pin Functions"
+        }
+      ],
+      "name": "PLUG_FLIP",
+      "numbers": [
+        "13"
+      ],
+      "output_structure": "open_drain",
+      "type": "output"
+    },
+    {
+      "active_level": "low",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 7,
+          "section": "Table 5-2, TPS25730S Pin Functions"
+        }
+      ],
+      "name": "FAULT_IN",
+      "numbers": [
+        "17"
+      ],
+      "type": "input"
+    },
+    {
+      "active_level": "low",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 7,
+          "section": "Table 5-2, TPS25730S Pin Functions"
+        }
+      ],
+      "name": "SINK_EN",
+      "numbers": [
+        "18"
+      ],
+      "output_structure": "open_drain",
+      "type": "output"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 7,
+          "section": "Table 5-2, TPS25730S Pin Functions"
+        }
+      ],
+      "name": "VSYS",
+      "numbers": [
+        "19"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 7,
+          "section": "Table 5-2, TPS25730S Pin Functions"
+        }
+      ],
+      "name": "GATE_VSYS",
+      "numbers": [
+        "20"
+      ],
+      "type": "output"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 7,
+          "section": "Table 5-2, TPS25730S Pin Functions"
+        }
+      ],
+      "name": "GATE_VBUS",
+      "numbers": [
+        "21"
+      ],
+      "type": "output"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 7,
+          "section": "Table 5-2, TPS25730S Pin Functions"
+        }
+      ],
+      "functions": [
+        "Tie to GND or LDO_3V3"
+      ],
+      "name": "RESERVED",
+      "numbers": [
+        "22",
+        "23",
+        "30"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 7,
+          "section": "Table 5-2, TPS25730S Pin Functions"
+        }
+      ],
+      "name": "CC1",
+      "numbers": [
+        "24"
+      ],
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 7,
+          "section": "Table 5-2, TPS25730S Pin Functions"
+        }
+      ],
+      "name": "CC2",
+      "numbers": [
+        "25"
+      ],
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 7,
+          "section": "Table 5-2, TPS25730S Pin Functions"
+        }
+      ],
+      "name": "VBUS",
+      "numbers": [
+        "26",
+        "27"
+      ],
+      "type": "power_in"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 7,
+          "section": "Table 5-2, TPS25730S Pin Functions"
+        }
+      ],
+      "name": "PLUG_EVENT",
+      "numbers": [
+        "31"
+      ],
+      "output_structure": "open_drain",
+      "type": "output"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 7,
+          "section": "Table 5-2, TPS25730S Pin Functions"
+        }
+      ],
+      "name": "VIN_3V3",
+      "numbers": [
+        "32"
+      ],
+      "type": "power_in"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 69,
+          "section": "RSM0032B example board layout"
+        }
+      ],
+      "functions": [
+        "Solder exposed pad to ground thermal land"
+      ],
+      "name": "EP",
+      "numbers": [
+        "33"
+      ],
+      "type": "ground"
+    }
+  ],
+  "quality": {
+    "base_specs": 85,
+    "category_specs": 80,
+    "evidence": 95,
+    "identity": 95,
+    "overall": 85,
+    "pinout": 95
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "applicability": {
+        "mpns": [
+          "TPS25730SRSMR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 9,
+          "section": "6.3.2 TPS25730S"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 3.6,
+      "min": 3,
+      "name": "vin_3v3",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS25730SRSMR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 8,
+          "section": "6.1.1 common absolute maximum"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 4,
+      "min": -0.3,
+      "name": "vin_3v3",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS25730SRSMR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 8,
+          "section": "6.1.1 common absolute maximum"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 28,
+      "min": -0.3,
+      "name": "vbus",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS25730SRSMR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 8,
+          "section": "6.1.3 TPS25730S"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 12,
+      "min": -0.5,
+      "name": "external_gate_source_voltage",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS25730SRSMR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 9,
+          "section": "6.3.2 TPS25730S"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 22,
+      "min": 4,
+      "name": "vbus",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS25730SRSMR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 9,
+          "section": "6.3.2 TPS25730S"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 22,
+      "min": 0,
+      "name": "vsys",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS25730SRSMR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 9,
+          "section": "6.3.2 TPS25730S"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 5.5,
+      "min": 0,
+      "name": "gpio_voltage",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS25730SRSMR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 9,
+          "section": "6.3.2 TPS25730S"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 3.6,
+      "min": 0,
+      "name": "i2c_adc_voltage",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS25730SRSMR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 9,
+          "section": "6.3.2 TPS25730S"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 125,
+      "min": -40,
+      "name": "junction_temperature",
+      "unit": "degC"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS25730SRSMR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 9,
+          "section": "6.3.2 TPS25730S"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1,
+      "name": "gpio_current_from_ldo",
+      "unit": "mA"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS25730SRSMR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 9,
+          "section": "6.3.2 TPS25730S"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 5,
+      "name": "vbus_ldo_total_current",
+      "unit": "mA"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS25730SRSMR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "minimum_voltage_rating",
+          "unit": null,
+          "value": "6.3 V"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 9,
+          "section": "6.4"
+        }
+      ],
+      "fact_kind": "fact",
+      "min": 5,
+      "name": "vin_3v3_bypass",
+      "typ": 10,
+      "unit": "uF"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS25730SRSMR"
+        ]
+      },
+      "classification": "thermal_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 11,
+          "section": "TPS25730S Thermal Information"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "theta_ja",
+      "typ": 30.5,
+      "unit": "degC/W"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS25730SRSMR"
+        ]
+      },
+      "classification": "thermal_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 11,
+          "section": "TPS25730S Thermal Information"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "theta_jc_top",
+      "typ": 24.5,
+      "unit": "degC/W"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS25730SRSMR"
+        ]
+      },
+      "classification": "thermal_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 11,
+          "section": "TPS25730S Thermal Information"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "theta_jb",
+      "typ": 9.8,
+      "unit": "degC/W"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TPS25730SRSMR"
+        ]
+      },
+      "classification": "package_mechanical_limit",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb00fbbe2e29104e0631e2b2a2869887a51965313e4e777f678fd2fe6ab6296b",
+          "method": "table",
+          "page": 68,
+          "section": "RSM0032B mechanical outline"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1,
+      "name": "package_height",
+      "unit": "mm"
+    }
+  ],
+  "status": "candidate"
+}

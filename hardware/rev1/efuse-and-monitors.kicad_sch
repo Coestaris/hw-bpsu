@@ -5,7 +5,12 @@
 	(uuid "86e98295-1b7f-49d0-92bc-e45c12a7d380")
 	(paper "B")
 	(title_block
-		(title "Converters")
+		(title "eFuse and Monitors")
+		(date "2026-11-23")
+		(rev "1")
+		(company "Coestaris")
+		(comment 1 "Author: Kurylko Maxim <kurylko.maxim@gmail.com>")
+		(comment 4 "BUILD 888888")
 	)
 	(lib_symbols
 		(symbol "BPSU:TPS259470ARPWR"

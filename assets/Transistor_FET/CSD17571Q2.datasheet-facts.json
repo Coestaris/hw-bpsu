@@ -1,0 +1,2024 @@
+{
+  "application_notes": [
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "prose",
+          "page": 1,
+          "section": "Top view P0108-01 with the two exposed terminals"
+        }
+      ],
+      "text": "N-channel MOSFET. The intrinsic diode has its anode at source and cathode at drain."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "curve",
+          "page": 4,
+          "section": "Figure 1"
+        },
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "curve",
+          "page": 6,
+          "section": "Figures 10 and 11"
+        }
+      ],
+      "text": "The data sheet provides transient thermal impedance in Figure 1 and single-pulse SOA and avalanche waveforms in Figures 10 and 11. Board copper and temperature set the actual thermal limits."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "prose",
+          "page": 1,
+          "section": "Top view P0108-01 with the two exposed terminals"
+        },
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "prose",
+          "page": 8,
+          "section": "7.1 Q2 Package Dimensions"
+        }
+      ],
+      "text": "The package has two isolated exposed contacts. The part datasheet top view gives their functions, while the DQK0006C CAD documentation identifies them as lands 7 (source) and 8 (drain)."
+    }
+  ],
+  "categories": [
+    "mosfet"
+  ],
+  "document": {
+    "document_number": "SLPS393A",
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 11,
+          "section": "Package option addendum, exact CSD17571Q2 row"
+        }
+      ],
+      "family_members": [
+        "CSD17571Q2"
+      ],
+      "package_variant": "WSON DQK",
+      "requested_mpn": "CSD17571Q2",
+      "status": "exact"
+    },
+    "manufacturer": "Texas Instruments",
+    "pages": 12,
+    "path": "CSD17571Q2.pdf",
+    "revision": "A",
+    "revision_date": "2015-01",
+    "sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8"
+  },
+  "extracted_at": "2026-11-23T13:27:00.909827+00:00",
+  "extractor_version": "manual-review-1",
+  "family": null,
+  "manufacturer": "Texas Instruments",
+  "missing": [
+    "The CSD17571Q2 top view does not assign numbers to the two exposed contacts.",
+    "No separate transient VGS rating, repeated avalanche energy rating or continuous-current rating on the BPSU PCB is specified.",
+    "No SPICE model is embedded in the PDF."
+  ],
+  "models": [],
+  "mpn": "CSD17571Q2",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "CSD17571Q2"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 8,
+          "section": "7.1 Q2 Package Dimensions"
+        }
+      ],
+      "exposed_pad": true,
+      "manufacturer_name": "WSON DQK",
+      "package_body": {
+        "height_mm": 0.8,
+        "length_mm": 2,
+        "width_mm": 2
+      },
+      "pin_count": 6,
+      "pitch_mm": 0.65,
+      "recommended_land_pattern": {
+        "dimensions": {
+          "exposed_source_and_drain_separate": true,
+          "peripheral_pitch_mm": 0.65
+        },
+        "evidence": [
+          {
+            "confidence": "high",
+            "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+            "method": "prose",
+            "page": 9,
+            "section": "7.1.1 Recommended PCB Pattern"
+          }
+        ],
+        "page": 9
+      },
+      "thermal_pad": true
+    }
+  ],
+  "pins": [
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "prose",
+          "page": 1,
+          "section": "Top view P0108-01 with the two exposed terminals"
+        }
+      ],
+      "functions": [
+        "Drain. The larger exposed land is also drain."
+      ],
+      "name": "D",
+      "numbers": [
+        "1",
+        "2",
+        "5",
+        "6"
+      ],
+      "type": "passive"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "prose",
+          "page": 1,
+          "section": "Top view P0108-01 with the two exposed terminals"
+        }
+      ],
+      "functions": [
+        "Gate."
+      ],
+      "name": "G",
+      "numbers": [
+        "3"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "prose",
+          "page": 1,
+          "section": "Top view P0108-01 with the two exposed terminals"
+        }
+      ],
+      "functions": [
+        "Source. The narrow exposed land is also source."
+      ],
+      "name": "S",
+      "numbers": [
+        "4"
+      ],
+      "type": "passive"
+    }
+  ],
+  "quality": {
+    "base_specs": 95,
+    "category_specs": 95,
+    "evidence": 95,
+    "identity": 100,
+    "overall": 95,
+    "pinout": 100
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 1,
+          "section": "Absolute Maximum Ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 30,
+      "name": "drain_source_voltage",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 1,
+          "section": "Absolute Maximum Ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 20,
+      "min": -20,
+      "name": "gate_source_voltage",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "text",
+          "parameter": "limit",
+          "unit": null,
+          "value": "package"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 1,
+          "section": "Absolute Maximum Ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 22,
+      "name": "drain_current",
+      "unit": "A"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "text",
+          "parameter": "board",
+          "unit": null,
+          "value": "1 in\u00b2 of 2 oz copper on 0.060 inch FR4"
+        },
+        {
+          "operator": "=",
+          "parameter": "junction_ambient_thermal_resistance",
+          "unit": "\u00b0C/W",
+          "value": 50
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 1,
+          "section": "Absolute Maximum Ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 7.6,
+      "name": "drain_current",
+      "unit": "A"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "pulse_duration",
+          "unit": "\u00b5s",
+          "value": 10
+        },
+        {
+          "operator": "<=",
+          "parameter": "duty_cycle",
+          "unit": "%",
+          "value": 2
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 1,
+          "section": "Absolute Maximum Ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 39,
+      "name": "pulsed_drain_current",
+      "unit": "A"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "text",
+          "parameter": "board",
+          "unit": null,
+          "value": "1 in\u00b2 of 2 oz copper on 0.060 inch FR4"
+        },
+        {
+          "operator": "=",
+          "parameter": "junction_ambient_thermal_resistance",
+          "unit": "\u00b0C/W",
+          "value": 50
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 1,
+          "section": "Absolute Maximum Ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 2.5,
+      "name": "power_dissipation",
+      "unit": "W"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 1,
+          "section": "Absolute Maximum Ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 150,
+      "min": -55,
+      "name": "junction_temperature",
+      "unit": "\u00b0C"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 1,
+          "section": "Absolute Maximum Ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 150,
+      "min": -55,
+      "name": "storage_temperature",
+      "unit": "\u00b0C"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_current",
+          "unit": "A",
+          "value": 12
+        },
+        {
+          "operator": "=",
+          "parameter": "inductance",
+          "unit": "mH",
+          "value": 0.1
+        },
+        {
+          "operator": "=",
+          "parameter": "gate_resistance",
+          "unit": "\u03a9",
+          "value": 25
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 1,
+          "section": "Absolute Maximum Ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 7.2,
+      "name": "single_pulse_avalanche_energy",
+      "unit": "mJ"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "gate_source_voltage",
+          "unit": "V",
+          "value": 0
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_current",
+          "unit": "\u00b5A",
+          "value": 250
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "min": 30,
+      "name": "breakdown_voltage",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "gate_source_voltage",
+          "unit": "V",
+          "value": 0
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_source_voltage",
+          "unit": "V",
+          "value": 24
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1,
+      "name": "drain_leakage",
+      "unit": "\u00b5A"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_source_voltage",
+          "unit": "V",
+          "value": 0
+        },
+        {
+          "operator": "=",
+          "parameter": "gate_source_voltage",
+          "unit": "V",
+          "value": 20
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 100,
+      "name": "gate_leakage",
+      "unit": "nA"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_current",
+          "unit": "\u00b5A",
+          "value": 250
+        },
+        {
+          "operator": "text",
+          "parameter": "drain_source_voltage",
+          "unit": null,
+          "value": "equals VGS"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "gate_threshold_voltage",
+      "typ": 1.6,
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_current",
+          "unit": "\u00b5A",
+          "value": 250
+        },
+        {
+          "operator": "text",
+          "parameter": "drain_source_voltage",
+          "unit": null,
+          "value": "equals VGS"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 2,
+      "min": 1.3,
+      "name": "gate_threshold_voltage",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "gate_source_voltage",
+          "unit": "V",
+          "value": 4.5
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_current",
+          "unit": "A",
+          "value": 5
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "drain_source_on_resistance",
+      "typ": 24,
+      "unit": "m\u03a9"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "gate_source_voltage",
+          "unit": "V",
+          "value": 4.5
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_current",
+          "unit": "A",
+          "value": 5
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 29,
+      "name": "drain_source_on_resistance",
+      "unit": "m\u03a9"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "gate_source_voltage",
+          "unit": "V",
+          "value": 10
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_current",
+          "unit": "A",
+          "value": 5
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "drain_source_on_resistance",
+      "typ": 20,
+      "unit": "m\u03a9"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "gate_source_voltage",
+          "unit": "V",
+          "value": 10
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_current",
+          "unit": "A",
+          "value": 5
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 24,
+      "name": "drain_source_on_resistance",
+      "unit": "m\u03a9"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_source_voltage",
+          "unit": "V",
+          "value": 15
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_current",
+          "unit": "A",
+          "value": 5
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "transconductance",
+      "typ": 43,
+      "unit": "S"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "series_gate_resistance",
+      "typ": 3.8,
+      "unit": "\u03a9"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 7.6,
+      "name": "series_gate_resistance",
+      "unit": "\u03a9"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_source_voltage",
+          "unit": "V",
+          "value": 15
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_current",
+          "unit": "A",
+          "value": 5
+        },
+        {
+          "operator": "=",
+          "parameter": "gate_source_voltage",
+          "unit": "V",
+          "value": 4.5
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "total_gate_charge",
+      "typ": 2.4,
+      "unit": "nC"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_source_voltage",
+          "unit": "V",
+          "value": 15
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_current",
+          "unit": "A",
+          "value": 5
+        },
+        {
+          "operator": "=",
+          "parameter": "gate_source_voltage",
+          "unit": "V",
+          "value": 4.5
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 3.1,
+      "name": "total_gate_charge",
+      "unit": "nC"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_source_voltage",
+          "unit": "V",
+          "value": 15
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_current",
+          "unit": "A",
+          "value": 5
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "miller_charge",
+      "typ": 0.6,
+      "unit": "nC"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_source_voltage",
+          "unit": "V",
+          "value": 15
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_current",
+          "unit": "A",
+          "value": 5
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "gate_source_charge",
+      "typ": 0.9,
+      "unit": "nC"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_source_voltage",
+          "unit": "V",
+          "value": 15
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_current",
+          "unit": "A",
+          "value": 5
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "gate_threshold_charge",
+      "typ": 0.6,
+      "unit": "nC"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_source_voltage",
+          "unit": "V",
+          "value": 15
+        },
+        {
+          "operator": "=",
+          "parameter": "gate_source_voltage",
+          "unit": "V",
+          "value": 0
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "output_charge",
+      "typ": 3.4,
+      "unit": "nC"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "gate_source_voltage",
+          "unit": "V",
+          "value": 0
+        },
+        {
+          "operator": "=",
+          "parameter": "reverse_drain_current",
+          "unit": "A",
+          "value": 5
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "diode_forward_voltage",
+      "typ": 0.8,
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "gate_source_voltage",
+          "unit": "V",
+          "value": 0
+        },
+        {
+          "operator": "=",
+          "parameter": "reverse_drain_current",
+          "unit": "A",
+          "value": 5
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1,
+      "name": "diode_forward_voltage",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "supply_voltage",
+          "unit": "V",
+          "value": 15
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "A",
+          "value": 5
+        },
+        {
+          "operator": "=",
+          "parameter": "current_slew",
+          "unit": "A/\u00b5s",
+          "value": 300
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "reverse_recovery_charge",
+      "typ": 2.3,
+      "unit": "nC"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "supply_voltage",
+          "unit": "V",
+          "value": 15
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "A",
+          "value": 5
+        },
+        {
+          "operator": "=",
+          "parameter": "current_slew",
+          "unit": "A/\u00b5s",
+          "value": 300
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "reverse_recovery_time",
+      "typ": 11,
+      "unit": "ns"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_source_voltage",
+          "unit": "V",
+          "value": 15
+        },
+        {
+          "operator": "=",
+          "parameter": "gate_source_voltage",
+          "unit": "V",
+          "value": 0
+        },
+        {
+          "operator": "=",
+          "parameter": "frequency",
+          "unit": "MHz",
+          "value": 1
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "input_capacitance",
+      "typ": 360,
+      "unit": "pF"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_source_voltage",
+          "unit": "V",
+          "value": 15
+        },
+        {
+          "operator": "=",
+          "parameter": "gate_source_voltage",
+          "unit": "V",
+          "value": 0
+        },
+        {
+          "operator": "=",
+          "parameter": "frequency",
+          "unit": "MHz",
+          "value": 1
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 468,
+      "name": "input_capacitance",
+      "unit": "pF"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_source_voltage",
+          "unit": "V",
+          "value": 15
+        },
+        {
+          "operator": "=",
+          "parameter": "gate_source_voltage",
+          "unit": "V",
+          "value": 0
+        },
+        {
+          "operator": "=",
+          "parameter": "frequency",
+          "unit": "MHz",
+          "value": 1
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "output_capacitance",
+      "typ": 101,
+      "unit": "pF"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_source_voltage",
+          "unit": "V",
+          "value": 15
+        },
+        {
+          "operator": "=",
+          "parameter": "gate_source_voltage",
+          "unit": "V",
+          "value": 0
+        },
+        {
+          "operator": "=",
+          "parameter": "frequency",
+          "unit": "MHz",
+          "value": 1
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 131,
+      "name": "output_capacitance",
+      "unit": "pF"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_source_voltage",
+          "unit": "V",
+          "value": 15
+        },
+        {
+          "operator": "=",
+          "parameter": "gate_source_voltage",
+          "unit": "V",
+          "value": 0
+        },
+        {
+          "operator": "=",
+          "parameter": "frequency",
+          "unit": "MHz",
+          "value": 1
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "reverse_transfer_capacitance",
+      "typ": 9,
+      "unit": "pF"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_source_voltage",
+          "unit": "V",
+          "value": 15
+        },
+        {
+          "operator": "=",
+          "parameter": "gate_source_voltage",
+          "unit": "V",
+          "value": 0
+        },
+        {
+          "operator": "=",
+          "parameter": "frequency",
+          "unit": "MHz",
+          "value": 1
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 12,
+      "name": "reverse_transfer_capacitance",
+      "unit": "pF"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_source_voltage",
+          "unit": "V",
+          "value": 15
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_current",
+          "unit": "A",
+          "value": 5
+        },
+        {
+          "operator": "=",
+          "parameter": "gate_source_voltage",
+          "unit": "V",
+          "value": 4.5
+        },
+        {
+          "operator": "=",
+          "parameter": "external_gate_resistance",
+          "unit": "\u03a9",
+          "value": 2
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "turn_on_delay",
+      "typ": 5.3,
+      "unit": "ns"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_source_voltage",
+          "unit": "V",
+          "value": 15
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_current",
+          "unit": "A",
+          "value": 5
+        },
+        {
+          "operator": "=",
+          "parameter": "gate_source_voltage",
+          "unit": "V",
+          "value": 4.5
+        },
+        {
+          "operator": "=",
+          "parameter": "external_gate_resistance",
+          "unit": "\u03a9",
+          "value": 2
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "rise_time",
+      "typ": 19,
+      "unit": "ns"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_source_voltage",
+          "unit": "V",
+          "value": 15
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_current",
+          "unit": "A",
+          "value": 5
+        },
+        {
+          "operator": "=",
+          "parameter": "gate_source_voltage",
+          "unit": "V",
+          "value": 4.5
+        },
+        {
+          "operator": "=",
+          "parameter": "external_gate_resistance",
+          "unit": "\u03a9",
+          "value": 2
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "turn_off_delay",
+      "typ": 8,
+      "unit": "ns"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_source_voltage",
+          "unit": "V",
+          "value": 15
+        },
+        {
+          "operator": "=",
+          "parameter": "drain_current",
+          "unit": "A",
+          "value": 5
+        },
+        {
+          "operator": "=",
+          "parameter": "gate_source_voltage",
+          "unit": "V",
+          "value": 4.5
+        },
+        {
+          "operator": "=",
+          "parameter": "external_gate_resistance",
+          "unit": "\u03a9",
+          "value": 2
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.1 Electrical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "fall_time",
+      "typ": 2.6,
+      "unit": "ns"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "thermal_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.2 Thermal Information"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 6.2,
+      "name": "junction_case_thermal_resistance",
+      "unit": "\u00b0C/W"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "CSD17571Q2"
+        ]
+      },
+      "classification": "thermal_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "text",
+          "parameter": "board",
+          "unit": null,
+          "value": "1 in\u00b2 of 2 oz copper on 0.060 inch FR4"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "8e5ef872fa05d2cb9b87514fc929ca346594c2d35e95a975f87b3eefd2096ea8",
+          "method": "table",
+          "page": 3,
+          "section": "5.2 Thermal Information"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "junction_ambient_thermal_resistance",
+      "typ": 65,
+      "unit": "\u00b0C/W"
+    }
+  ],
+  "status": "candidate"
+}

@@ -1,0 +1,451 @@
+{
+  "application_notes": [
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a3aac78e12d4c97a1286677ae3bf88a1ec1b4dbce93938b28586c4679103ab08",
+          "method": "prose",
+          "page": 19,
+          "section": "Rating definitions"
+        }
+      ],
+      "text": "Use the lower of saturation and heat-rating current. The two columns require their test conditions and are not interchangeable with a continuous board rating."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a3aac78e12d4c97a1286677ae3bf88a1ec1b4dbce93938b28586c4679103ab08",
+          "method": "prose",
+          "page": 2,
+          "section": "Dimensions and recommended land pattern"
+        }
+      ],
+      "text": "ANR5012 and ANR5040 share the published land dimensions. The ANR5040 mechanical envelope is taller."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a3aac78e12d4c97a1286677ae3bf88a1ec1b4dbce93938b28586c4679103ab08",
+          "method": "prose",
+          "page": 26,
+          "section": "Reflow Soldering Profile"
+        }
+      ],
+      "text": "Use the supplier's process profile for this soldered SMD inductor."
+    }
+  ],
+  "categories": [
+    "power_inductor"
+  ],
+  "document": {
+    "document_number": null,
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a3aac78e12d4c97a1286677ae3bf88a1ec1b4dbce93938b28586c4679103ab08",
+          "method": "table",
+          "page": 12,
+          "section": "Electrical table exact ANR5040T8R2M row and M tolerance"
+        }
+      ],
+      "family_members": [
+        "ANR5040T8R2M"
+      ],
+      "package_variant": "ANR5040 shielded wire-wound SMD",
+      "requested_mpn": "ANR5040T8R2M",
+      "status": "exact"
+    },
+    "manufacturer": "APV Technologies Co., Limited",
+    "pages": 29,
+    "path": "ANR5040T8R2M.pdf",
+    "revision": null,
+    "revision_date": "2026-08-10",
+    "sha256": "a3aac78e12d4c97a1286677ae3bf88a1ec1b4dbce93938b28586c4679103ab08"
+  },
+  "extracted_at": "2026-11-23T12:40:36+00:00",
+  "extractor_version": "reviewed-pdf-v1",
+  "family": "ANR5040",
+  "manufacturer": "APV Technologies Co., Limited",
+  "missing": [
+    "The drawing does not designate terminal numbers or polarity for the symmetric two-terminal winding.",
+    "The datasheet does not give an exact ANR5040T8R2M guarantee for self-resonance, AC winding loss, core loss at 1.1 MHz, or board hot-spot temperature.",
+    "No electrical or thermal simulator file and pin mapping are supplied."
+  ],
+  "models": [],
+  "mpn": "ANR5040T8R2M",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "ANR5040T8R2M"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a3aac78e12d4c97a1286677ae3bf88a1ec1b4dbce93938b28586c4679103ab08",
+          "method": "table",
+          "page": 2,
+          "section": "ANR5040 dimensions and recommended PCB pattern"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "ANR5040 shielded wire-wound SMD",
+      "package_body": {
+        "height_mm": null,
+        "length_mm": 5,
+        "width_mm": 5
+      },
+      "pin_count": 2,
+      "recommended_land_pattern": {
+        "dimensions": {
+          "a_typ_mm": 2.3,
+          "b_typ_mm": 1.4,
+          "c_typ_mm": 4.2,
+          "height_max_mm": 4
+        },
+        "evidence": [
+          {
+            "confidence": "high",
+            "document_sha256": "a3aac78e12d4c97a1286677ae3bf88a1ec1b4dbce93938b28586c4679103ab08",
+            "method": "table",
+            "page": 2,
+            "section": "ANR5040 shielded wire-wound SMD PCB land pattern"
+          }
+        ],
+        "page": 2
+      },
+      "thermal_pad": false
+    }
+  ],
+  "pins": [],
+  "quality": {
+    "base_specs": 85,
+    "category_specs": 80,
+    "evidence": 95,
+    "identity": 95,
+    "overall": 85,
+    "pinout": 0
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "applicability": {
+        "mpns": [
+          "ANR5040T8R2M"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "100 kHz, 1 V, 20 C"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a3aac78e12d4c97a1286677ae3bf88a1ec1b4dbce93938b28586c4679103ab08",
+          "method": "table",
+          "page": 12,
+          "section": "ANR5040 Series, ANR5040T8R2M"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "inductance",
+      "typ": 8.2,
+      "unit": "uH"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "ANR5040T8R2M"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "100 kHz, 1 V"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a3aac78e12d4c97a1286677ae3bf88a1ec1b4dbce93938b28586c4679103ab08",
+          "method": "table",
+          "page": 12,
+          "section": "ANR5040 Series, tolerance code M"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 20,
+      "min": -20,
+      "name": "inductance_tolerance",
+      "unit": "%"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "ANR5040T8R2M"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "TA",
+          "unit": null,
+          "value": "20 C"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a3aac78e12d4c97a1286677ae3bf88a1ec1b4dbce93938b28586c4679103ab08",
+          "method": "table",
+          "page": 12,
+          "section": "ANR5040 Series, ANR5040T8R2M"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.083,
+      "name": "dc_resistance",
+      "unit": "ohm"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "ANR5040T8R2M"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "vendor_header",
+          "unit": null,
+          "value": "Max. column; 40 C rise from 20 C"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a3aac78e12d4c97a1286677ae3bf88a1ec1b4dbce93938b28586c4679103ab08",
+          "method": "table",
+          "page": 12,
+          "section": "ANR5040 Series, ANR5040T8R2M"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 2.33,
+      "name": "heat_rating_current",
+      "unit": "A"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "ANR5040T8R2M"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "vendor_header",
+          "unit": null,
+          "value": "Typ. column; 40 C rise from 20 C"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a3aac78e12d4c97a1286677ae3bf88a1ec1b4dbce93938b28586c4679103ab08",
+          "method": "table",
+          "page": 12,
+          "section": "ANR5040 Series, ANR5040T8R2M"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "heat_rating_current",
+      "typ": 2.6,
+      "unit": "A"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "ANR5040T8R2M"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "vendor_header",
+          "unit": null,
+          "value": "Max. column; approximately 30% inductance reduction"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a3aac78e12d4c97a1286677ae3bf88a1ec1b4dbce93938b28586c4679103ab08",
+          "method": "table",
+          "page": 12,
+          "section": "ANR5040 Series, ANR5040T8R2M"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 2.74,
+      "name": "saturation_current",
+      "unit": "A"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "ANR5040T8R2M"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "vendor_header",
+          "unit": null,
+          "value": "Typ. column; approximately 30% inductance reduction"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a3aac78e12d4c97a1286677ae3bf88a1ec1b4dbce93938b28586c4679103ab08",
+          "method": "table",
+          "page": 12,
+          "section": "ANR5040 Series, ANR5040T8R2M"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "saturation_current",
+      "typ": 3,
+      "unit": "A"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "ANR5040T8R2M"
+        ]
+      },
+      "classification": "package_mechanical_limit",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a3aac78e12d4c97a1286677ae3bf88a1ec1b4dbce93938b28586c4679103ab08",
+          "method": "table",
+          "page": 2,
+          "section": "ANR5040 nominal and tolerance"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 5.2,
+      "min": 4.8,
+      "name": "body_length",
+      "typ": 5,
+      "unit": "mm"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "ANR5040T8R2M"
+        ]
+      },
+      "classification": "package_mechanical_limit",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a3aac78e12d4c97a1286677ae3bf88a1ec1b4dbce93938b28586c4679103ab08",
+          "method": "table",
+          "page": 2,
+          "section": "ANR5040 nominal and tolerance"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 5.2,
+      "min": 4.8,
+      "name": "body_width",
+      "typ": 5,
+      "unit": "mm"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "ANR5040T8R2M"
+        ]
+      },
+      "classification": "package_mechanical_limit",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a3aac78e12d4c97a1286677ae3bf88a1ec1b4dbce93938b28586c4679103ab08",
+          "method": "table",
+          "page": 2,
+          "section": "ANR5040 maximum height"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 4,
+      "name": "body_height",
+      "unit": "mm"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "ANR5040T8R2M"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "humidity",
+          "unit": null,
+          "value": "70% RH max"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a3aac78e12d4c97a1286677ae3bf88a1ec1b4dbce93938b28586c4679103ab08",
+          "method": "table",
+          "page": 19,
+          "section": "Storage conditions"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 85,
+      "min": -40,
+      "name": "packaged_storage_temperature",
+      "unit": "degC"
+    }
+  ],
+  "status": "candidate"
+}

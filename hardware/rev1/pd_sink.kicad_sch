@@ -5,15 +5,15 @@
 	(uuid "0769b6be-6ea2-45c4-b2b0-96586328c7d3")
 	(paper "A4")
 	(title_block
-		(title "Converters")
-		(date "2026-10-24")
+		(title "USB-C PD Sink")
+		(date "2026-11-23")
 		(rev "1")
+		(company "Coestaris")
+		(comment 1 "Author: Kurylko Maxim <kurylko.maxim@gmail.com>")
+		(comment 4 "BUILD 888888")
 	)
 	(lib_symbols
-		(symbol "BPSU:CSD18511Q5A"
-			(pin_numbers
-				(hide yes)
-			)
+		(symbol "BPSU:CSD17571Q2"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -24,7 +24,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "Q"
-				(at 15.24 3.81 0)
+				(at 0 15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -33,8 +33,8 @@
 					)
 				)
 			)
-			(property "Value" "CSD18511Q5A"
-				(at 25.4 0 0)
+			(property "Value" "CSD17571Q2"
+				(at 0 12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -43,7 +43,7 @@
 					)
 				)
 			)
-			(property "Footprint" "BPSU:Texas_Q5A_CSD18511"
+			(property "Footprint" "BPSU:Texas_DQK0006C_WSON-6_2x2mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -54,7 +54,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/csd18511q5a.pdf"
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/csd17571q2.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -65,7 +65,7 @@
 					)
 				)
 			)
-			(property "Description" "TI 40 V N-channel MOSFET, Q5A SON 5x6 mm; LCSC C701747"
+			(property "Description" "TI 30 V N-channel NexFET MOSFET, WSON-6 (2 × 2 mm), DQK"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -76,7 +76,7 @@
 					)
 				)
 			)
-			(property "LCSC" "C701747"
+			(property "LCSC" "C962382"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -87,10 +87,10 @@
 					)
 				)
 			)
-			(symbol "CSD18511Q5A_0_1"
+			(symbol "CSD17571Q2_0_1"
 				(polyline
 					(pts
-						(xy -5.08 0) (xy -3.81 0)
+						(xy -5.08 0) (xy -2.54 0)
 					)
 					(stroke
 						(width 0.254)
@@ -162,7 +162,55 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 -5.08) (xy 6.35 -5.08)
+						(xy 3.81 -5.08) (xy 6.35 -5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.6 0.75) (xy 7.1 0.75)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.6 -0.95) (xy 7.1 -0.95) (xy 6.35 0.75) (xy 5.6 -0.95)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 0.75) (xy 6.35 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 -5.08) (xy 6.35 -0.95)
 					)
 					(stroke
 						(width 0.254)
@@ -173,79 +221,7 @@
 					)
 				)
 			)
-			(symbol "CSD18511Q5A_1_1"
-				(pin passive line
-					(at 1.27 -10.16 90)
-					(length 5.08)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 -10.16 90)
-					(length 5.08)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 6.35 -10.16 90)
-					(length 5.08)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 0 0)
-					(length 5.08)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
+			(symbol "CSD17571Q2_1_1"
 				(pin passive line
 					(at 0 10.16 270)
 					(length 5.08)
@@ -256,7 +232,7 @@
 							)
 						)
 					)
-					(number "5"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -274,7 +250,43 @@
 							)
 						)
 					)
-					(number "6"
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 0 0)
+					(length 5.08)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 -10.16 90)
+					(length 5.08)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -292,7 +304,7 @@
 							)
 						)
 					)
-					(number "7"
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -303,6 +315,42 @@
 				(pin passive line
 					(at 7.62 10.16 270)
 					(length 5.08)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 -10.16 90)
+					(length 5.08)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 10.16 270)
+					(length 1.27)
 					(name "D"
 						(effects
 							(font
@@ -1631,317 +1679,6 @@
 						)
 					)
 					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "CSD18511Q5A_1"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 15.24 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "CSD18511Q5A"
-				(at 25.4 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "BPSU:Texas_Q5A_CSD18511"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/csd18511q5a.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "TI 40 V N-channel MOSFET, Q5A SON 5x6 mm; LCSC C701747"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC" "C701747"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "CSD18511Q5A_1_0_1"
-				(polyline
-					(pts
-						(xy -5.08 0) (xy -3.81 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 2.54) (xy -2.54 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 5.08) (xy 7.62 5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 3.81 1.27) (xy 3.81 5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -1.27) (xy 3.81 -1.27) (xy 3.81 -5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -5.08) (xy 6.35 -5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "CSD18511Q5A_1_1_1"
-				(pin passive line
-					(at 1.27 -10.16 90)
-					(length 5.08)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 -10.16 90)
-					(length 5.08)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 6.35 -10.16 90)
-					(length 5.08)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 0 0)
-					(length 5.08)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 10.16 270)
-					(length 5.08)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 10.16 270)
-					(length 5.08)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 10.16 270)
-					(length 5.08)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 10.16 270)
-					(length 5.08)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4623,7 +4360,7 @@
 		(uuid "8a0dc763-252e-4826-b40d-1d5efeebc294")
 	)
 	(junction
-		(at 103.9988 138.43)
+		(at 104.14 138.43)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8da1627d-36fa-4f99-9558-60b7a8fb60e6")
@@ -4701,12 +4438,6 @@
 		(uuid "be0d8c42-80d6-4dbc-8b76-412d66f78e11")
 	)
 	(junction
-		(at 214.63 25.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bec63561-21f7-4ce1-b574-43919e44695a")
-	)
-	(junction
 		(at 116.84 138.43)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4717,12 +4448,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cecf373a-1c69-491a-a78f-f8895b10723f")
-	)
-	(junction
-		(at 255.27 25.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d1de6397-14ba-4f62-b6fa-aa9c8434c25d")
 	)
 	(junction
 		(at 233.68 76.2)
@@ -4915,16 +4640,6 @@
 			(type default)
 		)
 		(uuid "18a8f5da-6d84-4c12-80ec-b23277f9c0d6")
-	)
-	(wire
-		(pts
-			(xy 103.9988 138.43) (xy 104.14 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19f97485-363d-4943-be5a-b623b60afb29")
 	)
 	(wire
 		(pts
@@ -5618,16 +5333,6 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 25.4) (xy 255.27 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94119695-29e2-4a36-bd80-ace82de15f2a")
-	)
-	(wire
-		(pts
 			(xy 220.98 43.18) (xy 245.11 43.18)
 		)
 		(stroke
@@ -5998,16 +5703,6 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 25.4) (xy 214.63 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca517d1e-2adc-4fb5-83b5-00d788e5a78f")
-	)
-	(wire
-		(pts
 			(xy 175.26 129.54) (xy 177.8 129.54)
 		)
 		(stroke
@@ -6268,7 +5963,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 138.43) (xy 103.9988 138.43)
+			(xy 74.93 138.43) (xy 104.14 138.43)
 		)
 		(stroke
 			(width 0)
@@ -9098,7 +8793,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 103.9988 138.43 0)
+		(at 104.14 138.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9109,7 +8804,7 @@
 		(fields_autoplaced yes)
 		(uuid "376ad669-a2eb-4c8d-8ce4-e5de270fa285")
 		(property "Reference" "TP3"
-			(at 106.5388 135.1279 0)
+			(at 106.68 135.128 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9120,7 +8815,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 106.5388 136.3979 0)
+			(at 106.68 136.398 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9132,7 +8827,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 109.0788 138.43 0)
+			(at 109.22 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9143,7 +8838,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.0788 138.43 0)
+			(at 109.22 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9154,7 +8849,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 103.9988 138.43 0)
+			(at 104.14 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9165,7 +8860,7 @@
 			)
 		)
 		(property "net" "V_USB"
-			(at 0 0 0)
+			(at 0.1412 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12658,8 +12353,7 @@
 		)
 	)
 	(symbol
-		(lib_name "CSD18511Q5A_1")
-		(lib_id "BPSU:CSD18511Q5A")
+		(lib_id "BPSU:CSD17571Q2")
 		(at 224.79 29.21 270)
 		(mirror x)
 		(unit 1)
@@ -12680,7 +12374,7 @@
 				)
 			)
 		)
-		(property "Value" "CSD18511Q5A"
+		(property "Value" "CSD17571Q2"
 			(at 224.79 19.05 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12690,7 +12384,7 @@
 				)
 			)
 		)
-		(property "Footprint" "BPSU:Texas_Q5A_CSD18511"
+		(property "Footprint" "BPSU:Texas_DQK0006C_WSON-6_2x2mm"
 			(at 224.79 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -12701,7 +12395,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/csd18511q5a.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/csd17571q2.pdf"
 			(at 224.79 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -12712,7 +12406,7 @@
 				)
 			)
 		)
-		(property "Description" "TI 40 V N-channel MOSFET, Q5A SON 5x6 mm; LCSC C701747"
+		(property "Description" "TI 30 V N-channel NexFET MOSFET, WSON-6 (2 × 2 mm), DQK"
 			(at 224.79 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -12723,7 +12417,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C701747"
+		(property "LCSC" "C962382"
 			(at 224.79 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -12734,7 +12428,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.ti.com/cn/lit/gpn/csd18511q5a"
+		(property "JLCPCB Datasheet" "https://www.ti.com/cn/lit/gpn/csd17571q2"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -12745,7 +12439,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CSD18511Q5A"
+		(property "Manufacturer Part Number" "CSD17571Q2"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -12778,7 +12472,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C701747"
+		(property "LCSC Part #" "C962382"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -12789,7 +12483,7 @@
 				)
 			)
 		)
-		(property "Package" "SON-8(5x6)"
+		(property "Package" "WSON-6(2x2)"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -15154,7 +14848,7 @@
 		)
 	)
 	(symbol
-		(lib_id "BPSU:CSD18511Q5A")
+		(lib_id "BPSU:CSD17571Q2")
 		(at 245.11 29.21 90)
 		(unit 1)
 		(body_style 1)
@@ -15174,7 +14868,7 @@
 				)
 			)
 		)
-		(property "Value" "CSD18511Q5A"
+		(property "Value" "CSD17571Q2"
 			(at 245.11 19.05 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15184,7 +14878,7 @@
 				)
 			)
 		)
-		(property "Footprint" "BPSU:Texas_Q5A_CSD18511"
+		(property "Footprint" "BPSU:Texas_DQK0006C_WSON-6_2x2mm"
 			(at 245.11 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -15195,7 +14889,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/csd18511q5a.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/csd17571q2.pdf"
 			(at 245.11 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -15206,7 +14900,7 @@
 				)
 			)
 		)
-		(property "Description" "TI 40 V N-channel MOSFET, Q5A SON 5x6 mm; LCSC C701747"
+		(property "Description" "TI 30 V N-channel NexFET MOSFET, WSON-6 (2 × 2 mm), DQK"
 			(at 245.11 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -15217,7 +14911,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C701747"
+		(property "LCSC" "C962382"
 			(at 245.11 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -15228,7 +14922,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.ti.com/cn/lit/gpn/csd18511q5a"
+		(property "JLCPCB Datasheet" "https://www.ti.com/cn/lit/gpn/csd17571q2"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -15239,7 +14933,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CSD18511Q5A"
+		(property "Manufacturer Part Number" "CSD17571Q2"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -15272,7 +14966,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C701747"
+		(property "LCSC Part #" "C962382"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -15283,7 +14977,7 @@
 				)
 			)
 		)
-		(property "Package" "SON-8(5x6)"
+		(property "Package" "WSON-6(2x2)"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)

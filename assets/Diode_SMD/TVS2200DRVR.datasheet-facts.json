@@ -1,0 +1,892 @@
+{
+  "application_notes": [
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "prose",
+          "page": 10,
+          "section": "9.2 Typical Application"
+        }
+      ],
+      "text": "Use the short, low-inductance connector-to-IN and return path shown for the shunt protector. The surge clamp and standoff ratings describe different conditions."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "prose",
+          "page": 11,
+          "section": "Layout example"
+        }
+      ],
+      "text": "Connect all IN leads together and all GND leads and the exposed pad to the return plane."
+    }
+  ],
+  "categories": [
+    "diode"
+  ],
+  "document": {
+    "document_number": "SLVSED5C",
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 14,
+          "section": "Package option addendum, TVS2200DRVR active / DRV / marking 1HVH"
+        }
+      ],
+      "family_members": [
+        "TVS2200DRVR"
+      ],
+      "package_variant": "DRV0006A WSON-6 with exposed pad",
+      "requested_mpn": "TVS2200DRVR",
+      "status": "exact"
+    },
+    "manufacturer": "Texas Instruments",
+    "pages": 21,
+    "path": "TVS2200DRVR.pdf",
+    "revision": "C",
+    "revision_date": "2023-08",
+    "sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e"
+  },
+  "extracted_at": "2026-11-23T12:37:40+00:00",
+  "extractor_version": "reviewed-pdf-v1",
+  "family": "TVS2200",
+  "manufacturer": "Texas Instruments",
+  "missing": [
+    "The data sheet does not specify a continuous 40 A conduction rating; 40 A is an 8/20 us reverse surge limit.",
+    "The clamp measured at the component does not establish protected-node overshoot on the assembled board.",
+    "No polarity-independent placement or board-level surge immunity rating is specified here.",
+    "No model file or model-pin mapping is part of the retained PDF."
+  ],
+  "models": [],
+  "mpn": "TVS2200DRVR",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "TVS2200DRVR"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 18,
+          "section": "DRV0006A outline and pin-1 index"
+        }
+      ],
+      "exposed_pad": true,
+      "manufacturer_name": "DRV0006A WSON-6 with exposed pad",
+      "package_body": {
+        "height_mm": 0.75,
+        "length_mm": 2,
+        "width_mm": 2
+      },
+      "pin_count": 7,
+      "pitch_mm": 0.65,
+      "recommended_land_pattern": {
+        "dimensions": {
+          "ep_land_mm": [
+            1,
+            1.6
+          ],
+          "peripheral_land_mm": [
+            0.45,
+            0.3
+          ]
+        },
+        "evidence": [
+          {
+            "confidence": "high",
+            "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+            "method": "table",
+            "page": 19,
+            "section": "DRV0006A WSON-6 with exposed pad PCB land pattern"
+          }
+        ],
+        "page": 19
+      },
+      "thermal_pad": true
+    }
+  ],
+  "pins": [
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 3,
+          "section": "Figure 6-1 and Table 6-1, bottom view"
+        }
+      ],
+      "name": "GND",
+      "numbers": [
+        "1",
+        "2",
+        "3"
+      ],
+      "type": "ground"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 3,
+          "section": "Figure 6-1 and Table 6-1, bottom view"
+        }
+      ],
+      "functions": [
+        "Protected channel"
+      ],
+      "name": "IN",
+      "numbers": [
+        "4",
+        "5",
+        "6"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 3,
+          "section": "Figure 6-1 and Table 6-1, bottom view"
+        }
+      ],
+      "functions": [
+        "Exposed thermal pad"
+      ],
+      "name": "GND",
+      "numbers": [
+        "7"
+      ],
+      "type": "ground"
+    }
+  ],
+  "quality": {
+    "base_specs": 85,
+    "category_specs": 80,
+    "evidence": 95,
+    "identity": 95,
+    "overall": 85,
+    "pinout": 95
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "applicability": {
+        "mpns": [
+          "TVS2200DRVR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 4,
+          "section": "7.4"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 22,
+      "name": "reverse_standoff_voltage",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TVS2200DRVR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "waveform",
+          "unit": null,
+          "value": "8/20 us, IEC 61000-4-5, TA=27 C"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 4,
+          "section": "7.1"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 40,
+      "name": "reverse_surge_current",
+      "unit": "A"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TVS2200DRVR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "waveform",
+          "unit": null,
+          "value": "10/1000 us, IEC 61643-321, TA=27 C"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 4,
+          "section": "7.1"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 5,
+      "name": "reverse_surge_current",
+      "unit": "A"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TVS2200DRVR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "waveform",
+          "unit": null,
+          "value": "8/20 us"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 4,
+          "section": "7.1"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1120,
+      "name": "reverse_surge_power",
+      "unit": "W"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TVS2200DRVR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "waveform",
+          "unit": null,
+          "value": "8/20 us"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 4,
+          "section": "7.1"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 50,
+      "name": "forward_surge_current",
+      "unit": "A"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TVS2200DRVR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 4,
+          "section": "7.1"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 500,
+      "name": "forward_dc_current",
+      "unit": "mA"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TVS2200DRVR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 4,
+          "section": "7.1"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 18,
+      "name": "breakdown_dc_current",
+      "unit": "mA"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TVS2200DRVR"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 4,
+          "section": "7.1"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 125,
+      "min": -40,
+      "name": "ambient_temperature",
+      "unit": "degC"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TVS2200DRVR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 4,
+          "section": "7.1"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 150,
+      "min": -65,
+      "name": "storage_temperature",
+      "unit": "degC"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TVS2200DRVR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 4,
+          "section": "7.2"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 2000,
+      "name": "esd_hbm_magnitude",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TVS2200DRVR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 4,
+          "section": "7.2"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 500,
+      "name": "esd_cdm_magnitude",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TVS2200DRVR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 4,
+          "section": "7.3"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 17,
+      "name": "iec_esd_contact_magnitude",
+      "unit": "kV"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TVS2200DRVR"
+        ]
+      },
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 4,
+          "section": "7.3"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 30,
+      "name": "iec_esd_air_magnitude",
+      "unit": "kV"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TVS2200DRVR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "reverse_current",
+          "unit": null,
+          "value": "1 mA"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 5,
+          "section": "7.6"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 27.6,
+      "min": 24.6,
+      "name": "breakdown_voltage",
+      "typ": 25.9,
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TVS2200DRVR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "forward_current",
+          "unit": null,
+          "value": "1 mA"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 5,
+          "section": "7.6"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.65,
+      "min": 0.25,
+      "name": "forward_voltage",
+      "typ": 0.5,
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TVS2200DRVR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "24 A, 8/20 us, zero initial bias, 27 C"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 5,
+          "section": "7.6"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 27.7,
+      "name": "reverse_clamp_voltage",
+      "typ": 27.2,
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TVS2200DRVR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "40 A, 8/20 us, zero initial bias, 27 C"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 5,
+          "section": "7.6"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 28,
+      "name": "reverse_clamp_voltage",
+      "typ": 27.6,
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TVS2200DRVR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "35 A, 8/20 us, 22 V initial bias, 125 C"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 5,
+          "section": "7.6"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 28.35,
+      "name": "reverse_clamp_voltage",
+      "typ": 27.8,
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TVS2200DRVR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "VIN",
+          "unit": null,
+          "value": "22 V"
+        },
+        {
+          "operator": "text",
+          "parameter": "TA",
+          "unit": null,
+          "value": "27 C"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 5,
+          "section": "7.6"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 62,
+      "name": "reverse_leakage_current",
+      "typ": 3.5,
+      "unit": "nA"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TVS2200DRVR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "VIN",
+          "unit": null,
+          "value": "22 V"
+        },
+        {
+          "operator": "text",
+          "parameter": "TA",
+          "unit": null,
+          "value": "85 C"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 5,
+          "section": "7.6"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 400,
+      "name": "reverse_leakage_current",
+      "typ": 25,
+      "unit": "nA"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TVS2200DRVR"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "VIN",
+          "unit": null,
+          "value": "22 V"
+        },
+        {
+          "operator": "text",
+          "parameter": "TA",
+          "unit": null,
+          "value": "105 C"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 5,
+          "section": "7.6"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1300,
+      "name": "reverse_leakage_current",
+      "typ": 80,
+      "unit": "nA"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TVS2200DRVR"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "22 V bias; 1 MHz; 30 mVpp"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 5,
+          "section": "7.6"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "input_capacitance",
+      "typ": 105,
+      "unit": "pF"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TVS2200DRVR"
+        ]
+      },
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "waveform",
+          "unit": null,
+          "value": "8/20 us, 27 C"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 5,
+          "section": "7.6"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "surge_dynamic_resistance",
+      "typ": 30,
+      "unit": "mohm"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TVS2200DRVR"
+        ]
+      },
+      "classification": "thermal_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 5,
+          "section": "7.5"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "theta_ja",
+      "typ": 70.4,
+      "unit": "degC/W"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "TVS2200DRVR"
+        ]
+      },
+      "classification": "thermal_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "84c986c9cc4f323fdb0c6840bff455438802dd6df9af5fd89c73b8bce4dced9e",
+          "method": "table",
+          "page": 5,
+          "section": "7.5"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "theta_jc_bottom",
+      "typ": 11,
+      "unit": "degC/W"
+    }
+  ],
+  "status": "candidate"
+}

@@ -5,7 +5,12 @@
 	(uuid "ef9aad10-4746-4b2d-aa42-7ef11427e5cf")
 	(paper "B")
 	(title_block
-		(title "Converters")
+		(title "UPS and Charger")
+		(date "2026-11-23")
+		(rev "1")
+		(company "Coestaris")
+		(comment 1 "Author: Kurylko Maxim <kurylko.maxim@gmail.com>")
+		(comment 4 "BUILD 888888")
 	)
 	(lib_symbols
 		(symbol "AONR66406_DGS_Electrical_1"
