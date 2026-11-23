@@ -2,6 +2,24 @@
 
 The STM32 starts the outputs, manages charging for the 5S pack, handles switchover between USB-C PD and battery power, monitors the board, and responds to faults on its own. By default, all three outputs are requested on and start when enough power is available and the protection checks pass. The Banana Pi can read status and request changes. The board must start and operate with J4 disconnected.
 
+## Build and run the standalone bench image
+
+Use CMake 3.24 or newer, Arm GNU Toolchain `14.3.Rel1` (build `arm-14.174`), and Kaitai Struct Compiler `0.11` with Java on `PATH`. From the repository root, initialize the HAL submodule and build. CMake fetches the pinned CMSIS Core and STM32C0 Device sources at configure time. [Arm GNU Toolchain](https://developer.arm.com/downloads/-/arm-gnu-toolchain-downloads), [Kaitai Struct Compiler](https://github.com/kaitai-io/kaitai_struct_compiler/releases/tag/0.11)
+
+```sh
+git submodule update --init software/fw/bsp/Drivers/STM32C0xx_HAL_Driver
+cmake -S software/fw -B software/fw/build \
+  -DCMAKE_TOOLCHAIN_FILE=cmake/arm-none-eabi.cmake \
+  -DBPSU_AUX_OUTPUT_MV=5000
+cmake --build software/fw/build
+```
+
+The build produces `bpsu.elf`, `bpsu.bin`, and `bpsu.map`. The firmware target depends on `protocol_codegen`, which generates the C++ frame parser in `build/generated/protocol` from `src/protocol/bpsu_frame.ksy`. The bench image keeps I²C1 unaddressed. Command dispatch and linking the parser runtime are part of the protocol milestone.
+
+Before powering loads, verify the fitted JP1 and JP2 positions and set `BPSU_AUX_OUTPUT_MV` to `5000` or `9000` accordingly. Start with no loads and J4 unplugged, then test a current-limited 5S-equivalent bench source and USB-C PD separately. Load `bpsu.elf` through SWD and inspect `board_diagnostics`. It shows reset flags, charger inhibit readback, per-rail state and measurements, MCU supply and die temperature, PD contract PDO/RDO, and board temperature and humidity. Use the validity flags to identify unavailable readings. [Output schematic](../../hardware/rev1/efuse-and-monitors.kicad_sch), [Converters](../../hardware/rev1/converters.kicad_sch)
+
+The bench image enables outputs in the order 5 V, 12 V, then 5/9 V. It confirms zero charge current and `CHRG_INHIBIT` before allowing startup and checks both during operation. A rail needs `PG`, inactive `nFLT`, and fresh INA226 data. It must settle within ±5% of nominal before the next rail starts. A faulted rail stays off until reset while the other rails can continue. Loss of confirmed charger inhibition turns off all outputs until the STM32 re-establishes it. Dynamic power budgeting and pack-specific discharge protection are part of the power policy milestone.
+
 ## STM32 interfaces
 
 | Interface | Firmware role |
@@ -10,6 +28,15 @@ The STM32 starts the outputs, manages charging for the 5S pack, handles switchov
 | I²C2 | The STM32 acts as the controller for the BQ25730, TPS25730, three INA226 monitors, and HDC1080 sensor. [CubeMX](bsp/bsp.ioc), [MCU](../../hardware/rev1/mcu.kicad_sch), [UPS](../../hardware/rev1/ups.kicad_sch), [PD](../../hardware/rev1/pd_sink.kicad_sch), [Outputs](../../hardware/rev1/efuse-and-monitors.kicad_sch) |
 | `OUT_5V`, `OUT_12V`, `OUT_5_9V` | Each channel has an eFuse control line, a converter `PG` signal, an eFuse `nFLT` signal, and an INA226 with a 2 mΩ shunt. The INA226 `ALERT` pins are unconnected. Hardware sets the nominal voltage of `OUT_5_9V`, and the board profile records it. [Outputs](../../hardware/rev1/efuse-and-monitors.kicad_sch), [Converters](../../hardware/rev1/converters.kicad_sch) |
 | Indicators | The STM32 controls `LED_PD_IN`, `LED_CHARGING`, and `LED_FAULT`. [CubeMX](bsp/bsp.ioc), [Indicators](../../hardware/rev1/io-and-mechanics.kicad_sch) |
+
+The chip drivers in [`src/drivers`](src/drivers) use unshifted 7-bit addresses. `i2c_bus_transfer` maps them to the STM32 I²C2 peripheral in the BSP. The TPS25730 and HDC1080 readings are diagnostic during bring-up.
+
+| I²C2 device | Rev1 address | Source |
+| --- | --- | --- |
+| BQ25730 charger | `0x6B` | [BQ25730 datasheet](https://www.ti.com/lit/ds/symlink/bq25730.pdf) |
+| TPS25730 PD sink | `0x20` | [PD schematic](../../hardware/rev1/pd_sink.kicad_sch), [TPS25730 address strapping](https://www.ti.com/lit/ds/symlink/tps25730.pdf) |
+| INA226 monitors | `0x44` for 5 V, `0x41` for 12 V, `0x45` for 5/9 V | [Outputs schematic](../../hardware/rev1/efuse-and-monitors.kicad_sch), [INA226 address table](https://www.ti.com/lit/ds/symlink/ina226.pdf) |
+| HDC1080 temperature and humidity sensor | `0x40` | [HDC1080 datasheet](https://www.ti.com/lit/ds/symlink/hdc1080.pdf) |
 
 ## Autonomous operation
 
