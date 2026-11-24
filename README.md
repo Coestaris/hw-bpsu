@@ -1,6 +1,8 @@
 # BPSU — battery-backed power supply
 
-Work in progress. BPSU combines USB-C Power Delivery input, a five-series-cell battery, and regulated outputs for a Banana Pi M1 Plus and peripheral loads. It is also intended to support standalone 12 V UPS use. No manufacturing release is published for this design.
+Work in progress. BPSU combines USB-C Power Delivery input, a five-series-cell battery, and regulated outputs for a Banana Pi M1 Plus and peripheral loads. It is also intended to support standalone 12 V UPS use.
+
+> **AI use.** The authors use AI for component research, design validation, and release preparation. The authors make the technical and visual decisions and take responsibility for them.
 
 ## Goals and architecture
 
@@ -13,22 +15,20 @@ flowchart LR
   USB[USB-C PD] --> PD[TPS25730 PD sink]
   PD --> Charger[BQ25730 charger and power path]
   Battery[5S battery] <--> Charger
-  Charger --> Rails[12 V and 5 V converters]
+  Charger --> Rails[12 V, 5 V, and 5/9 V outputs]
   Rails --> Loads[Protected computer and peripheral outputs]
   MCU[STM32C051] --> Charger
   MCU --> Monitoring[Current and environmental monitoring]
 ```
 
-## Sources
+## Hardware projects
 
-- [KiCad 10 project](hardware/rev1/bpsu.kicad_pro)
-- [Mechanical sources](mechanical/), including the [5S3P battery assembly](mechanical/battery_5s3p/)
-- Project-owned component models, datasheets, and evidence in [assets](assets/)
+| Board | Purpose | Design | Simulation |
+| --- | --- | --- | --- |
+| rev1 | Battery-backed supply and load control | [KiCad project](hardware/rev1/bpsu.kicad_pro) | — |
 
-The battery connection is intended for a pack with suitable cell protection and balancing. The controller is intended to sequence outputs and shed nonessential loads during a source interruption.
+### rev1 - battery-backed supply and load control
 
-The schematic, layout, and mechanical work remain under development. Existing exported mechanical models are included alongside their source documents.
+Rev1 integrates the USB-C PD input, battery power path, regulators, and protected outputs. The controller is designed to sequence loads and shed nonessential outputs during a source interruption.
 
-## Working with the design
-
-Run `git lfs pull` after cloning. KiCad sources and required assets can be used without initializing `infra`. Maintainer tools require access to the pinned private submodule.
+The [firmware](software/fw/) covers autonomous startup and board diagnostics. The [mechanical sources](mechanical/) include the [5S3P battery assembly](mechanical/battery_5s3p/).
