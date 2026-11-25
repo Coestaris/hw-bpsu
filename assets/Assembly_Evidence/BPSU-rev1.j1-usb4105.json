@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "kind": "component_compatibility_evidence",
+  "reference": "J1",
+  "mpn": "USB4105-GF-A",
+  "lcsc_part": "C3020560",
+  "manufacturer": "Global Connector Technology",
+  "scope": "Schematic replacement, footprint trial, and validation of the synced USB4105-GF-A on the routed PCB.",
+  "schematic": {
+    "path": "hardware/rev1/pd_sink.kicad_sch",
+    "sha256": "267bedf025d35b493fdb0d74b6e49edbd847be54575d31c01a5e6e992f2b1877"
+  },
+  "source_board": {
+    "path": "hardware/rev1/bpsu.kicad_pcb",
+    "sha256": "9944ec416f76d13c091d1aeb13c98d0751ef8f6b371cfa36050b49fe202409f0"
+  },
+  "footprint": {
+    "path": "hardware/rev1/GCT.pretty/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.kicad_mod",
+    "sha256": "3bec302f8e98cf0cad88c2f2096025248fd8824b3c014d89c16bcada5693cd37"
+  },
+  "footprint_id": "GCT:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",
+  "drawing": {
+    "path": "assets/Connector_USB/USB4105-GF-A.pdf",
+    "sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5"
+  },
+  "sources": {
+    "manufacturer": "https://gct.co/files/drawings/usb4105.pdf",
+    "assembly": "https://jlcpcb.com/partdetail/3542626-USB4105_GFA/C3020560"
+  },
+  "pad_roles": {
+    "smd_contacts": [
+      "A1",
+      "A12",
+      "A4",
+      "A5",
+      "A6",
+      "A7",
+      "A8",
+      "A9",
+      "B1",
+      "B12",
+      "B4",
+      "B5",
+      "B6",
+      "B7",
+      "B8",
+      "B9"
+    ],
+    "tht_shell_stakes": [
+      "SH"
+    ],
+    "shell_count": 4,
+    "locator_count": 2,
+    "pad_nets": {
+      "A1": "GND",
+      "A4": "/PD Sink/vbus_raw",
+      "A5": "Net-(J1-CC1)",
+      "A6": "Net-(U1-D2)",
+      "A7": "Net-(U1-D1)",
+      "A8": "Net-(J1-SBU1)",
+      "A9": "/PD Sink/vbus_raw",
+      "A12": "GND",
+      "B1": "GND",
+      "B4": "/PD Sink/vbus_raw",
+      "B5": "Net-(J1-CC2)",
+      "B6": "Net-(U1-D2)",
+      "B7": "Net-(U1-D1)",
+      "B8": "Net-(J1-SBU2)",
+      "B9": "/PD Sink/vbus_raw",
+      "B12": "GND",
+      "SH": "GND"
+    }
+  },
+  "electrical": {
+    "pd_nominal_v": 20,
+    "high_side_steady_envelope_v": 21,
+    "requested_maximum_a": 5,
+    "rated_v_dc": 48,
+    "vbus_collective_a": 5,
+    "gnd_collective_a": 6.25,
+    "observations": "The four VBUS pins are on raw VBUS, the four return pins and shell are grounded, and both CC pins retain their previous nets. Exact manufacturer rating covers the configured 20 V contract and its steady source tolerance."
+  },
+  "assembly_orientation": {
+    "rotation_offset_ccw_deg": 0,
+    "catalog_source_url": "https://easyeda.com/api/products/C3020560/components?version=6.4.19.5",
+    "catalog_response_sha256": "72c4c024c8e7ef06cf63d406d9d007e38d241d993503cbe8b9fabd219e1eff80",
+    "catalog_package_uuid": "7e144840cd3f4b0c8b8c64840722fb11",
+    "contact_center_max_residual_mm": 0.1547,
+    "method": "Compare all 16 numbered contacts after centering, and verify the shell stakes point toward the mating edge."
+  },
+  "footprint_trial": {
+    "position_mm": [
+      168.575,
+      66.057479
+    ],
+    "rotation_deg": 90,
+    "shift_inboard_mm": 0.365,
+    "ground_pad_trim_mm": 0.1,
+    "local_ground_pairs": [
+      [
+        "A1",
+        "B12"
+      ],
+      [
+        "A12",
+        "B1"
+      ]
+    ],
+    "trim_reason": "The KiCad stock footprint gives 0.1944 mm copper-to-locator clearance on the paired ground lands. Trim the edge facing each locator so the footprint meets the board's 0.25 mm rule.",
+    "all_pad_nets_preserved": true,
+    "zones_refilled": true,
+    "new_drc_errors": 0,
+    "existing_library_mismatch_warnings": [
+      "C14",
+      "Q1",
+      "Q2"
+    ],
+    "panel_check": "The recommended trial placement moves the mating face approximately 0.34 mm inboard of the original, before any enclosure tolerance or mechanical check."
+  },
+  "verified_board": {
+    "path": "hardware/rev1/bpsu.kicad_pcb",
+    "sha256": "ad1b706d213b4819bb935c7b8644290b9c4e9268f6704ea0b50992f161bd7240",
+    "position_mm": [
+      168.775,
+      66.057479
+    ],
+    "rotation_deg": 90.0,
+    "model": "${KIPRJMOD}/../../assets/Connector_USB/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.stpz",
+    "pad_nets_verified": true,
+    "erc_violations": 0,
+    "drc_errors": 0,
+    "drc_unconnected_items": 0,
+    "drc_schematic_parity_findings": 0,
+    "drc_library_warnings": [
+      "Footprint C14",
+      "Footprint Q2",
+      "Footprint Q1"
+    ]
+  }
+}

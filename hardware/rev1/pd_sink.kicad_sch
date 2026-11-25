@@ -9511,7 +9511,7 @@
 				)
 			)
 		)
-		(property "Value" "TYPE-C-31-M-12"
+		(property "Value" "USB4105-GF-A"
 			(at 34.29 69.215 0)
 			(hide yes)
 			(show_name no)
@@ -9522,7 +9522,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+		(property "Footprint" "GCT:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
 			(at 38.1 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9533,7 +9533,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://en.krhro.com/Product-Details/726.html"
+		(property "Datasheet" "https://gct.co/files/drawings/usb4105.pdf"
 			(at 34.29 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -9544,7 +9544,7 @@
 				)
 			)
 		)
-		(property "Description" "Korean Hroparts Elec 16-contact USB-C receptacle"
+		(property "Description" "GCT 16-contact right-angle USB-C receptacle, 48 V DC, 5 A VBUS, 0.95 mm shell stakes"
 			(at 34.29 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -9555,7 +9555,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C165948"
+		(property "LCSC" "C3020560"
 			(at 7.62 -5.08 0)
 			(hide yes)
 			(show_name no)
@@ -9566,7 +9566,7 @@
 				)
 			)
 		)
-		(property "MPN" "TYPE-C-31-M-12"
+		(property "MPN" "USB4105-GF-A"
 			(at 7.62 -5.08 0)
 			(hide yes)
 			(show_name no)
@@ -9577,7 +9577,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Korean Hroparts Elec"
+		(property "Manufacturer" "Global Connector Technology"
 			(at 7.62 -5.08 0)
 			(hide yes)
 			(show_name no)
@@ -9588,7 +9588,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205251630_Korean-Hroparts-Elec-TYPE-C-31-M-12_C165948.pdf"
+		(property "JLCPCB Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Global-Connector-Technology-USB4105-GF-A_C3020560.pdf"
 			(at 5.08 -5.08 0)
 			(hide yes)
 			(show_name no)
@@ -9599,7 +9599,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "TYPE-C-31-M-12"
+		(property "Manufacturer Part Number" "USB4105-GF-A"
 			(at 5.08 -5.08 0)
 			(hide yes)
 			(show_name no)
@@ -9621,7 +9621,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C165948"
+		(property "LCSC Part #" "C3020560"
 			(at 5.08 -5.08 0)
 			(hide yes)
 			(show_name no)

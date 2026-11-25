@@ -1,0 +1,712 @@
+{
+  "application_notes": [
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Contact table and recommended PCB layout"
+        }
+      ],
+      "text": "Top-mount Type-C receptacle mates with a Type-C plug. The four through-hole shell stakes go to ground and provide mechanical retention. The two locating pegs have no electrical connection."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Recommended PCB layout and contact table"
+        }
+      ],
+      "text": "The recommended land pattern has 12 surface-mount lands for 16 contacts. A1/B12, A4/B9, A9/B4 and A12/B1 share lands."
+    }
+  ],
+  "categories": [
+    "connector"
+  ],
+  "document": {
+    "document_number": "USB4105",
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Ordering grid. GF selects gold flash; A selects tape and reel; blank stake suffix selects 0.95 mm."
+        }
+      ],
+      "family_members": [
+        "USB4105-GF-A"
+      ],
+      "package_variant": "GF-A, 0.95 mm stakes",
+      "requested_mpn": "USB4105-GF-A",
+      "status": "exact"
+    },
+    "manufacturer": "Global Connector Technology",
+    "pages": 2,
+    "path": "USB4105-GF-A.pdf",
+    "revision": "B4",
+    "revision_date": "2023-12-18",
+    "sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5"
+  },
+  "extracted_at": "2026-11-25T14:51:01.008100+00:00",
+  "extractor_version": "manual-review-1",
+  "family": "USB4105",
+  "manufacturer": "Global Connector Technology",
+  "missing": [
+    "The B4 drawing gives no continuous-current derating curve or temperature-rise test conditions for the 5 A rating.",
+    "The drawing gives no ingress-protection rating or permitted PCB thickness range for the stake variant."
+  ],
+  "models": [],
+  "mpn": "USB4105-GF-A",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "USB4105-GF-A"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Product drawing and recommended PCB layout"
+        }
+      ],
+      "manufacturer_name": "USB4105 top-mount horizontal USB-C 16-contact receptacle",
+      "package_body": {
+        "height_mm": 3.31,
+        "length_mm": 8.94,
+        "width_mm": 7.35
+      },
+      "pin_count": 16,
+      "pitch_mm": 0.5,
+      "recommended_land_pattern": {
+        "dimensions": {
+          "locator_drill_diameter_mm": 0.65,
+          "locator_span_mm": 5.78,
+          "npth_locator_count": 2,
+          "shell_slot_row_spacing_mm": 4.18,
+          "shell_slot_span_mm": 8.64,
+          "smd_land_count": 12,
+          "through_hole_shell_slots": 4
+        },
+        "evidence": [
+          {
+            "confidence": "high",
+            "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+            "method": "table",
+            "page": 1,
+            "section": "Recommended PCB layout"
+          }
+        ],
+        "page": 1
+      }
+    }
+  ],
+  "pins": [
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Contact table"
+        }
+      ],
+      "functions": [
+        "Ground return"
+      ],
+      "name": "GND",
+      "numbers": [
+        "A1",
+        "A12",
+        "B1",
+        "B12"
+      ],
+      "type": "ground"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Contact table"
+        }
+      ],
+      "functions": [
+        "USB power"
+      ],
+      "name": "VBUS",
+      "numbers": [
+        "A4",
+        "A9",
+        "B4",
+        "B9"
+      ],
+      "type": "power_in"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Contact table"
+        }
+      ],
+      "functions": [
+        "Configuration channel 1"
+      ],
+      "name": "CC1",
+      "numbers": [
+        "A5"
+      ],
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Contact table"
+        }
+      ],
+      "functions": [
+        "Configuration channel 2"
+      ],
+      "name": "CC2",
+      "numbers": [
+        "B5"
+      ],
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Contact table"
+        }
+      ],
+      "functions": [
+        "USB data positive for orientation 1"
+      ],
+      "name": "Dp1",
+      "numbers": [
+        "A6"
+      ],
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Contact table"
+        }
+      ],
+      "functions": [
+        "USB data negative for orientation 1"
+      ],
+      "name": "Dn1",
+      "numbers": [
+        "A7"
+      ],
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Contact table"
+        }
+      ],
+      "functions": [
+        "USB data positive for orientation 2"
+      ],
+      "name": "Dp2",
+      "numbers": [
+        "B6"
+      ],
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Contact table"
+        }
+      ],
+      "functions": [
+        "USB data negative for orientation 2"
+      ],
+      "name": "Dn2",
+      "numbers": [
+        "B7"
+      ],
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Contact table"
+        }
+      ],
+      "functions": [
+        "Sideband use 1"
+      ],
+      "name": "SBU1",
+      "numbers": [
+        "A8"
+      ],
+      "type": "passive"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Contact table"
+        }
+      ],
+      "functions": [
+        "Sideband use 2"
+      ],
+      "name": "SBU2",
+      "numbers": [
+        "B8"
+      ],
+      "type": "passive"
+    }
+  ],
+  "quality": {
+    "base_specs": 90,
+    "category_specs": 85,
+    "evidence": 95,
+    "identity": 95,
+    "overall": 90,
+    "pinout": 100
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "applicability": {
+        "mpns": [
+          "USB4105-GF-A"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "DC"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Electrical"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 48,
+      "name": "rated_voltage",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "USB4105-GF-A"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "four VBUS contacts collectively"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Electrical"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 5,
+      "name": "rated_current",
+      "unit": "A"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "USB4105-GF-A"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "four GND contacts collectively"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Electrical"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 6.25,
+      "name": "rated_current",
+      "unit": "A"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "USB4105-GF-A"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "A5 or B5"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Electrical"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1.25,
+      "name": "rated_current",
+      "unit": "A"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "USB4105-GF-A"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "each remaining signal contact"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Electrical"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.25,
+      "name": "rated_current",
+      "unit": "A"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "USB4105-GF-A"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "initial"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Electrical"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 40,
+      "name": "contact_resistance",
+      "unit": "m\u03a9"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "USB4105-GF-A"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "after test"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Electrical"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 50,
+      "name": "contact_resistance",
+      "unit": "m\u03a9"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "USB4105-GF-A"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Electrical"
+        }
+      ],
+      "fact_kind": "fact",
+      "min": 100,
+      "name": "insulation_resistance",
+      "unit": "M\u03a9"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "USB4105-GF-A"
+        ]
+      },
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "AC for one minute"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Electrical"
+        }
+      ],
+      "fact_kind": "fact",
+      "min": 100,
+      "name": "dielectric_withstand",
+      "unit": "V"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "USB4105-GF-A"
+        ]
+      },
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Mechanical & Environmental"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 85,
+      "min": -40,
+      "name": "operating_temperature",
+      "unit": "\u00b0C"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "USB4105-GF-A"
+        ]
+      },
+      "classification": "package_mechanical_limit",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Mechanical & Environmental"
+        }
+      ],
+      "fact_kind": "fact",
+      "min": 20000,
+      "name": "mating_cycles",
+      "unit": "cycles"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "USB4105-GF-A"
+        ]
+      },
+      "classification": "package_mechanical_limit",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Mechanical & Environmental"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 20,
+      "min": 5,
+      "name": "insertion_force",
+      "unit": "N"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "USB4105-GF-A"
+        ]
+      },
+      "classification": "package_mechanical_limit",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test",
+          "unit": null,
+          "value": "after test"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Mechanical & Environmental"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 20,
+      "min": 6,
+      "name": "withdrawal_force",
+      "unit": "N"
+    },
+    {
+      "applicability": {
+        "mpns": [
+          "USB4105-GF-A"
+        ]
+      },
+      "classification": "package_mechanical_limit",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+          "method": "table",
+          "page": 1,
+          "section": "Ordering grid and side view"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1.1,
+      "min": 0.8,
+      "name": "shell_stake_length",
+      "typ": 0.95,
+      "unit": "mm"
+    }
+  ],
+  "status": "candidate"
+}

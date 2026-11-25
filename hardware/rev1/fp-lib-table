@@ -7,4 +7,11 @@
 		(options "")
 		(descr "")
 	)
-)
+
+	(lib
+		(name "GCT")
+		(type "KiCad")
+		(uri "${KIPRJMOD}/GCT.pretty")
+		(options "")
+		(descr "")
+	))
