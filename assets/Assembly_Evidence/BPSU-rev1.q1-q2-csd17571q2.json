@@ -6,10 +6,10 @@
     "manufacturer": "Texas Instruments",
     "lcsc_part": "C962382"
   },
-  "scope": "Schematic and library assessment before updating the routed PCB.",
+  "scope": "Rev 1 prototype design review of the routed USB-PD input and external switch pair.",
   "schematic": {
     "path": "hardware/rev1/pd_sink.kicad_sch",
-    "sha256": "9f82aea262e174d6eb81935a378935d6f57cb76b897318b5f5b9664efd6e662d"
+    "sha256": "267bedf025d35b493fdb0d74b6e49edbd847be54575d31c01a5e6e992f2b1877"
   },
   "footprint": {
     "path": "hardware/rev1/BPSU.pretty/Texas_DQK0006C_WSON-6_2x2mm.kicad_mod",
@@ -27,7 +27,12 @@
     "supplied_archive": {
       "name": "ul_CSD17571Q2.zip",
       "sha256": "76570e3344d811be5b86f620fa04f91a78e1942283f8ae646c53bdab6dfc6688"
-    }
+    },
+    "fixed_supply_tolerance": "https://www.ti.com/lit/eb/slyy228/slyy228.pdf",
+    "connector_drawing": "assets/Connector_USB/TYPE-C-31-M-12.pdf",
+    "input_tvs": "https://www.ti.com/lit/ds/symlink/tvs2200.pdf",
+    "efuse": "https://www.ti.com/lit/ds/symlink/tps25947.pdf",
+    "connector_upgrade": "assets/Assembly_Evidence/BPSU-rev1.j1-usb4105.json"
   },
   "pinout": {
     "gate": [
@@ -230,11 +235,189 @@
         "6"
       ]
     },
-    "retained_full_project_nets": 192
+    "pre_layout_retained_full_project_nets": 192,
+    "routed_layout": {
+      "Q1": {
+        "side": "top",
+        "rotation_deg": 90.0,
+        "pad_nets": {
+          "1": "Net-(Q1-D-Pad1)",
+          "2": "Net-(Q1-D-Pad1)",
+          "3": "Net-(Q1-G)",
+          "4": "/PD Sink/vbus_raw",
+          "5": "Net-(Q1-D-Pad1)",
+          "6": "Net-(Q1-D-Pad1)",
+          "7": "/PD Sink/vbus_raw",
+          "8": "Net-(Q1-D-Pad1)"
+        },
+        "gate_track_segments": 11,
+        "gate_track_layers": [
+          "F.Cu",
+          "In2.Cu"
+        ],
+        "gate_vias": 2
+      },
+      "Q2": {
+        "side": "top",
+        "rotation_deg": -90.0,
+        "pad_nets": {
+          "1": "Net-(Q1-D-Pad1)",
+          "2": "Net-(Q1-D-Pad1)",
+          "3": "Net-(Q2-G)",
+          "4": "/PD Sink/V_USB",
+          "5": "Net-(Q1-D-Pad1)",
+          "6": "Net-(Q1-D-Pad1)",
+          "7": "/PD Sink/V_USB",
+          "8": "Net-(Q1-D-Pad1)"
+        },
+        "gate_track_segments": 5,
+        "gate_track_layers": [
+          "F.Cu"
+        ],
+        "gate_vias": 0
+      }
+    },
+    "common_drain_copper_layer": "F.Cu"
   },
   "electrical": {
-    "schematic_review": "TI uses this exact MOSFET pair in the TPS25730 power-path timing test. The schematic preserves the common-drain topology and both source sense connections.",
-    "layout_review_pending": "Check the board implementation for transients, copper-dependent dissipation, linear-region SOA, common drain and source return routing after footprint placement.",
+    "schematic_review": "U3 GATE_VBUS pin 21 drives Q1 and GATE_VSYS pin 20 drives Q2. VBUS pins 26 and 27 and VSYS pin 19 use their respective MOSFET source nets. TI measured typical TPS25730S gate timing using two CSD17571Q2 devices in this common-drain configuration.",
+    "nominal_loss_at_datasheet_test_point": {
+      "current_a": 5,
+      "test_vgs_v": 4.5,
+      "test_ambient_c": 25,
+      "rds_on_max_ohm": 0.029,
+      "per_device_w": 0.725,
+      "pair_w": 1.45,
+      "source": "CSD17571Q2 datasheet section 5.1."
+    },
+    "complete": true,
+    "basis": "Datasheet and schematic/PCB compatibility review for first-article fabrication.",
+    "steady_usb_pd_input_v": [
+      19,
+      21
+    ],
+    "fet_vds_absolute_max_v": 30,
+    "fet_vgs_absolute_max_v": [
+      -20,
+      20
+    ],
+    "controller_gate_drive_on_v": {
+      "range": [
+        6,
+        12
+      ],
+      "conditions": "Gate output load below 4 µA and rail conditions in TPS25730S section 6.9."
+    },
+    "downstream_current_limit": {
+      "reference": "U2",
+      "part": "TPS259470ARPWR",
+      "resistor_reference": "R8",
+      "resistor_ohms": 750,
+      "resistor_tolerance_percent": 1,
+      "threshold_a_at_nominal_resistance": {
+        "min": 3.96,
+        "typ": 4.452,
+        "max": 4.84
+      },
+      "loss_w_per_fet_at_typical_threshold": 0.575,
+      "loss_w_per_fet_at_maximum_threshold": 0.679,
+      "conditions": "Use the datasheet overcurrent threshold at 750 Ω and the MOSFET 4.5 V, 25 °C RDS(on) maximum. Current-limit blanking permits short overloads. These losses are screening estimates at the electrical test point.",
+      "source": "TPS25947 electrical characteristics, overcurrent threshold at RILM = 750 Ω, and section 7.3.5.3."
+    },
+    "thermal_scope": "Board copper, ambient temperature, and coupling between the two FETs determine junction temperatures. The datasheet thermal test fixture provides a reference."
+  },
+  "board": {
+    "path": "hardware/rev1/bpsu.kicad_pcb",
+    "sha256": "7000fa85125dd6cf6c223086f47ed46505ec4eb0e2e012677a031f29cc382824",
+    "git_commit": "0d446e251e611fe2a6cc1c8ef94bf3529b0b979b"
+  },
+  "pd_configuration": {
+    "controller": "U3 TPS25730SRSMR",
+    "divider": {
+      "upper_ohms": 23200,
+      "lower_ohms": 10000,
+      "nominal_ratio": 0.301205
+    },
+    "adcin": {
+      "1": {
+        "refs": [
+          "R6",
+          "R7"
+        ],
+        "decoded": 4
+      },
+      "2": {
+        "tie": "PD_3V3",
+        "decoded": 7
+      },
+      "3": {
+        "refs": [
+          "R4",
+          "R5"
+        ],
+        "decoded": 4
+      },
+      "4": {
+        "tie": "PD_3V3",
+        "decoded": 7
+      }
+    },
+    "fixed_pdo_nominal_v": 20,
+    "operating_current_a": 4.5,
+    "maximum_requested_current_a": 5,
+    "evidence": "TPS25730 datasheet section 8.3.6 and tables 8-4 to 8-6."
+  },
+  "controller_review": {
+    "reference": "U3",
+    "lcsc_part": "C22390380",
+    "gate_drive": "The installed MOSFETs and common-drain connections match the circuit used to measure typical gate timing in TI section 6.9. The previous concern about the CSD18511Q5A gate load is resolved.",
+    "raw_vbus_margin": "The 19–21 V steady USB-PD envelope is inside the TPS25730S recommended VBUS range and the TVS2200 22 V standoff rating. TI names TVS2200 as a candidate. Its 28.35 V maximum clamp is for a 35 A, 8/20 µs surge at 125 °C with 22 V initial bias. That test condition exceeds U3's 28 V absolute maximum and remains outside the demonstrated board-level envelope.",
+    "complete": true,
+    "basis": "Datasheet and circuit compatibility review for first-article fabrication.",
+    "vbus_recommended_v": [
+      4,
+      22
+    ],
+    "vbus_absolute_max_v": 28,
+    "tvs_standoff_v": 22,
+    "tvs_breakdown_v_at_1ma": [
+      24.6,
+      27.6
+    ],
+    "steady_input_margin_to_absolute_max_v": 7
+  },
+  "connector_review": {
+    "reference": "J1",
+    "lcsc_part": "C165948",
+    "manufacturer_ratings": {
+      "voltage_v": 20,
+      "current_a": 5
+    },
+    "steady_source_envelope_v": [
+      19,
+      21
+    ],
+    "steady_source_note": "The configured 20 V fixed PDO permits ±5% steady source output. At light load, the upper 21 V source limit can appear at J1, whose drawing lists 20 V and 5 A.",
+    "pending": "Obtain a manufacturer rating that covers the full configured source envelope, or revise the connector or supported PD voltage.",
     "complete": false
+  },
+  "verification": {
+    "erc_violations": 0,
+    "drc_errors": 0,
+    "drc_warnings": 0,
+    "drc_unconnected_items": 0,
+    "drc_schematic_parity_findings": 0
+  },
+  "prototype_release": {
+    "decision_date": "2026-11-25",
+    "scope": "First-article fabrication and prototype bring-up",
+    "decision": "The user authorized closing the component reviews on pre-fabrication design evidence so hardware can be fabricated for measurement.",
+    "electrical_compatibility_review": "complete",
+    "assembled_board_qualification": "pending first article",
+    "first_article_measurements": [
+      "Record Q1 and Q2 temperatures at the intended load and ambient after thermal stabilization, and assess junction temperature against the 150 °C rating.",
+      "Capture each FET's VDS and current during hot-plug, start-up and turn-off. Compare pulses with the 30 V rating and applicable datasheet safe operating area.",
+      "Capture raw VBUS at U3 pin 26 or 27 through plug-in, the 20 V transition and shutdown under load. Compare peak voltage with the 28 V absolute maximum."
+    ]
   }
 }
