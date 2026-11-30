@@ -19151,6 +19151,28 @@
 				)
 			)
 		)
+		(property "Jumper Resistance" "<50 mΩ"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Jumper Rated Current" "1 A"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "cf61da26-db4c-42e0-b181-d03d5482f540")
 		)
@@ -19165,29 +19187,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Jumper Resistance"
-			"<50 mΩ"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Jumper Rated Current"
-			"1 A"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_name "AONR66406_DGS_Electrical_1")
 		(lib_id "BPSU:AONR66406_DGS_Electrical")
@@ -19584,6 +19584,28 @@
 				)
 			)
 		)
+		(property "Jumper Resistance" "<50 mΩ"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Jumper Rated Current" "1 A"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0f90219b-33a6-42e1-88de-c92e69418f97")
 		)
@@ -19598,29 +19620,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Jumper Resistance"
-			"<50 mΩ"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Jumper Rated Current"
-			"1 A"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 279.4 182.88 0)

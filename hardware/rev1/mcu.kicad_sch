@@ -10065,6 +10065,28 @@
 				)
 			)
 		)
+		(property "Jumper Resistance" "<50 mΩ"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Jumper Rated Current" "1 A"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "01c8a41f-e21d-45ea-9527-5e75fe3e15d8")
 		)
@@ -10079,29 +10101,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Jumper Resistance"
-			"<50 mΩ"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Jumper Rated Current"
-			"1 A"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 256.54 134.62 0)
@@ -11006,6 +11006,28 @@
 				)
 			)
 		)
+		(property "Jumper Resistance" "<50 mΩ"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Jumper Rated Current" "1 A"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f266061f-8175-42ee-ab71-bf3a66b2469a")
 		)
@@ -11020,29 +11042,7 @@
 				)
 			)
 		)
-	
-		(property
-			"Jumper Resistance"
-			"<50 mΩ"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property
-			"Jumper Rated Current"
-			"1 A"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 119.38 140.97 0)
