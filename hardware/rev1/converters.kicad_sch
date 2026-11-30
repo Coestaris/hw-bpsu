@@ -1975,7 +1975,7 @@
 	)
 	(text_box "   3V3 COUT, C67\nExpected capacity by vendor ~@{round((${2a566f7f-17a8-4cc1-aa30-45fc7fb96962:Cap_Effective_typ_uF})*100)/100}uF (for ${2a566f7f-17a8-4cc1-aa30-45fc7fb96962:Cap_Effective_at_V}V)\nNominal voltage: 3.3V\n${2a566f7f-17a8-4cc1-aa30-45fc7fb96962:REFERENCE} (@{round((${2a566f7f-17a8-4cc1-aa30-45fc7fb96962:Cap_Effective_typ_uF})*100)/100}uF)\nBudget ≈@{round((${2a566f7f-17a8-4cc1-aa30-45fc7fb96962:Cap_Effective_budget_uF})*100)/100}uF\nGoal: ≥22uF"
 		(exclude_from_sim yes)
-		(at 278.13 215.9 0)
+		(at 283.21 215.9 0)
 		(size 58.42 15.24)
 		(margins 0.635 0.635 0.635 0.635)
 		(stroke
@@ -2488,6 +2488,12 @@
 		(uuid "868ad461-0cfb-4b4c-ba9b-824855244f21")
 	)
 	(junction
+		(at 273.05 215.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "917f3d34-65d1-4ce2-9162-9f6b61c30883")
+	)
+	(junction
 		(at 304.8 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2892,6 +2898,16 @@
 			(type default)
 		)
 		(uuid "10f5178c-6deb-467e-ae8e-407858cac3e9")
+	)
+	(wire
+		(pts
+			(xy 259.08 215.9) (xy 264.16 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11e43d6c-d551-4b87-8875-f5fa69bd3c56")
 	)
 	(wire
 		(pts
@@ -4235,6 +4251,16 @@
 	)
 	(wire
 		(pts
+			(xy 271.78 215.9) (xy 273.05 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbdd2e54-c257-44b6-bcbc-f2c258225fc3")
+	)
+	(wire
+		(pts
 			(xy 226.06 110.49) (xy 226.06 109.22)
 		)
 		(stroke
@@ -4412,6 +4438,16 @@
 			(type default)
 		)
 		(uuid "cdd359f1-dcda-45cd-bed1-89f51784c145")
+	)
+	(wire
+		(pts
+			(xy 273.05 215.9) (xy 280.67 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1b401a8-1b32-481d-a4b9-f8cc09d11aa9")
 	)
 	(wire
 		(pts
@@ -4753,6 +4789,16 @@
 		)
 		(uuid "fe9a9f03-3544-4b1a-ae1e-b90c8df4d55a")
 	)
+	(label "3v3_inner"
+		(at 251.46 215.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "01ff755e-8c04-46d6-b84b-a5b1a4736825")
+	)
 	(global_label "MCU_CONV12V_PG"
 		(shape input)
 		(at 167.64 60.96 180)
@@ -4909,7 +4955,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "03a67935-5eb4-4c37-90f5-d8760fe52641")
-		(property "Reference" "#PWR075"
+		(property "Reference" "#PWR074"
 			(at 259.08 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -4969,7 +5015,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/6bf9de5d-da7b-4ad8-9b53-dc38004c3e61"
-					(reference "#PWR075")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -5826,7 +5872,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "173d0604-2b93-488c-934d-a04bfb46c0d0")
-		(property "Reference" "R28"
+		(property "Reference" "R32"
 			(at 234.95 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6034,7 +6080,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/6bf9de5d-da7b-4ad8-9b53-dc38004c3e61"
-					(reference "R28")
+					(reference "R32")
 					(unit 1)
 				)
 			)
@@ -7249,7 +7295,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "34ce70ad-3e19-4a94-8324-d33a232a62d4")
-		(property "Reference" "R24"
+		(property "Reference" "R28"
 			(at 228.6 220.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7457,7 +7503,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/6bf9de5d-da7b-4ad8-9b53-dc38004c3e61"
-					(reference "R24")
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -7474,7 +7520,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "372b852e-cffa-4c86-9eae-5973c8f4092f")
-		(property "Reference" "R23"
+		(property "Reference" "R27"
 			(at 219.71 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7682,7 +7728,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/6bf9de5d-da7b-4ad8-9b53-dc38004c3e61"
-					(reference "R23")
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -8228,7 +8274,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4a69d181-fe1d-4b35-881b-981d0e268684")
-		(property "Reference" "R27"
+		(property "Reference" "R31"
 			(at 238.76 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8315,7 +8361,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/6bf9de5d-da7b-4ad8-9b53-dc38004c3e61"
-					(reference "R27")
+					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -8926,7 +8972,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "51a17b92-16ea-4858-9d83-990a8a2b13f7")
-		(property "Reference" "R30"
+		(property "Reference" "R34"
 			(at 234.95 156.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9134,7 +9180,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/6bf9de5d-da7b-4ad8-9b53-dc38004c3e61"
-					(reference "R30")
+					(reference "R34")
 					(unit 1)
 				)
 			)
@@ -10096,7 +10142,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5f91b61a-b2a9-4a84-b334-213ebd085bda")
-		(property "Reference" "R25"
+		(property "Reference" "R29"
 			(at 228.6 232.4099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10304,7 +10350,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/6bf9de5d-da7b-4ad8-9b53-dc38004c3e61"
-					(reference "R25")
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -11742,7 +11788,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "729a977a-0299-410e-9731-4b1288279063")
-		(property "Reference" "R26"
+		(property "Reference" "R30"
 			(at 233.68 46.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11829,7 +11875,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/6bf9de5d-da7b-4ad8-9b53-dc38004c3e61"
-					(reference "R26")
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -14111,7 +14157,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9465f508-1cde-4d32-a1fa-6a831f6bdea3")
-		(property "Reference" "R34"
+		(property "Reference" "R38"
 			(at 248.92 152.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14319,7 +14365,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/6bf9de5d-da7b-4ad8-9b53-dc38004c3e61"
-					(reference "R34")
+					(reference "R38")
 					(unit 1)
 				)
 			)
@@ -14337,7 +14383,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "953f0899-5947-4f3e-92d8-072bf801139c")
-		(property "Reference" "R31"
+		(property "Reference" "R35"
 			(at 240.03 170.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14424,7 +14470,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/6bf9de5d-da7b-4ad8-9b53-dc38004c3e61"
-					(reference "R31")
+					(reference "R35")
 					(unit 1)
 				)
 			)
@@ -15607,7 +15653,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 242.57 215.9 0)
+		(at 273.05 215.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15618,7 +15664,7 @@
 		(fields_autoplaced yes)
 		(uuid "a5c9cc57-3743-4bcd-a9f3-789c646be578")
 		(property "Reference" "TP8"
-			(at 245.11 212.5979 0)
+			(at 275.59 212.5979 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15629,7 +15675,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 245.11 213.8679 0)
+			(at 275.59 213.8679 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15641,7 +15687,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 247.65 215.9 0)
+			(at 278.13 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15652,7 +15698,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.65 215.9 0)
+			(at 278.13 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15663,7 +15709,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 242.57 215.9 0)
+			(at 273.05 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15674,7 +15720,7 @@
 			)
 		)
 		(property "net" "+3V3"
-			(at 0 0 0)
+			(at 30.48 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17562,7 +17608,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 259.08 215.9 0)
+		(at 280.67 215.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17572,8 +17618,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c6e8931a-e03a-4fd8-9fe4-8f296cdaa3b8")
-		(property "Reference" "#PWR074"
-			(at 259.08 219.71 0)
+		(property "Reference" "#PWR075"
+			(at 280.67 219.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17584,7 +17630,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 259.08 210.82 0)
+			(at 280.67 210.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17594,7 +17640,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 259.08 215.9 0)
+			(at 280.67 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17605,7 +17651,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 259.08 215.9 0)
+			(at 280.67 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17616,7 +17662,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 259.08 215.9 0)
+			(at 280.67 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17632,7 +17678,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/6bf9de5d-da7b-4ad8-9b53-dc38004c3e61"
-					(reference "#PWR074")
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -18712,7 +18758,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d956f257-59bf-4706-866f-ea3123ebc7de")
-		(property "Reference" "R33"
+		(property "Reference" "R37"
 			(at 248.92 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18920,7 +18966,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/6bf9de5d-da7b-4ad8-9b53-dc38004c3e61"
-					(reference "R33")
+					(reference "R37")
 					(unit 1)
 				)
 			)
@@ -19028,7 +19074,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dff48ce5-6cac-4042-a59c-f908772ca539")
-		(property "Reference" "R29"
+		(property "Reference" "R33"
 			(at 240.03 114.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19115,7 +19161,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/6bf9de5d-da7b-4ad8-9b53-dc38004c3e61"
-					(reference "R29")
+					(reference "R33")
 					(unit 1)
 				)
 			)
@@ -19452,6 +19498,97 @@
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/6bf9de5d-da7b-4ad8-9b53-dc38004c3e61"
 					(reference "C98")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 267.97 215.9 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e62e80cd-655b-44d5-b7d3-6f54db959010")
+		(property "Reference" "R39"
+			(at 267.97 209.55 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 267.97 212.09 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+			(at 267.97 217.678 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 267.97 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 267.97 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "1206"
+			(at 267.97 215.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1aed6c38-445c-43bc-893e-9d90a20fce9b")
+		)
+		(pin "1"
+			(uuid "1ec61bf6-903d-4f8a-a004-4d0828c39bf2")
+		)
+		(instances
+			(project "bpsu"
+				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/6bf9de5d-da7b-4ad8-9b53-dc38004c3e61"
+					(reference "R39")
 					(unit 1)
 				)
 			)
@@ -20533,7 +20670,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eea178a0-8df5-4e91-883a-11a0ed7e94ae")
-		(property "Reference" "R32"
+		(property "Reference" "R36"
 			(at 247.65 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20741,7 +20878,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/6bf9de5d-da7b-4ad8-9b53-dc38004c3e61"
-					(reference "R32")
+					(reference "R36")
 					(unit 1)
 				)
 			)

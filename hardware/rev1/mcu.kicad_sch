@@ -2045,16 +2045,16 @@
 		(uuid "1a24f115-504b-4065-b93a-4376dba851e4")
 	)
 	(junction
-		(at 128.27 91.44)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "269e9310-9f34-4a1f-8992-d75703075f96")
-	)
-	(junction
 		(at 107.95 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2edd6c18-aa47-4b99-8aa8-abdc9e4045e4")
+	)
+	(junction
+		(at 107.95 180.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "35cf0fbe-4859-429c-8a5f-b710c08fb2d3")
 	)
 	(junction
 		(at 320.04 86.36)
@@ -2105,6 +2105,12 @@
 		(uuid "7a648ee0-b22a-4ed2-ac42-789ca1d9a1a8")
 	)
 	(junction
+		(at 114.3 182.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7edb277d-c825-43df-82a2-41c8eb47278a")
+	)
+	(junction
 		(at 119.38 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2115,12 +2121,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "863550d3-8bfe-4c89-9a0e-8f0b476ffca9")
-	)
-	(junction
-		(at 134.62 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "86753b67-3ef8-4c90-b73f-fbf068e5c819")
 	)
 	(junction
 		(at 233.68 88.9)
@@ -2224,6 +2224,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 88.9) (xy 137.16 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0646780d-a7f1-4658-a725-6de2db4e17f6")
+	)
+	(wire
+		(pts
 			(xy 96.52 152.4) (xy 181.61 152.4)
 		)
 		(stroke
@@ -2254,16 +2264,6 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 91.44) (xy 118.11 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b93dc46-7f22-440d-b998-069f90b9e575")
-	)
-	(wire
-		(pts
 			(xy 320.04 81.28) (xy 320.04 86.36)
 		)
 		(stroke
@@ -2284,7 +2284,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 88.9) (xy 137.16 88.9)
+			(xy 118.11 88.9) (xy 125.73 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2311,16 +2311,6 @@
 			(type default)
 		)
 		(uuid "1a7cac86-95f8-4c7d-912e-3ce269588b05")
-	)
-	(wire
-		(pts
-			(xy 128.27 86.36) (xy 128.27 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1c4f4f6e-894d-4ad7-9092-bf3b12877e54")
 	)
 	(wire
 		(pts
@@ -2374,7 +2364,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 180.34) (xy 181.61 180.34)
+			(xy 96.52 180.34) (xy 107.95 180.34)
 		)
 		(stroke
 			(width 0)
@@ -2464,7 +2454,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 91.44) (xy 128.27 91.44)
+			(xy 118.11 91.44) (xy 125.73 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2491,6 +2481,16 @@
 			(type default)
 		)
 		(uuid "41e4b362-94a1-4edb-94d9-c106c40ed5a9")
+	)
+	(wire
+		(pts
+			(xy 114.3 182.88) (xy 181.61 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41f07a33-a996-4e86-9ca2-94222e273ee8")
 	)
 	(wire
 		(pts
@@ -2521,6 +2521,16 @@
 			(type default)
 		)
 		(uuid "43c9ca10-c0f9-4bd7-b243-d24503f18468")
+	)
+	(wire
+		(pts
+			(xy 107.95 177.8) (xy 107.95 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44bbf4ad-58bc-4749-9ae6-2eb2f28fe755")
 	)
 	(wire
 		(pts
@@ -2561,6 +2571,16 @@
 			(type default)
 		)
 		(uuid "494286e0-03a6-4650-9295-81c778b24167")
+	)
+	(wire
+		(pts
+			(xy 107.95 180.34) (xy 181.61 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49bcba3b-0394-4fbc-8aee-4c9caff48abb")
 	)
 	(wire
 		(pts
@@ -2654,6 +2674,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 177.8) (xy 114.3 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6624f17e-45aa-4e55-949f-5d79e2001a1c")
+	)
+	(wire
+		(pts
 			(xy 227.33 180.34) (xy 340.36 180.34)
 		)
 		(stroke
@@ -2684,7 +2714,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 182.88) (xy 181.61 182.88)
+			(xy 96.52 182.88) (xy 114.3 182.88)
 		)
 		(stroke
 			(width 0)
@@ -2704,13 +2734,13 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 86.36) (xy 134.62 88.9)
+			(xy 133.35 91.44) (xy 137.16 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7d3000f2-1089-469a-a723-3ac7fba006a6")
+		(uuid "7db3c412-64e3-43c5-ae8d-ee850cee1d63")
 	)
 	(wire
 		(pts
@@ -4214,7 +4244,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0142b8db-9623-40fa-8d50-59b14c742cb8")
-		(property "Reference" "R80"
+		(property "Reference" "R96"
 			(at 331.47 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4422,7 +4452,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/5ec59a53-8e26-4715-ad40-ef8bfdba2874"
-					(reference "R80")
+					(reference "R96")
 					(unit 1)
 				)
 			)
@@ -4507,7 +4537,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 128.27 86.36 0)
+		(at 107.95 177.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4517,7 +4547,7 @@
 		(dnp no)
 		(uuid "01a76aa4-71d2-43cf-902d-65cb5fe6c5ea")
 		(property "Reference" "TP15"
-			(at 127 80.01 0)
+			(at 106.68 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4528,7 +4558,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 130.81 84.3279 0)
+			(at 110.49 175.7679 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4540,7 +4570,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 133.35 86.36 0)
+			(at 113.03 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4551,7 +4581,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 86.36 0)
+			(at 113.03 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4562,7 +4592,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 128.27 86.36 0)
+			(at 107.95 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4573,7 +4603,7 @@
 			)
 		)
 		(property "net" "MCU_SDA"
-			(at 0 0 0)
+			(at -20.32 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5097,7 +5127,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1cca6d6c-71a9-4b94-b1f7-0c647a528361")
-		(property "Reference" "R63"
+		(property "Reference" "R77"
 			(at 104.14 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5305,7 +5335,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/5ec59a53-8e26-4715-ad40-ef8bfdba2874"
-					(reference "R63")
+					(reference "R77")
 					(unit 1)
 				)
 			)
@@ -5313,7 +5343,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 134.62 86.36 0)
+		(at 114.3 177.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5323,7 +5353,7 @@
 		(dnp no)
 		(uuid "1dcbb998-c661-4927-b66c-c742d7178978")
 		(property "Reference" "TP16"
-			(at 133.35 80.01 0)
+			(at 113.03 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5334,7 +5364,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 137.16 84.3279 0)
+			(at 116.84 175.7679 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5346,7 +5376,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 139.7 86.36 0)
+			(at 119.38 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5357,7 +5387,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 86.36 0)
+			(at 119.38 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5368,7 +5398,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 134.62 86.36 0)
+			(at 114.3 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5379,7 +5409,7 @@
 			)
 		)
 		(property "net" "MCU_SCL"
-			(at 0 0 0)
+			(at -20.32 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5413,7 +5443,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1ff367c8-615c-47fc-aaf8-de11d02b670e")
-		(property "Reference" "R71"
+		(property "Reference" "R87"
 			(at 267.97 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5621,7 +5651,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/5ec59a53-8e26-4715-ad40-ef8bfdba2874"
-					(reference "R71")
+					(reference "R87")
 					(unit 1)
 				)
 			)
@@ -5718,7 +5748,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "27f8b4ac-15c3-4b79-8d09-bbc638ed5b8c")
-		(property "Reference" "R68"
+		(property "Reference" "R84"
 			(at 148.59 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5926,7 +5956,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/5ec59a53-8e26-4715-ad40-ef8bfdba2874"
-					(reference "R68")
+					(reference "R84")
 					(unit 1)
 				)
 			)
@@ -6021,7 +6051,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2dc060d7-5894-4d1c-ab49-5052902c8b8d")
-		(property "Reference" "R77"
+		(property "Reference" "R93"
 			(at 313.69 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6229,7 +6259,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/5ec59a53-8e26-4715-ad40-ef8bfdba2874"
-					(reference "R77")
+					(reference "R93")
 					(unit 1)
 				)
 			)
@@ -6484,7 +6514,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5236782c-bb83-4c38-a04d-058aba6ba4b7")
-		(property "Reference" "R66"
+		(property "Reference" "R80"
 			(at 130.81 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6692,7 +6722,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/5ec59a53-8e26-4715-ad40-ef8bfdba2874"
-					(reference "R66")
+					(reference "R80")
 					(unit 1)
 				)
 			)
@@ -7782,7 +7812,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "75ad62cf-2fae-439e-a3b8-c19b5da36ec5")
-		(property "Reference" "R69"
+		(property "Reference" "R85"
 			(at 250.19 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7990,7 +8020,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/5ec59a53-8e26-4715-ad40-ef8bfdba2874"
-					(reference "R69")
+					(reference "R85")
 					(unit 1)
 				)
 			)
@@ -8007,7 +8037,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "768de94c-b901-4c20-a84c-f263937b3c8c")
-		(property "Reference" "R79"
+		(property "Reference" "R95"
 			(at 322.58 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8215,7 +8245,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/5ec59a53-8e26-4715-ad40-ef8bfdba2874"
-					(reference "R79")
+					(reference "R95")
 					(unit 1)
 				)
 			)
@@ -8466,7 +8496,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7c109107-2d3a-45a2-96a6-2a8a55b85752")
-		(property "Reference" "R73"
+		(property "Reference" "R89"
 			(at 285.75 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8674,7 +8704,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/5ec59a53-8e26-4715-ad40-ef8bfdba2874"
-					(reference "R73")
+					(reference "R89")
 					(unit 1)
 				)
 			)
@@ -8772,7 +8802,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "80c59fff-004d-4cce-a280-43f8dc316e93")
-		(property "Reference" "R64"
+		(property "Reference" "R78"
 			(at 113.03 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8980,7 +9010,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/5ec59a53-8e26-4715-ad40-ef8bfdba2874"
-					(reference "R64")
+					(reference "R78")
 					(unit 1)
 				)
 			)
@@ -9312,7 +9342,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "94aa3095-ffd2-4efd-b070-74f3c716174f")
-		(property "Reference" "R75"
+		(property "Reference" "R91"
 			(at 304.8 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9520,7 +9550,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/5ec59a53-8e26-4715-ad40-ef8bfdba2874"
-					(reference "R75")
+					(reference "R91")
 					(unit 1)
 				)
 			)
@@ -9615,7 +9645,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "95812845-f3ed-4aac-9e01-0c55665e4806")
-		(property "Reference" "R72"
+		(property "Reference" "R88"
 			(at 276.86 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9823,7 +9853,228 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/5ec59a53-8e26-4715-ad40-ef8bfdba2874"
-					(reference "R72")
+					(reference "R88")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 129.54 91.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "96203d4b-e294-490d-8982-e725a6b3bac3")
+		(property "Reference" "R82"
+			(at 129.54 93.98 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 129.54 96.52 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 129.54 93.218 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.royalohm.com/assets/pdf/products/smd/1.pdf"
+			(at 129.54 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 129.54 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 129.54 91.44 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0402"
+			(at 129.54 92.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+			(at 367.03 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Type" "Basic"
+			(at 367.03 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "0402WGF1002TCE"
+			(at 367.03 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 367.03 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 367.03 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25744"
+			(at 367.03 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TCR" "100ppm/°C max"
+			(at 367.03 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Working Voltage" "50V max"
+			(at 367.03 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "62.5mW max"
+			(at 367.03 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 155°C"
+			(at 367.03 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+			(at 367.03 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "01c8a41f-e21d-45ea-9527-5e75fe3e15d8")
+		)
+		(pin "1"
+			(uuid "0038ed99-9807-4469-8c23-6ab06e1d3e62")
+		)
+		(instances
+			(project "bpsu"
+				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/5ec59a53-8e26-4715-ad40-ef8bfdba2874"
+					(reference "R82")
 					(unit 1)
 				)
 			)
@@ -9999,7 +10250,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a01db900-22ae-4ca4-8298-267605f5d7e1")
-		(property "Reference" "R81"
+		(property "Reference" "R97"
 			(at 340.36 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10207,7 +10458,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/5ec59a53-8e26-4715-ad40-ef8bfdba2874"
-					(reference "R81")
+					(reference "R97")
 					(unit 1)
 				)
 			)
@@ -10529,6 +10780,227 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 129.54 88.9 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bc7baca4-db92-4205-b51b-f36ed8ff306a")
+		(property "Reference" "R81"
+			(at 129.54 82.55 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 129.54 85.09 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 129.54 87.122 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.royalohm.com/assets/pdf/products/smd/1.pdf"
+			(at 129.54 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 129.54 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 129.54 88.9 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0402"
+			(at 129.54 88.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+			(at -107.95 -7.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Type" "Basic"
+			(at -107.95 -7.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "0402WGF1002TCE"
+			(at -107.95 -7.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at -107.95 -7.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at -107.95 -7.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25744"
+			(at -107.95 -7.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TCR" "100ppm/°C max"
+			(at -107.95 -7.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Working Voltage" "50V max"
+			(at -107.95 -7.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "62.5mW max"
+			(at -107.95 -7.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 155°C"
+			(at -107.95 -7.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+			(at -107.95 -7.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f266061f-8175-42ee-ab71-bf3a66b2469a")
+		)
+		(pin "1"
+			(uuid "4f8f008f-0b6f-4187-addd-4f458679f3d8")
+		)
+		(instances
+			(project "bpsu"
+				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/5ec59a53-8e26-4715-ad40-ef8bfdba2874"
+					(reference "R81")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 119.38 140.97 0)
 		(mirror y)
 		(unit 1)
@@ -10540,7 +11012,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bec2529a-5ab9-4299-9515-9b5970f9b3b8")
-		(property "Reference" "R65"
+		(property "Reference" "R79"
 			(at 121.92 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10748,7 +11220,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/5ec59a53-8e26-4715-ad40-ef8bfdba2874"
-					(reference "R65")
+					(reference "R79")
 					(unit 1)
 				)
 			)
@@ -10955,7 +11427,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "da0c4a99-266f-4aad-95e2-52ce83dacc85")
-		(property "Reference" "R67"
+		(property "Reference" "R83"
 			(at 139.7 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11163,7 +11635,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/5ec59a53-8e26-4715-ad40-ef8bfdba2874"
-					(reference "R67")
+					(reference "R83")
 					(unit 1)
 				)
 			)
@@ -11181,7 +11653,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dacf5633-061d-408a-abf5-d2a071cbd657")
-		(property "Reference" "R70"
+		(property "Reference" "R86"
 			(at 259.08 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11389,7 +11861,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/5ec59a53-8e26-4715-ad40-ef8bfdba2874"
-					(reference "R70")
+					(reference "R86")
 					(unit 1)
 				)
 			)
@@ -11486,7 +11958,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "e1a60835-e91d-4a49-8160-1c83af0fa6d2")
-		(property "Reference" "R76"
+		(property "Reference" "R92"
 			(at 307.34 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11694,7 +12166,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/5ec59a53-8e26-4715-ad40-ef8bfdba2874"
-					(reference "R76")
+					(reference "R92")
 					(unit 1)
 				)
 			)
@@ -11711,7 +12183,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e6444abb-3833-4ad7-b79e-d770b99464dc")
-		(property "Reference" "R74"
+		(property "Reference" "R90"
 			(at 295.91 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11919,7 +12391,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/5ec59a53-8e26-4715-ad40-ef8bfdba2874"
-					(reference "R74")
+					(reference "R90")
 					(unit 1)
 				)
 			)
@@ -12477,7 +12949,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "fd869360-3f3e-464b-b00c-cbc9b2a771cc")
-		(property "Reference" "R78"
+		(property "Reference" "R94"
 			(at 317.5 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12685,7 +13157,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/5ec59a53-8e26-4715-ad40-ef8bfdba2874"
-					(reference "R78")
+					(reference "R94")
 					(unit 1)
 				)
 			)

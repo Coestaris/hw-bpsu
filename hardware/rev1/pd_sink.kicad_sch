@@ -4813,7 +4813,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 114.3) (xy 208.28 114.3)
+			(xy 213.36 114.3) (xy 208.28 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4900,6 +4900,16 @@
 			(type default)
 		)
 		(uuid "44d8e26d-f570-4827-8069-c2130e00badc")
+	)
+	(wire
+		(pts
+			(xy 220.98 104.14) (xy 208.28 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4518ef41-02d8-41cb-9b09-059654634039")
 	)
 	(wire
 		(pts
@@ -4990,6 +5000,16 @@
 			(type default)
 		)
 		(uuid "54a029d3-a7c3-4662-97ac-c204e2554c0b")
+	)
+	(wire
+		(pts
+			(xy 223.52 101.6) (xy 208.28 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54b9795f-5e40-4bc0-b52d-c8407fdd9e2c")
 	)
 	(wire
 		(pts
@@ -5130,6 +5150,16 @@
 			(type default)
 		)
 		(uuid "65bf3fc4-27a7-413b-a251-91f84fffb100")
+	)
+	(wire
+		(pts
+			(xy 223.52 101.6) (xy 223.52 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6840d8e8-c76b-4409-9203-b3695b491f50")
 	)
 	(wire
 		(pts
@@ -5353,6 +5383,16 @@
 	)
 	(wire
 		(pts
+			(xy 223.52 120.65) (xy 223.52 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9689f6d8-4cc0-4902-8dc4-e72dcfa1d7f3")
+	)
+	(wire
+		(pts
 			(xy 100.33 44.45) (xy 100.33 45.72)
 		)
 		(stroke
@@ -5460,6 +5500,16 @@
 			(type default)
 		)
 		(uuid "ac4c856a-f7e2-44fa-9c74-10643d4e039b")
+	)
+	(wire
+		(pts
+			(xy 220.98 120.65) (xy 220.98 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afe0eb43-164f-4ea8-8e97-5cdd478a13af")
 	)
 	(wire
 		(pts
@@ -5710,6 +5760,16 @@
 			(type default)
 		)
 		(uuid "cbd81508-908a-4271-923e-c3a2ba1c1da5")
+	)
+	(wire
+		(pts
+			(xy 220.98 104.14) (xy 220.98 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc50220e-ed3d-447d-b8d3-bf64db2bdb46")
 	)
 	(wire
 		(pts
@@ -6167,17 +6227,17 @@
 	)
 	(global_label "MCU_I2C_SDA"
 		(shape input)
-		(at 208.28 101.6 0)
+		(at 223.52 123.19 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "1e0e0c2b-9b53-4f14-979d-68025aeaa43c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 223.9047 101.6 0)
+			(at 223.52 138.8147 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6185,7 +6245,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -6335,17 +6395,17 @@
 	)
 	(global_label "MCU_I2C_SCL"
 		(shape input)
-		(at 208.28 104.14 0)
+		(at 220.98 123.19 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "f341ef12-e68c-4843-8510-144f2d0b0232")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 223.8442 104.14 0)
+			(at 220.98 138.7542 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6353,7 +6413,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -7587,7 +7647,7 @@
 	)
 	(symbol
 		(lib_id "BPSU:PD_3V3")
-		(at 217.17 114.3 0)
+		(at 213.36 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7598,7 +7658,7 @@
 		(fields_autoplaced yes)
 		(uuid "1b589943-67f8-4534-b494-0f6fe0fe1f21")
 		(property "Reference" "#PWR017"
-			(at 217.17 118.11 0)
+			(at 213.36 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7609,7 +7669,7 @@
 			)
 		)
 		(property "Value" "PD_3V3"
-			(at 217.17 109.22 0)
+			(at 213.36 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7619,7 +7679,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 217.17 114.3 0)
+			(at 213.36 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7630,7 +7690,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 217.17 114.3 0)
+			(at 213.36 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7641,7 +7701,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"PD_3V3\""
-			(at 217.17 114.3 0)
+			(at 213.36 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8581,7 +8641,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2a75de5f-d23a-4693-9fef-4b738368fe7a")
-		(property "Reference" "R9"
+		(property "Reference" "R11"
 			(at 237.49 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8785,7 +8845,7 @@
 		(instances
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/aea7de38-ba90-480f-9d15-ea5d40d0ee61"
-					(reference "R9")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -10146,6 +10206,227 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 220.98 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5f8739ee-5b2b-45a6-92a0-7724e173215e")
+		(property "Reference" "R9"
+			(at 217.17 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 217.17 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 219.202 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.royalohm.com/assets/pdf/products/smd/1.pdf"
+			(at 220.98 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 220.98 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 220.98 116.84 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0402"
+			(at 220.24 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+			(at 124.46 354.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Type" "Basic"
+			(at 124.46 354.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "0402WGF1002TCE"
+			(at 124.46 354.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 124.46 354.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 124.46 354.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25744"
+			(at 124.46 354.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TCR" "100ppm/°C max"
+			(at 124.46 354.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Working Voltage" "50V max"
+			(at 124.46 354.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "62.5mW max"
+			(at 124.46 354.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 155°C"
+			(at 124.46 354.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+			(at 124.46 354.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d954a692-ae25-438c-8d4e-af8d4e08de9d")
+		)
+		(pin "1"
+			(uuid "8783416e-ccb3-4dcf-ad1c-7a45d65b8570")
+		)
+		(instances
+			(project "bpsu"
+				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/aea7de38-ba90-480f-9d15-ea5d40d0ee61"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 113.03 49.53 0)
 		(unit 1)
 		(body_style 1)
@@ -10823,6 +11104,227 @@
 			(project "bpsu"
 				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/aea7de38-ba90-480f-9d15-ea5d40d0ee61"
 					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 223.52 116.84 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "69913b3f-a036-4ed9-bc47-7142b5c2ee16")
+		(property "Reference" "R10"
+			(at 227.33 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 227.33 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 225.298 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.royalohm.com/assets/pdf/products/smd/1.pdf"
+			(at 223.52 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 223.52 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 223.52 116.84 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0402"
+			(at 224.26 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+			(at 320.04 -120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Type" "Basic"
+			(at 320.04 -120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "0402WGF1002TCE"
+			(at 320.04 -120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 320.04 -120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 320.04 -120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25744"
+			(at 320.04 -120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TCR" "100ppm/°C max"
+			(at 320.04 -120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Working Voltage" "50V max"
+			(at 320.04 -120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Rated Power" "62.5mW max"
+			(at 320.04 -120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature" "-55 to 155°C"
+			(at 320.04 -120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+			(at 320.04 -120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "fce11f32-e418-4129-8a94-e896cb955181")
+		)
+		(pin "1"
+			(uuid "df236cd0-e536-4e2a-8af2-05dfe48548d1")
+		)
+		(instances
+			(project "bpsu"
+				(path "/a5c5100f-7128-4d9b-b015-0cecfa757687/aea7de38-ba90-480f-9d15-ea5d40d0ee61"
+					(reference "R10")
 					(unit 1)
 				)
 			)
