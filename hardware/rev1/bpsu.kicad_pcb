@@ -606,7 +606,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -632,7 +632,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -658,7 +658,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1002TCE"
+		(property "Manufacturer Part Number" "0402WGF0000TCE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -684,7 +684,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C17168"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -697,7 +697,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C17168"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -710,7 +710,7 @@
 				)
 			)
 		)
-		(property "TCR" "100ppm/°C max"
+		(property "TCR" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -723,7 +723,7 @@
 				)
 			)
 		)
-		(property "Maximum Working Voltage" "50V max"
+		(property "Maximum Working Voltage" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -736,7 +736,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Rated Power" "62.5mW max"
+		(property "Manufacturer Rated Power" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -762,7 +762,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF0000TCE.datasheet-facts.json"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -859,7 +859,7 @@
 			(uuid "c7374b8f-5930-4746-881e-4535073f1404")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../../assets/Resistor_SMD/R_0402_1005Metric.stpz"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -870,7 +870,33 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"Jumper Resistance"
+			"<50 mΩ"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a84d9454-bf0a-5022-9c26-5e3ceb7a7768")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Jumper Rated Current"
+			"1 A"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "76afa0f8-0a55-5a55-a449-0235b9ce991f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_1206_3216Metric"
 		(layer "F.Cu")
 		(uuid "01fb7fd3-95ba-43db-a21e-8f551975d5b7")
@@ -4527,7 +4553,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" ""
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4553,7 +4579,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4579,7 +4605,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1002TCE"
+		(property "Manufacturer Part Number" "0402WGF0000TCE"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4605,7 +4631,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C17168"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4618,7 +4644,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C17168"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4631,7 +4657,7 @@
 				)
 			)
 		)
-		(property "TCR" "100ppm/°C max"
+		(property "TCR" ""
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4644,7 +4670,7 @@
 				)
 			)
 		)
-		(property "Maximum Working Voltage" "50V max"
+		(property "Maximum Working Voltage" ""
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4657,7 +4683,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Rated Power" "62.5mW max"
+		(property "Manufacturer Rated Power" ""
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4683,7 +4709,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF0000TCE.datasheet-facts.json"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4782,7 +4808,7 @@
 			(uuid "c7fa136a-7cb3-43da-bb5b-e3b874013d3c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../../assets/Resistor_SMD/R_0402_1005Metric.stpz"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4793,7 +4819,33 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"Jumper Resistance"
+			"<50 mΩ"
+			(at 0 0 135)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "16aeda0e-e942-5592-83b0-eebdfa1a6144")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Jumper Rated Current"
+			"1 A"
+			(at 0 0 135)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eb7216d4-240d-5a04-aff6-86ff67c9f296")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "0833f81a-d8d5-413c-861f-07c07c6c3888")
@@ -4903,7 +4955,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4929,7 +4981,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4955,7 +5007,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1002TCE"
+		(property "Manufacturer Part Number" "0402WGF0000TCE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4981,7 +5033,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C17168"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4994,7 +5046,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C17168"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5007,7 +5059,7 @@
 				)
 			)
 		)
-		(property "TCR" "100ppm/°C max"
+		(property "TCR" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5020,7 +5072,7 @@
 				)
 			)
 		)
-		(property "Maximum Working Voltage" "50V max"
+		(property "Maximum Working Voltage" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5033,7 +5085,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Rated Power" "62.5mW max"
+		(property "Manufacturer Rated Power" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5059,7 +5111,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF0000TCE.datasheet-facts.json"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5158,7 +5210,7 @@
 			(uuid "6012292f-568c-4a16-8d48-9d786e344977")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../../assets/Resistor_SMD/R_0402_1005Metric.stpz"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5169,7 +5221,33 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"Jumper Resistance"
+			"<50 mΩ"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d0d480a9-e9e2-5702-8c3a-df1f5039469d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Jumper Rated Current"
+			"1 A"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3dfdd9f0-7db2-5d11-9fe0-fd49e4191cbd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "09ac0740-ba09-4d05-86aa-03f5692c732d")
@@ -7904,7 +7982,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" ""
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7930,7 +8008,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7956,7 +8034,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1002TCE"
+		(property "Manufacturer Part Number" "0402WGF0000TCE"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7982,7 +8060,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C17168"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7995,7 +8073,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C17168"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8008,7 +8086,7 @@
 				)
 			)
 		)
-		(property "TCR" "100ppm/°C max"
+		(property "TCR" ""
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8021,7 +8099,7 @@
 				)
 			)
 		)
-		(property "Maximum Working Voltage" "50V max"
+		(property "Maximum Working Voltage" ""
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8034,7 +8112,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Rated Power" "62.5mW max"
+		(property "Manufacturer Rated Power" ""
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8060,7 +8138,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF0000TCE.datasheet-facts.json"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8159,7 +8237,7 @@
 			(uuid "e30f1cb6-8246-40cb-a2e7-872426fa520e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../../assets/Resistor_SMD/R_0402_1005Metric.stpz"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8170,7 +8248,33 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"Jumper Resistance"
+			"<50 mΩ"
+			(at 0 0 135)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "03081501-dffd-53a4-89ef-84c8740a77bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Jumper Rated Current"
+			"1 A"
+			(at 0 0 135)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eaafe97d-56f4-511b-8996-afbd18ed2174")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Inductor_SMD:L_Sunlord_MWSA1004S"
 		(layer "F.Cu")
 		(uuid "0eeac81c-90a9-46db-80a5-7f2ce3fcfe10")
@@ -21531,7 +21635,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21557,7 +21661,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21583,7 +21687,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1002TCE"
+		(property "Manufacturer Part Number" "0402WGF0000TCE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21609,7 +21713,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C17168"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21622,7 +21726,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C17168"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21635,7 +21739,7 @@
 				)
 			)
 		)
-		(property "TCR" "100ppm/°C max"
+		(property "TCR" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21648,7 +21752,7 @@
 				)
 			)
 		)
-		(property "Maximum Working Voltage" "50V max"
+		(property "Maximum Working Voltage" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21661,7 +21765,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Rated Power" "62.5mW max"
+		(property "Manufacturer Rated Power" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21687,7 +21791,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF0000TCE.datasheet-facts.json"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21786,7 +21890,7 @@
 			(uuid "fd732dce-ea96-4bf8-bf88-3584aadcbc65")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../../assets/Resistor_SMD/R_0402_1005Metric.stpz"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -21797,7 +21901,33 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"Jumper Resistance"
+			"<50 mΩ"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2fe1d2d6-7c9a-5d1b-88a0-70a665b2dc62")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Jumper Rated Current"
+			"1 A"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "16c8e3a6-5769-5a47-b8c9-87765c565b24")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "2f456534-3169-4781-a68a-9e10f89089cf")
@@ -25953,7 +26083,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.45 1)
@@ -26074,7 +26204,8 @@
 				(xyz -0 -0 90)
 			)
 		)
-	)
+	
+		(attr through_hole exclude_from_bom))
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "392ad572-822e-4eaf-84fa-fa43241abcb2")
@@ -32453,7 +32584,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32479,7 +32610,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32505,7 +32636,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1002TCE"
+		(property "Manufacturer Part Number" "0402WGF0000TCE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32531,7 +32662,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C17168"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32544,7 +32675,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C17168"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32557,7 +32688,7 @@
 				)
 			)
 		)
-		(property "TCR" "100ppm/°C max"
+		(property "TCR" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32570,7 +32701,7 @@
 				)
 			)
 		)
-		(property "Maximum Working Voltage" "50V max"
+		(property "Maximum Working Voltage" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32583,7 +32714,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Rated Power" "62.5mW max"
+		(property "Manufacturer Rated Power" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32609,7 +32740,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF0000TCE.datasheet-facts.json"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32708,7 +32839,7 @@
 			(uuid "c2a8c33d-b021-4241-a496-c70409530363")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../../assets/Resistor_SMD/R_0402_1005Metric.stpz"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -32719,7 +32850,33 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"Jumper Resistance"
+			"<50 mΩ"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9988c344-9288-5b7b-a8b8-d1c9bd128fbb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Jumper Rated Current"
+			"1 A"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a0bee449-4562-5ac7-8875-53e0e70abd46")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Package_TO_SOT_SMD:SOT-523"
 		(layer "F.Cu")
 		(uuid "44c71428-6f81-4323-9ea9-9b3ac94dafe5")
@@ -45900,7 +46057,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.royalohm.com/assets/pdf/products/smd/1.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -46019,7 +46176,7 @@
 			(uuid "ba87433b-5332-467a-b261-74103be8e695")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step"
+		(model "${KIPRJMOD}/../../assets/Resistor_SMD/R_1206_3216Metric.stpz"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -46030,7 +46187,137 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"Operating Temperature"
+			"-55 to 155°C"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cb27f421-27db-5f6a-bd22-dcb1a8a72a51")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"1206W4F0000T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "24568894-bec4-522c-90e1-c90d61b7652d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e3f2cc2-edd0-51f0-b414-27e48150968e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C17888"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "82dbcad8-fed6-5953-8e30-bad5084d4682")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C17888"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ee60180b-a751-547a-abfd-873d20e86f3b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Jumper Resistance"
+			"<50 mΩ"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "367a4ed2-345d-5f1e-8663-84b33bebdb38")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Jumper Rated Current"
+			"2 A"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eb6a0bc9-48c6-581d-a363-d9181b599025")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Basic"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7c97e15c-19c7-5a4a-b196-e0f40a165d06")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2206010200_UNI-ROYAL-Uniroyal-Elec-1206W4F0000T5E_C17888.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f5e69668-0c18-50c1-8945-a7efee938849")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet Facts"
+			"${KIPRJMOD}/../../assets/Resistor_SMD/1206W4F0000T5E.datasheet-facts.json"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8170e30a-70d0-5c26-89ec-97eb9e75aee1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Package_SON:WSON-12-1EP_3x3mm_P0.5mm_EP1.5x2.5mm"
 		(layer "F.Cu")
 		(uuid "6db60bd7-2649-477a-9c1a-05aa610caca8")
@@ -48278,7 +48565,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -48304,7 +48591,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -48330,7 +48617,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1002TCE"
+		(property "Manufacturer Part Number" "0402WGF0000TCE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -48356,7 +48643,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C17168"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -48369,7 +48656,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C17168"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -48382,7 +48669,7 @@
 				)
 			)
 		)
-		(property "TCR" "100ppm/°C max"
+		(property "TCR" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -48395,7 +48682,7 @@
 				)
 			)
 		)
-		(property "Maximum Working Voltage" "50V max"
+		(property "Maximum Working Voltage" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -48408,7 +48695,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Rated Power" "62.5mW max"
+		(property "Manufacturer Rated Power" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -48434,7 +48721,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF0000TCE.datasheet-facts.json"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -48533,7 +48820,7 @@
 			(uuid "b9e38a6f-bef9-4617-a48d-95dd0d08b865")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../../assets/Resistor_SMD/R_0402_1005Metric.stpz"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -48544,7 +48831,33 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"Jumper Resistance"
+			"<50 mΩ"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ba3c9459-b6bd-5098-ae4e-8cad45dcf5bd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Jumper Rated Current"
+			"1 A"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "72e0e842-6e02-5b5c-b6f7-d71d3d7b2a92")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "718b84d9-2612-4593-8ac2-d539682a5acc")
@@ -53136,7 +53449,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -53162,7 +53475,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -53188,7 +53501,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1002TCE"
+		(property "Manufacturer Part Number" "0402WGF0000TCE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -53214,7 +53527,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C17168"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -53227,7 +53540,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C17168"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -53240,7 +53553,7 @@
 				)
 			)
 		)
-		(property "TCR" "100ppm/°C max"
+		(property "TCR" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -53253,7 +53566,7 @@
 				)
 			)
 		)
-		(property "Maximum Working Voltage" "50V max"
+		(property "Maximum Working Voltage" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -53266,7 +53579,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Rated Power" "62.5mW max"
+		(property "Manufacturer Rated Power" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -53292,7 +53605,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF0000TCE.datasheet-facts.json"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -53391,7 +53704,7 @@
 			(uuid "400940e2-2bf8-411c-b84b-53fde224e7e2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../../assets/Resistor_SMD/R_0402_1005Metric.stpz"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -53402,7 +53715,33 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"Jumper Resistance"
+			"<50 mΩ"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "046476a2-0007-507c-85eb-59fcd8b7128d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Jumper Rated Current"
+			"1 A"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12522158-b3b9-5b84-a67d-00906779f206")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "7bafc96f-aad1-47d4-bb96-2be8bceee21f")
@@ -64427,7 +64766,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.45 1)
@@ -64548,7 +64887,8 @@
 				(xyz -0 -0 90)
 			)
 		)
-	)
+	
+		(attr through_hole exclude_from_bom))
 	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "91669057-f1df-4b12-929a-8086b4187a56")
@@ -70556,7 +70896,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -70582,7 +70922,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -70608,7 +70948,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1002TCE"
+		(property "Manufacturer Part Number" "0402WGF0000TCE"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -70634,7 +70974,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C17168"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -70647,7 +70987,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C17168"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -70660,7 +71000,7 @@
 				)
 			)
 		)
-		(property "TCR" "100ppm/°C max"
+		(property "TCR" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -70673,7 +71013,7 @@
 				)
 			)
 		)
-		(property "Maximum Working Voltage" "50V max"
+		(property "Maximum Working Voltage" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -70686,7 +71026,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Rated Power" "62.5mW max"
+		(property "Manufacturer Rated Power" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -70712,7 +71052,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF0000TCE.datasheet-facts.json"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -70811,7 +71151,7 @@
 			(uuid "39d9b81d-3965-444e-8de2-9f9cd88700e3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../../assets/Resistor_SMD/R_0402_1005Metric.stpz"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -70822,7 +71162,33 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"Jumper Resistance"
+			"<50 mΩ"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ec0fa245-0b9f-5a7e-8524-29efe2cb2ad1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Jumper Rated Current"
+			"1 A"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1474e24f-c882-56f8-9537-a15c7cb9ab50")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "a3318700-c92f-404c-b902-07493d189996")
@@ -76026,7 +76392,7 @@
 				(pins "1" "2" "3" "4" "5")
 			)
 		)
-		(attr through_hole)
+		
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.16 0.81)
@@ -76247,7 +76613,8 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(attr through_hole exclude_from_bom))
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "b3731a47-74cc-46f6-89a6-d103ed672f0d")
@@ -76553,7 +76920,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76579,7 +76946,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76605,7 +76972,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1002TCE"
+		(property "Manufacturer Part Number" "0402WGF0000TCE"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76631,7 +76998,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C17168"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76644,7 +77011,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C17168"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76657,7 +77024,7 @@
 				)
 			)
 		)
-		(property "TCR" "100ppm/°C max"
+		(property "TCR" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76670,7 +77037,7 @@
 				)
 			)
 		)
-		(property "Maximum Working Voltage" "50V max"
+		(property "Maximum Working Voltage" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76683,7 +77050,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Rated Power" "62.5mW max"
+		(property "Manufacturer Rated Power" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76709,7 +77076,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF0000TCE.datasheet-facts.json"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76808,7 +77175,7 @@
 			(uuid "a2f07c48-1ed7-46d1-944e-a61dee3bc979")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../../assets/Resistor_SMD/R_0402_1005Metric.stpz"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -76819,7 +77186,33 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"Jumper Resistance"
+			"<50 mΩ"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8ee9e631-e27c-5d06-8be3-60f3baf7b425")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Jumper Rated Current"
+			"1 A"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c3cc6f04-0477-5aad-86e0-2cfd00ead727")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "b6065907-2847-4b38-82f7-c2ebc2a82d47")
@@ -77277,7 +77670,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -77303,7 +77696,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -77329,7 +77722,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1002TCE"
+		(property "Manufacturer Part Number" "0402WGF0000TCE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -77355,7 +77748,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C17168"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -77368,7 +77761,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C17168"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -77381,7 +77774,7 @@
 				)
 			)
 		)
-		(property "TCR" "100ppm/°C max"
+		(property "TCR" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -77394,7 +77787,7 @@
 				)
 			)
 		)
-		(property "Maximum Working Voltage" "50V max"
+		(property "Maximum Working Voltage" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -77407,7 +77800,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Rated Power" "62.5mW max"
+		(property "Manufacturer Rated Power" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -77433,7 +77826,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF0000TCE.datasheet-facts.json"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -77532,7 +77925,7 @@
 			(uuid "23e3c600-c4dd-46e8-bced-88f19db7005c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../../assets/Resistor_SMD/R_0402_1005Metric.stpz"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -77543,7 +77936,33 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"Jumper Resistance"
+			"<50 mΩ"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "314d16b3-a6e1-5710-a7da-0571089c4349")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Jumper Rated Current"
+			"1 A"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ab7a9f7f-a1d2-5c28-89ea-1bb182454cdf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "b64f0978-3f5d-4ee4-993d-679d17440788")
@@ -86295,7 +86714,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -86321,7 +86740,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -86347,7 +86766,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1002TCE"
+		(property "Manufacturer Part Number" "0402WGF0000TCE"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -86373,7 +86792,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C17168"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -86386,7 +86805,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C17168"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -86399,7 +86818,7 @@
 				)
 			)
 		)
-		(property "TCR" "100ppm/°C max"
+		(property "TCR" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -86412,7 +86831,7 @@
 				)
 			)
 		)
-		(property "Maximum Working Voltage" "50V max"
+		(property "Maximum Working Voltage" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -86425,7 +86844,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Rated Power" "62.5mW max"
+		(property "Manufacturer Rated Power" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -86451,7 +86870,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF0000TCE.datasheet-facts.json"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -86550,7 +86969,7 @@
 			(uuid "e7d5096e-c9ea-4251-b903-a7a32e28c1bb")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../../assets/Resistor_SMD/R_0402_1005Metric.stpz"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -86561,7 +86980,33 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"Jumper Resistance"
+			"<50 mΩ"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9337edda-963e-52d3-af0f-06ea2fa47eb6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Jumper Rated Current"
+			"1 A"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d296422-81fb-5d8f-898f-b0222919eef4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "caabab26-fa5f-4bf9-a397-9ccfdabacfb7")
@@ -87864,7 +88309,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -87890,7 +88335,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -87916,7 +88361,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1002TCE"
+		(property "Manufacturer Part Number" "0402WGF0000TCE"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -87942,7 +88387,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C17168"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -87955,7 +88400,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C17168"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -87968,7 +88413,7 @@
 				)
 			)
 		)
-		(property "TCR" "100ppm/°C max"
+		(property "TCR" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -87981,7 +88426,7 @@
 				)
 			)
 		)
-		(property "Maximum Working Voltage" "50V max"
+		(property "Maximum Working Voltage" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -87994,7 +88439,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Rated Power" "62.5mW max"
+		(property "Manufacturer Rated Power" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -88020,7 +88465,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF0000TCE.datasheet-facts.json"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -88119,7 +88564,7 @@
 			(uuid "0bf29a65-7e88-4c17-87cb-2d0a05c49223")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../../assets/Resistor_SMD/R_0402_1005Metric.stpz"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -88130,7 +88575,33 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"Jumper Resistance"
+			"<50 mΩ"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d463b06-938e-5a20-8916-009d7115e7b7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Jumper Rated Current"
+			"1 A"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c67c17ce-fcac-57ef-8b2d-d3d258420af3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "ccaab52d-7b18-4ad3-9b62-01641407dcba")
@@ -91231,7 +91702,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 7.71 -2.71)
@@ -91499,7 +91970,8 @@
 				(xyz -0 -0 90)
 			)
 		)
-	)
+	
+		(attr through_hole exclude_from_bom))
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "d24246cf-2f99-4a35-a3e5-69794b5e713c")
@@ -94687,7 +95159,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -94713,7 +95185,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -94739,7 +95211,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1002TCE"
+		(property "Manufacturer Part Number" "0402WGF0000TCE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -94765,7 +95237,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C17168"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -94778,7 +95250,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C17168"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -94791,7 +95263,7 @@
 				)
 			)
 		)
-		(property "TCR" "100ppm/°C max"
+		(property "TCR" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -94804,7 +95276,7 @@
 				)
 			)
 		)
-		(property "Maximum Working Voltage" "50V max"
+		(property "Maximum Working Voltage" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -94817,7 +95289,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Rated Power" "62.5mW max"
+		(property "Manufacturer Rated Power" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -94843,7 +95315,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF0000TCE.datasheet-facts.json"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -94942,7 +95414,7 @@
 			(uuid "7d16b634-c30e-477a-9b48-f93e5e7046f5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../../assets/Resistor_SMD/R_0402_1005Metric.stpz"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -94953,7 +95425,33 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"Jumper Resistance"
+			"<50 mΩ"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3c2645d2-3f71-5b36-b8e6-cbab0907ee92")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Jumper Rated Current"
+			"1 A"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5cf2607f-69ba-5b8c-bb0b-63c4aef8cc23")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "dbee6e3d-8351-47ae-9b1a-e729b2a01ab8")
@@ -98151,7 +98649,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -98177,7 +98675,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -98203,7 +98701,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1002TCE"
+		(property "Manufacturer Part Number" "0402WGF0000TCE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -98229,7 +98727,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C17168"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -98242,7 +98740,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C17168"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -98255,7 +98753,7 @@
 				)
 			)
 		)
-		(property "TCR" "100ppm/°C max"
+		(property "TCR" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -98268,7 +98766,7 @@
 				)
 			)
 		)
-		(property "Maximum Working Voltage" "50V max"
+		(property "Maximum Working Voltage" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -98281,7 +98779,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Rated Power" "62.5mW max"
+		(property "Manufacturer Rated Power" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -98307,7 +98805,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF0000TCE.datasheet-facts.json"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -98404,7 +98902,7 @@
 			(uuid "d5fd6d72-c146-48f7-9323-d9cb488c7b25")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../../assets/Resistor_SMD/R_0402_1005Metric.stpz"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -98415,7 +98913,33 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"Jumper Resistance"
+			"<50 mΩ"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b2f39910-b3f6-5b01-8fac-9bc9fa2d5006")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Jumper Rated Current"
+			"1 A"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "162d7e1c-5927-5725-a317-f424def881a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "ec31cd2a-fe95-4469-880c-548b480d18c3")
@@ -106153,7 +106677,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.5 0)
@@ -106284,7 +106808,8 @@
 				(xyz -90 -0 -0)
 			)
 		)
-	)
+	
+		(attr through_hole exclude_from_bom))
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
 		(uuid "01126dd6-7982-4298-8bd2-3c866ab9e987")

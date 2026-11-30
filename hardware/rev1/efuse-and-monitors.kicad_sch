@@ -9788,7 +9788,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" ""
 			(at 300.99 52.07 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -9809,7 +9809,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf"
 			(at 63.5 -44.45 0)
 			(hide yes)
 			(show_name no)
@@ -9831,7 +9831,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1002TCE"
+		(property "Manufacturer Part Number" "0402WGF0000TCE"
 			(at 63.5 -44.45 0)
 			(hide yes)
 			(show_name no)
@@ -9853,7 +9853,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C17168"
 			(at 63.5 -44.45 0)
 			(hide yes)
 			(show_name no)
@@ -9864,7 +9864,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C17168"
 			(at 63.5 -44.45 0)
 			(hide yes)
 			(show_name no)
@@ -9875,7 +9875,7 @@
 				)
 			)
 		)
-		(property "TCR" "100ppm/°C max"
+		(property "TCR" ""
 			(at 63.5 -44.45 0)
 			(hide yes)
 			(show_name no)
@@ -9886,7 +9886,7 @@
 				)
 			)
 		)
-		(property "Maximum Working Voltage" "50V max"
+		(property "Maximum Working Voltage" ""
 			(at 63.5 -44.45 0)
 			(hide yes)
 			(show_name no)
@@ -9897,7 +9897,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Rated Power" "62.5mW max"
+		(property "Manufacturer Rated Power" ""
 			(at 63.5 -44.45 0)
 			(hide yes)
 			(show_name no)
@@ -9919,7 +9919,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF0000TCE.datasheet-facts.json"
 			(at 63.5 -44.45 0)
 			(hide yes)
 			(show_name no)
@@ -9944,7 +9944,29 @@
 				)
 			)
 		)
-	)
+	
+		(property
+			"Jumper Resistance"
+			"<50 mΩ"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Jumper Rated Current"
+			"1 A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		))
 	(symbol
 		(lib_id "Device:R")
 		(at 300.99 186.69 270)
@@ -10009,7 +10031,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" ""
 			(at 300.99 186.69 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -10030,7 +10052,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf"
 			(at 63.5 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -10052,7 +10074,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1002TCE"
+		(property "Manufacturer Part Number" "0402WGF0000TCE"
 			(at 63.5 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -10074,7 +10096,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C17168"
 			(at 63.5 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -10085,7 +10107,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C17168"
 			(at 63.5 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -10096,7 +10118,7 @@
 				)
 			)
 		)
-		(property "TCR" "100ppm/°C max"
+		(property "TCR" ""
 			(at 63.5 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -10107,7 +10129,7 @@
 				)
 			)
 		)
-		(property "Maximum Working Voltage" "50V max"
+		(property "Maximum Working Voltage" ""
 			(at 63.5 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -10118,7 +10140,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Rated Power" "62.5mW max"
+		(property "Manufacturer Rated Power" ""
 			(at 63.5 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -10140,7 +10162,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF0000TCE.datasheet-facts.json"
 			(at 63.5 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -10165,7 +10187,29 @@
 				)
 			)
 		)
-	)
+	
+		(property
+			"Jumper Resistance"
+			"<50 mΩ"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Jumper Rated Current"
+			"1 A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		))
 	(symbol
 		(lib_id "power:+3V3")
 		(at 298.45 176.53 0)
@@ -12487,7 +12531,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" ""
 			(at 104.14 135.89 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12508,7 +12552,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf"
 			(at 341.63 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -12530,7 +12574,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1002TCE"
+		(property "Manufacturer Part Number" "0402WGF0000TCE"
 			(at 341.63 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -12552,7 +12596,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C17168"
 			(at 341.63 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -12563,7 +12607,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C17168"
 			(at 341.63 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -12574,7 +12618,7 @@
 				)
 			)
 		)
-		(property "TCR" "100ppm/°C max"
+		(property "TCR" ""
 			(at 341.63 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -12585,7 +12629,7 @@
 				)
 			)
 		)
-		(property "Maximum Working Voltage" "50V max"
+		(property "Maximum Working Voltage" ""
 			(at 341.63 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -12596,7 +12640,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Rated Power" "62.5mW max"
+		(property "Manufacturer Rated Power" ""
 			(at 341.63 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -12618,7 +12662,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF0000TCE.datasheet-facts.json"
 			(at 341.63 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -12643,7 +12687,29 @@
 				)
 			)
 		)
-	)
+	
+		(property
+			"Jumper Resistance"
+			"<50 mΩ"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Jumper Rated Current"
+			"1 A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		))
 	(symbol
 		(lib_id "Device:R")
 		(at 247.65 123.19 0)
@@ -13511,7 +13577,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" ""
 			(at 299.72 121.92 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -13532,7 +13598,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf"
 			(at 537.21 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -13554,7 +13620,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1002TCE"
+		(property "Manufacturer Part Number" "0402WGF0000TCE"
 			(at 537.21 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -13576,7 +13642,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C17168"
 			(at 537.21 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -13587,7 +13653,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C17168"
 			(at 537.21 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -13598,7 +13664,7 @@
 				)
 			)
 		)
-		(property "TCR" "100ppm/°C max"
+		(property "TCR" ""
 			(at 537.21 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -13609,7 +13675,7 @@
 				)
 			)
 		)
-		(property "Maximum Working Voltage" "50V max"
+		(property "Maximum Working Voltage" ""
 			(at 537.21 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -13620,7 +13686,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Rated Power" "62.5mW max"
+		(property "Manufacturer Rated Power" ""
 			(at 537.21 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -13642,7 +13708,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF0000TCE.datasheet-facts.json"
 			(at 537.21 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -13667,7 +13733,29 @@
 				)
 			)
 		)
-	)
+	
+		(property
+			"Jumper Resistance"
+			"<50 mΩ"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Jumper Rated Current"
+			"1 A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		))
 	(symbol
 		(lib_id "Device:R")
 		(at 170.18 67.31 0)
@@ -16188,7 +16276,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" ""
 			(at 299.72 119.38 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -16209,7 +16297,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf"
 			(at 62.23 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -16231,7 +16319,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1002TCE"
+		(property "Manufacturer Part Number" "0402WGF0000TCE"
 			(at 62.23 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -16253,7 +16341,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C17168"
 			(at 62.23 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -16264,7 +16352,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C17168"
 			(at 62.23 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -16275,7 +16363,7 @@
 				)
 			)
 		)
-		(property "TCR" "100ppm/°C max"
+		(property "TCR" ""
 			(at 62.23 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -16286,7 +16374,7 @@
 				)
 			)
 		)
-		(property "Maximum Working Voltage" "50V max"
+		(property "Maximum Working Voltage" ""
 			(at 62.23 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -16297,7 +16385,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Rated Power" "62.5mW max"
+		(property "Manufacturer Rated Power" ""
 			(at 62.23 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -16319,7 +16407,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF0000TCE.datasheet-facts.json"
 			(at 62.23 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -16344,7 +16432,29 @@
 				)
 			)
 		)
-	)
+	
+		(property
+			"Jumper Resistance"
+			"<50 mΩ"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Jumper Rated Current"
+			"1 A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		))
 	(symbol
 		(lib_id "Jumper:Jumper_3_Bridged12")
 		(at 168.91 118.11 0)
@@ -17320,7 +17430,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" ""
 			(at 300.99 54.61 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -17341,7 +17451,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf"
 			(at 538.48 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -17363,7 +17473,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1002TCE"
+		(property "Manufacturer Part Number" "0402WGF0000TCE"
 			(at 538.48 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -17385,7 +17495,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C17168"
 			(at 538.48 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -17396,7 +17506,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C17168"
 			(at 538.48 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -17407,7 +17517,7 @@
 				)
 			)
 		)
-		(property "TCR" "100ppm/°C max"
+		(property "TCR" ""
 			(at 538.48 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -17418,7 +17528,7 @@
 				)
 			)
 		)
-		(property "Maximum Working Voltage" "50V max"
+		(property "Maximum Working Voltage" ""
 			(at 538.48 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -17429,7 +17539,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Rated Power" "62.5mW max"
+		(property "Manufacturer Rated Power" ""
 			(at 538.48 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -17451,7 +17561,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF0000TCE.datasheet-facts.json"
 			(at 538.48 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -17476,7 +17586,29 @@
 				)
 			)
 		)
-	)
+	
+		(property
+			"Jumper Resistance"
+			"<50 mΩ"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Jumper Rated Current"
+			"1 A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		))
 	(symbol
 		(lib_id "Transistor_FET:DMG1012T")
 		(at 148.59 62.23 0)
@@ -19367,7 +19499,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" ""
 			(at 300.99 189.23 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -19388,7 +19520,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf"
 			(at 538.48 285.75 0)
 			(hide yes)
 			(show_name no)
@@ -19410,7 +19542,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1002TCE"
+		(property "Manufacturer Part Number" "0402WGF0000TCE"
 			(at 538.48 285.75 0)
 			(hide yes)
 			(show_name no)
@@ -19432,7 +19564,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C17168"
 			(at 538.48 285.75 0)
 			(hide yes)
 			(show_name no)
@@ -19443,7 +19575,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C17168"
 			(at 538.48 285.75 0)
 			(hide yes)
 			(show_name no)
@@ -19454,7 +19586,7 @@
 				)
 			)
 		)
-		(property "TCR" "100ppm/°C max"
+		(property "TCR" ""
 			(at 538.48 285.75 0)
 			(hide yes)
 			(show_name no)
@@ -19465,7 +19597,7 @@
 				)
 			)
 		)
-		(property "Maximum Working Voltage" "50V max"
+		(property "Maximum Working Voltage" ""
 			(at 538.48 285.75 0)
 			(hide yes)
 			(show_name no)
@@ -19476,7 +19608,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Rated Power" "62.5mW max"
+		(property "Manufacturer Rated Power" ""
 			(at 538.48 285.75 0)
 			(hide yes)
 			(show_name no)
@@ -19498,7 +19630,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF0000TCE.datasheet-facts.json"
 			(at 538.48 285.75 0)
 			(hide yes)
 			(show_name no)
@@ -19523,7 +19655,29 @@
 				)
 			)
 		)
-	)
+	
+		(property
+			"Jumper Resistance"
+			"<50 mΩ"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Jumper Rated Current"
+			"1 A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		))
 	(symbol
 		(lib_id "Device:R")
 		(at 113.03 74.93 0)
@@ -19812,7 +19966,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" ""
 			(at 105.41 68.58 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -19833,7 +19987,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf"
 			(at 342.9 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -19855,7 +20009,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1002TCE"
+		(property "Manufacturer Part Number" "0402WGF0000TCE"
 			(at 342.9 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -19877,7 +20031,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C17168"
 			(at 342.9 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -19888,7 +20042,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C17168"
 			(at 342.9 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -19899,7 +20053,7 @@
 				)
 			)
 		)
-		(property "TCR" "100ppm/°C max"
+		(property "TCR" ""
 			(at 342.9 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -19910,7 +20064,7 @@
 				)
 			)
 		)
-		(property "Maximum Working Voltage" "50V max"
+		(property "Maximum Working Voltage" ""
 			(at 342.9 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -19921,7 +20075,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Rated Power" "62.5mW max"
+		(property "Manufacturer Rated Power" ""
 			(at 342.9 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -19943,7 +20097,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF0000TCE.datasheet-facts.json"
 			(at 342.9 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -19968,7 +20122,29 @@
 				)
 			)
 		)
-	)
+	
+		(property
+			"Jumper Resistance"
+			"<50 mΩ"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Jumper Rated Current"
+			"1 A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 292.1 34.29 0)
@@ -20420,7 +20596,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" ""
 			(at 104.14 203.2 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -20441,7 +20617,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf"
 			(at 341.63 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -20463,7 +20639,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1002TCE"
+		(property "Manufacturer Part Number" "0402WGF0000TCE"
 			(at 341.63 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -20485,7 +20661,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C17168"
 			(at 341.63 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -20496,7 +20672,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C17168"
 			(at 341.63 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -20507,7 +20683,7 @@
 				)
 			)
 		)
-		(property "TCR" "100ppm/°C max"
+		(property "TCR" ""
 			(at 341.63 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -20518,7 +20694,7 @@
 				)
 			)
 		)
-		(property "Maximum Working Voltage" "50V max"
+		(property "Maximum Working Voltage" ""
 			(at 341.63 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -20529,7 +20705,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Rated Power" "62.5mW max"
+		(property "Manufacturer Rated Power" ""
 			(at 341.63 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -20551,7 +20727,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF0000TCE.datasheet-facts.json"
 			(at 341.63 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -20576,7 +20752,29 @@
 				)
 			)
 		)
-	)
+	
+		(property
+			"Jumper Resistance"
+			"<50 mΩ"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Jumper Rated Current"
+			"1 A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		))
 	(sheet_instances
 		(path "/"
 			(page "4")

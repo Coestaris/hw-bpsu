@@ -1,0 +1,217 @@
+{
+  "categories": [
+    "resistor"
+  ],
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 1,
+          "section": "Thick Film Chip Resistors, 0402 jumper and dimensions rows"
+        },
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 3,
+          "section": "Ordering Procedure, product type, power code and four-digit resistance field"
+        }
+      ],
+      "family_members": [
+        "0402WGF0000TCE"
+      ],
+      "package_variant": "0402",
+      "requested_mpn": "0402WGF0000TCE",
+      "status": "family"
+    },
+    "manufacturer": "Royalohm",
+    "pages": 5,
+    "path": "0402WGF0000TCE.pdf",
+    "sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d"
+  },
+  "extracted_at": "2026-11-30T15:05:00Z",
+  "extractor_version": "manual-review-1",
+  "family": "Thick Film Chip Resistors",
+  "manufacturer": "Royalohm",
+  "missing": [
+    "The manufacturer family document does not print the complete MPN. Exact catalog record C17168 corroborates the ordering code and package.",
+    "The manufacturer drawing shows two symmetric unnumbered wraparound terminals.",
+    "The family specifies a maximum jumper resistance and rated current. A percentage tolerance and TCR for the jumper are unspecified.",
+    "The maximum overload current has no stated duration. Pulse energy, fusing and repetitive overload limits are unspecified.",
+    "The family supplies a resistor power derating curve. A separate jumper current-versus-temperature curve is unspecified.",
+    "The document supplies no exact-jumper parasitic, drift or simulation model."
+  ],
+  "mpn": "0402WGF0000TCE",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "0402WGF0000TCE"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 1,
+          "section": "Dimension and termination drawing, 0402 row"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "0402",
+      "package_body": {
+        "height_mm": 0.35,
+        "length_mm": 1,
+        "width_mm": 0.5
+      },
+      "pin_count": 2
+    }
+  ],
+  "pins": [],
+  "quality": {
+    "base_specs": 85,
+    "category_specs": 80,
+    "evidence": 90,
+    "identity": 75,
+    "overall": 80,
+    "pinout": 80
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "package",
+          "unit": null,
+          "value": "0402"
+        }
+      ],
+      "confidence": "high",
+      "derivation": {
+        "expression": "0000 in the resistance field selects the nominal zero-ohm jumper",
+        "inputs": [
+          "Exact JLCPCB orderable part C17168",
+          "Royalohm ordering family and jumper specification"
+        ]
+      },
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 1,
+          "section": "Resistance Value of Jumper"
+        }
+      ],
+      "fact_kind": "derived",
+      "name": "nominal_resistance",
+      "typ": 0,
+      "unit": "ohm"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "package",
+          "unit": null,
+          "value": "0402"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 1,
+          "section": "Resistance Value of Jumper, manufacturer states strictly below 50 m\u03a9"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.05,
+      "name": "zero_ohm_resistance",
+      "unit": "ohm"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "package",
+          "unit": null,
+          "value": "0402"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 1,
+          "section": "Rated Current of Jumper, 0402"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1,
+      "name": "zero_ohm_current",
+      "unit": "A"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "package",
+          "unit": null,
+          "value": "0402"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 1,
+          "section": "Max. Overload Current of Jumper, 0402"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 2,
+      "name": "zero_ohm_overload_current",
+      "unit": "A"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "package",
+          "unit": null,
+          "value": "0402"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 1,
+          "section": "Operating Temperature, 0402"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 155,
+      "min": -55,
+      "name": "operating_temperature",
+      "unit": "degC"
+    }
+  ]
+}
