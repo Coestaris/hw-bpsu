@@ -6953,7 +6953,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.fhcomp.com/uploads/20260922/110408_%E9%80%9A%E7%94%A8%E5%9E%8B%E7%B3%BB%E5%88%97%E5%A4%9A%E5%B1%82%E7%89%87%E5%BC%8F%E9%99%B6%E7%93%B7%E7%94%B5%E5%AE%B9%E5%99%A8-A0006.pdf"
+		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL31A475KBHNNNE_Spec.pdf"
 			(at 177.8 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -7008,7 +7008,7 @@
 				)
 			)
 		)
-		(property "Dielectric" "X7R"
+		(property "Dielectric" "X5R"
 			(at 105.41 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -7019,7 +7019,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-1206B475K500NT_C29823.pdf"
+		(property "JLCPCB Datasheet" "https://datasheet.lcsc.com/lcsc/1810221120_Samsung-Electro-Mechanics-CL31A475KBHNNNE_C12881.pdf"
 			(at 58.42 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -7030,7 +7030,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part Type" "Basic"
+		(property "JLCPCB Part Type" "Extended"
 			(at 58.42 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -7041,7 +7041,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "1206B475K500NT"
+		(property "Manufacturer Part Number" "CL31A475KBHNNNE"
 			(at 58.42 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -7052,7 +7052,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 58.42 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -7063,7 +7063,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C29823"
+		(property "LCSC" "C12881"
 			(at 58.42 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -7074,7 +7074,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C29823"
+		(property "LCSC Part #" "C12881"
 			(at 58.42 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -7085,7 +7085,7 @@
 				)
 			)
 		)
-		(property "Cap_Effective_note" "Exact C29823 capacitance at the listed DC bias has not been verified."
+		(property "Cap_Effective_note" "Estimate from the manufacturer typical DC-bias curve and design allowances. See assets/Capacitor_SMD/CL31A475KBHNNNE.characteristics.json."
 			(at -8.89 -5.08 0)
 			(hide yes)
 			(show_name no)
@@ -7107,7 +7107,7 @@
 				)
 			)
 		)
-		(property "Cap_Effective_budget_uF" ""
+		(property "Cap_Effective_budget_uF" "2.679857058"
 			(at -8.89 -5.08 0)
 			(hide yes)
 			(show_name no)
@@ -7118,7 +7118,7 @@
 				)
 			)
 		)
-		(property "Cap_Effective_typ_uF" ""
+		(property "Cap_Effective_typ_uF" "4.579191009"
 			(at -8.89 -5.08 0)
 			(hide yes)
 			(show_name no)
@@ -7129,7 +7129,7 @@
 				)
 			)
 		)
-		(property "Operating Temperature" "-55 to 125°C"
+		(property "Operating Temperature" "-55 to 85°C"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -7140,7 +7140,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Capacitor_SMD/1206B475K500NT.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Capacitor_SMD/CL31A475KBHNNNE.datasheet-facts.json"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
