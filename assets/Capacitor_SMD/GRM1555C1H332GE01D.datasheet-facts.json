@@ -1,0 +1,172 @@
+{
+  "categories": [
+    "capacitor"
+  ],
+  "category_facts": {
+    "capacitor": {
+      "dielectric": "C0G"
+    }
+  },
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "663e12986ed1449d4e4595b151706ed544ef2df83abdc72ccb97c1a67010af24",
+          "method": "table",
+          "page": 1,
+          "section": "MURATA Part No. System, Rated Value and Package"
+        }
+      ],
+      "family_members": [
+        "GRM1555C1H332GE01D"
+      ],
+      "package_variant": "0402",
+      "requested_mpn": "GRM1555C1H332GE01D",
+      "status": "exact"
+    },
+    "manufacturer": "Murata Manufacturing",
+    "pages": 31,
+    "path": "GRM1555C1H332GE01D.pdf",
+    "sha256": "663e12986ed1449d4e4595b151706ed544ef2df83abdc72ccb97c1a67010af24"
+  },
+  "extracted_at": "2026-12-01T14:37:05.247326+00:00",
+  "extractor_version": "manual-manufacturer-review",
+  "manufacturer": "Murata Manufacturing",
+  "missing": [
+    "The two end terminations are interchangeable and have no manufacturer pin numbering.",
+    "No exact-variant ESR, ESL, series-resonance frequency, permitted ripple current or circuit model is tabulated in this document.",
+    "The stated capacitance and tolerance are at the specified test conditions. The document does not establish a guaranteed exact-variant capacitance under every DC bias and aging condition."
+  ],
+  "mpn": "GRM1555C1H332GE01D",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "GRM1555C1H332GE01D"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "663e12986ed1449d4e4595b151706ed544ef2df83abdc72ccb97c1a67010af24",
+          "method": "table",
+          "page": 1,
+          "section": "Type & Dimensions, 1005M"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "0402",
+      "package_body": {
+        "height_mm": 0.5,
+        "length_mm": 1,
+        "width_mm": 0.5
+      },
+      "pin_count": 2
+    }
+  ],
+  "pins": [],
+  "quality": {
+    "base_specs": 90,
+    "category_specs": 75,
+    "evidence": 95,
+    "identity": 90,
+    "overall": 88,
+    "pinout": 100
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "663e12986ed1449d4e4595b151706ed544ef2df83abdc72ccb97c1a67010af24",
+          "method": "table",
+          "page": 1,
+          "section": "MURATA Part No. System, Rated Value and Package"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "capacitance",
+      "typ": 3.3e-09,
+      "unit": "F"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "663e12986ed1449d4e4595b151706ed544ef2df83abdc72ccb97c1a67010af24",
+          "method": "table",
+          "page": 1,
+          "section": "MURATA Part No. System, Rated Value and Package"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 2,
+      "min": -2,
+      "name": "capacitance_tolerance",
+      "unit": "percent"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "663e12986ed1449d4e4595b151706ed544ef2df83abdc72ccb97c1a67010af24",
+          "method": "table",
+          "page": 1,
+          "section": "MURATA Part No. System, Rated Value and Package"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 50,
+      "name": "rated_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "663e12986ed1449d4e4595b151706ed544ef2df83abdc72ccb97c1a67010af24",
+          "method": "table",
+          "page": 1,
+          "section": "Rated Value temperature range"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 125,
+      "min": -55,
+      "name": "operating_temperature",
+      "unit": "degC"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "663e12986ed1449d4e4595b151706ed544ef2df83abdc72ccb97c1a67010af24",
+          "method": "table",
+          "page": 1,
+          "section": "Rated Value temperature range"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 30,
+      "min": -30,
+      "name": "temperature_coefficient",
+      "unit": "ppm/degC"
+    }
+  ],
+  "status": "candidate"
+}

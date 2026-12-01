@@ -1,0 +1,324 @@
+{
+  "application_notes": [
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "ff9fed45056ad05762d46f11905f1f14df425b8a8ef2d0d9cbb813c5711735e4",
+          "method": "table",
+          "page": 23,
+          "section": "Tape and Reel Information, exact device row"
+        }
+      ],
+      "text": "The exact HDC1080DMBR order code uses pin-1 tape orientation Q2."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "ff9fed45056ad05762d46f11905f1f14df425b8a8ef2d0d9cbb813c5711735e4",
+          "method": "prose",
+          "page": 3,
+          "section": "Pin Functions"
+        }
+      ],
+      "text": "Leave the exposed die attach pad floating. NC pins may be open or grounded. SDA and SCL require pullups."
+    }
+  ],
+  "categories": [],
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "ff9fed45056ad05762d46f11905f1f14df425b8a8ef2d0d9cbb813c5711735e4",
+          "method": "table",
+          "page": 22,
+          "section": "Package Option Addendum, exact orderable device"
+        }
+      ],
+      "family_members": [
+        "HDC1080DMBR"
+      ],
+      "package_variant": "DMB0006A",
+      "requested_mpn": "HDC1080DMBR",
+      "status": "exact"
+    },
+    "manufacturer": "Texas Instruments",
+    "pages": 29,
+    "path": "HDC1080DMBR.pdf",
+    "sha256": "ff9fed45056ad05762d46f11905f1f14df425b8a8ef2d0d9cbb813c5711735e4"
+  },
+  "extracted_at": "2026-12-01T14:24:34.139204+00:00",
+  "extractor_version": "manual-manufacturer-review",
+  "manufacturer": "Texas Instruments",
+  "missing": [
+    "Humidity accuracy varies with temperature and RH; the specified test region and curves in section 7.5 control.",
+    "Sensor settling and heater current vary by measurement mode; no SPICE sensor model is established."
+  ],
+  "mpn": "HDC1080DMBR",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "HDC1080DMBR"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "ff9fed45056ad05762d46f11905f1f14df425b8a8ef2d0d9cbb813c5711735e4",
+          "method": "table",
+          "page": 26,
+          "section": "DMB0006A package outline"
+        }
+      ],
+      "exposed_pad": true,
+      "manufacturer_name": "DMB0006A",
+      "package_body": {
+        "height_mm": 0.8,
+        "length_mm": 3,
+        "width_mm": 3
+      },
+      "pin_count": 7,
+      "pitch_mm": 0.95
+    }
+  ],
+  "pins": [
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "ff9fed45056ad05762d46f11905f1f14df425b8a8ef2d0d9cbb813c5711735e4",
+          "method": "table",
+          "page": 3,
+          "section": "Pin Functions, SDA"
+        }
+      ],
+      "name": "SDA",
+      "numbers": [
+        "1"
+      ],
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "ff9fed45056ad05762d46f11905f1f14df425b8a8ef2d0d9cbb813c5711735e4",
+          "method": "table",
+          "page": 3,
+          "section": "Pin Functions, GND"
+        }
+      ],
+      "name": "GND",
+      "numbers": [
+        "2"
+      ],
+      "type": "ground"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "ff9fed45056ad05762d46f11905f1f14df425b8a8ef2d0d9cbb813c5711735e4",
+          "method": "table",
+          "page": 3,
+          "section": "Pin Functions, NC"
+        }
+      ],
+      "name": "NC",
+      "numbers": [
+        "3"
+      ],
+      "type": "no_connect"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "ff9fed45056ad05762d46f11905f1f14df425b8a8ef2d0d9cbb813c5711735e4",
+          "method": "table",
+          "page": 3,
+          "section": "Pin Functions, NC"
+        }
+      ],
+      "name": "NC",
+      "numbers": [
+        "4"
+      ],
+      "type": "no_connect"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "ff9fed45056ad05762d46f11905f1f14df425b8a8ef2d0d9cbb813c5711735e4",
+          "method": "table",
+          "page": 3,
+          "section": "Pin Functions, VDD"
+        }
+      ],
+      "name": "VDD",
+      "numbers": [
+        "5"
+      ],
+      "type": "power_in"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "ff9fed45056ad05762d46f11905f1f14df425b8a8ef2d0d9cbb813c5711735e4",
+          "method": "table",
+          "page": 3,
+          "section": "Pin Functions, SCL"
+        }
+      ],
+      "name": "SCL",
+      "numbers": [
+        "6"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "ff9fed45056ad05762d46f11905f1f14df425b8a8ef2d0d9cbb813c5711735e4",
+          "method": "table",
+          "page": 3,
+          "section": "Pin Functions, DAP"
+        }
+      ],
+      "name": "DAP",
+      "numbers": [
+        "DAP"
+      ],
+      "type": "no_connect"
+    }
+  ],
+  "quality": {
+    "base_specs": 85,
+    "category_specs": 70,
+    "evidence": 95,
+    "identity": 100,
+    "overall": 88,
+    "pinout": 100
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "ff9fed45056ad05762d46f11905f1f14df425b8a8ef2d0d9cbb813c5711735e4",
+          "method": "table",
+          "page": 4,
+          "section": "7.3 Recommended Operating Conditions, VDD"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 5.5,
+      "min": 2.7,
+      "name": "supply_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "ff9fed45056ad05762d46f11905f1f14df425b8a8ef2d0d9cbb813c5711735e4",
+          "method": "table",
+          "page": 4,
+          "section": "7.1 Absolute Maximum Ratings, VDD"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 6,
+      "min": -0.3,
+      "name": "supply_voltage_absolute_maximum",
+      "unit": "V"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "ff9fed45056ad05762d46f11905f1f14df425b8a8ef2d0d9cbb813c5711735e4",
+          "method": "table",
+          "page": 4,
+          "section": "7.3 Recommended Operating Conditions, humidity ambient TA"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 70,
+      "min": -20,
+      "name": "humidity_ambient_temperature",
+      "unit": "degC"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "ff9fed45056ad05762d46f11905f1f14df425b8a8ef2d0d9cbb813c5711735e4",
+          "method": "table",
+          "page": 4,
+          "section": "7.3 Recommended Operating Conditions, temperature sensor TA"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 125,
+      "min": -40,
+      "name": "temperature_sensor_range",
+      "unit": "degC"
+    },
+    {
+      "classification": "typical_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "ff9fed45056ad05762d46f11905f1f14df425b8a8ef2d0d9cbb813c5711735e4",
+          "method": "table",
+          "page": 5,
+          "section": "7.5 Electrical Characteristics, peak heater current"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "heater_current",
+      "typ": 7.2,
+      "unit": "mA"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "ff9fed45056ad05762d46f11905f1f14df425b8a8ef2d0d9cbb813c5711735e4",
+          "method": "table",
+          "page": 6,
+          "section": "7.6 I2C Interface Electrical Characteristics, fSCL"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 400,
+      "min": 10,
+      "name": "i2c_clock_frequency",
+      "unit": "kHz"
+    }
+  ],
+  "status": "candidate"
+}

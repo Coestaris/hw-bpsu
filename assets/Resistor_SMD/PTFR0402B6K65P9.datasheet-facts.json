@@ -1,0 +1,190 @@
+{
+  "categories": [
+    "resistor"
+  ],
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "ce6a100ade2073ba8416627461be900b0efb807a330bea476227f7f9128a7ec8",
+          "method": "table",
+          "page": 3,
+          "section": "Selection table, PTFR0402 size, B precision and P TCR"
+        }
+      ],
+      "family_members": [
+        "PTFR0402B6K65P9"
+      ],
+      "package_variant": "0402",
+      "requested_mpn": "PTFR0402B6K65P9",
+      "status": "family"
+    },
+    "manufacturer": "RESI",
+    "pages": 14,
+    "path": "PTFR0402B6K65P9.pdf",
+    "sha256": "ce6a100ade2073ba8416627461be900b0efb807a330bea476227f7f9128a7ec8"
+  },
+  "extracted_at": "2026-12-01T14:40:42.413165+00:00",
+  "extractor_version": "manual-manufacturer-review",
+  "manufacturer": "RESI",
+  "missing": [
+    "The series uses interchangeable terminals without manufacturer pin numbers.",
+    "The model-specific VCR, current noise and broadband impedance are not independently characterized in this sheet.",
+    "Series qualification and overload tests do not establish repetitive pulse energy for the selected part."
+  ],
+  "mpn": "PTFR0402B6K65P9",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "PTFR0402B6K65P9"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "ce6a100ade2073ba8416627461be900b0efb807a330bea476227f7f9128a7ec8",
+          "method": "table",
+          "page": 3,
+          "section": "Dimensions and recommended lands, 0402 row"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "0402",
+      "package_body": {
+        "height_mm": 0.35,
+        "length_mm": 1,
+        "width_mm": 0.5
+      },
+      "pin_count": 2
+    }
+  ],
+  "pins": [],
+  "quality": {
+    "base_specs": 90,
+    "category_specs": 75,
+    "evidence": 95,
+    "identity": 90,
+    "overall": 88,
+    "pinout": 100
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "ce6a100ade2073ba8416627461be900b0efb807a330bea476227f7f9128a7ec8",
+          "method": "table",
+          "page": 3,
+          "section": "Selection table, resistance code"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "nominal_resistance",
+      "typ": 6650,
+      "unit": "ohm"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "ce6a100ade2073ba8416627461be900b0efb807a330bea476227f7f9128a7ec8",
+          "method": "table",
+          "page": 3,
+          "section": "Selection table, B precision"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "tolerance_magnitude",
+      "typ": 0.1,
+      "unit": "percent"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "ce6a100ade2073ba8416627461be900b0efb807a330bea476227f7f9128a7ec8",
+          "method": "table",
+          "page": 3,
+          "section": "Selection table, P TCR"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 25,
+      "name": "temperature_coefficient_magnitude",
+      "unit": "ppm/degC"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [
+        {
+          "operator": "<=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 70
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "ce6a100ade2073ba8416627461be900b0efb807a330bea476227f7f9128a7ec8",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical parameters, PTFR0402 standard power at +70 \u00b0C"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.06,
+      "name": "rated_power",
+      "unit": "W"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "ce6a100ade2073ba8416627461be900b0efb807a330bea476227f7f9128a7ec8",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical parameters, PTFR0402 rated voltage"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 75,
+      "name": "maximum_working_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "ce6a100ade2073ba8416627461be900b0efb807a330bea476227f7f9128a7ec8",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical parameters, PTFR0402 temperature range"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 155,
+      "min": -55,
+      "name": "operating_temperature",
+      "unit": "degC"
+    }
+  ],
+  "status": "candidate"
+}

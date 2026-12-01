@@ -1,0 +1,372 @@
+{
+  "application_notes": [
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d47ac326aebaaa45c5502c2a1000c8441e37808e8d3a0c961f8349827e705dcb",
+          "method": "table",
+          "page": 36,
+          "section": "Tape and Reel Information, exact device row"
+        }
+      ],
+      "text": "The exact INA226AIDGSR order code uses pin-1 tape orientation Q1."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d47ac326aebaaa45c5502c2a1000c8441e37808e8d3a0c961f8349827e705dcb",
+          "method": "prose",
+          "page": 3,
+          "section": "Table 4-1 Pin Functions"
+        }
+      ],
+      "text": "Address selection uses A0 and A1. Alert is open drain and serial data uses I\u00b2C; IN+ and IN\u2212 must connect to the correct shunt ends."
+    }
+  ],
+  "categories": [],
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d47ac326aebaaa45c5502c2a1000c8441e37808e8d3a0c961f8349827e705dcb",
+          "method": "table",
+          "page": 34,
+          "section": "Package Option Addendum, exact orderable device"
+        }
+      ],
+      "family_members": [
+        "INA226AIDGSR"
+      ],
+      "package_variant": "DGS0010A",
+      "requested_mpn": "INA226AIDGSR",
+      "status": "exact"
+    },
+    "manufacturer": "Texas Instruments",
+    "pages": 41,
+    "path": "INA226AIDGSR.pdf",
+    "sha256": "d47ac326aebaaa45c5502c2a1000c8441e37808e8d3a0c961f8349827e705dcb"
+  },
+  "extracted_at": "2026-12-01T14:24:34.129895+00:00",
+  "extractor_version": "manual-manufacturer-review",
+  "manufacturer": "Texas Instruments",
+  "missing": [
+    "Conversion time, current draw and error limits vary with ADC mode or conditions; the full timing and error tables remain in sections 5.5 and 6.",
+    "No frequency-domain transfer function or device simulation model is established by this document."
+  ],
+  "mpn": "INA226AIDGSR",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "INA226AIDGSR"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d47ac326aebaaa45c5502c2a1000c8441e37808e8d3a0c961f8349827e705dcb",
+          "method": "table",
+          "page": 38,
+          "section": "DGS0010A package outline"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "DGS0010A",
+      "package_body": {
+        "height_mm": 1.1,
+        "length_mm": 3,
+        "width_mm": 3
+      },
+      "pin_count": 10,
+      "pitch_mm": 0.5
+    }
+  ],
+  "pins": [
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d47ac326aebaaa45c5502c2a1000c8441e37808e8d3a0c961f8349827e705dcb",
+          "method": "table",
+          "page": 3,
+          "section": "Pin Functions, A1"
+        }
+      ],
+      "name": "A1",
+      "numbers": [
+        "1"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d47ac326aebaaa45c5502c2a1000c8441e37808e8d3a0c961f8349827e705dcb",
+          "method": "table",
+          "page": 3,
+          "section": "Pin Functions, A0"
+        }
+      ],
+      "name": "A0",
+      "numbers": [
+        "2"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d47ac326aebaaa45c5502c2a1000c8441e37808e8d3a0c961f8349827e705dcb",
+          "method": "table",
+          "page": 3,
+          "section": "Pin Functions, Alert"
+        }
+      ],
+      "name": "Alert",
+      "numbers": [
+        "3"
+      ],
+      "type": "output"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d47ac326aebaaa45c5502c2a1000c8441e37808e8d3a0c961f8349827e705dcb",
+          "method": "table",
+          "page": 3,
+          "section": "Pin Functions, SDA"
+        }
+      ],
+      "name": "SDA",
+      "numbers": [
+        "4"
+      ],
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d47ac326aebaaa45c5502c2a1000c8441e37808e8d3a0c961f8349827e705dcb",
+          "method": "table",
+          "page": 3,
+          "section": "Pin Functions, SCL"
+        }
+      ],
+      "name": "SCL",
+      "numbers": [
+        "5"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d47ac326aebaaa45c5502c2a1000c8441e37808e8d3a0c961f8349827e705dcb",
+          "method": "table",
+          "page": 3,
+          "section": "Pin Functions, VS"
+        }
+      ],
+      "name": "VS",
+      "numbers": [
+        "6"
+      ],
+      "type": "power_in"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d47ac326aebaaa45c5502c2a1000c8441e37808e8d3a0c961f8349827e705dcb",
+          "method": "table",
+          "page": 3,
+          "section": "Pin Functions, GND"
+        }
+      ],
+      "name": "GND",
+      "numbers": [
+        "7"
+      ],
+      "type": "ground"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d47ac326aebaaa45c5502c2a1000c8441e37808e8d3a0c961f8349827e705dcb",
+          "method": "table",
+          "page": 3,
+          "section": "Pin Functions, VBUS"
+        }
+      ],
+      "name": "VBUS",
+      "numbers": [
+        "8"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d47ac326aebaaa45c5502c2a1000c8441e37808e8d3a0c961f8349827e705dcb",
+          "method": "table",
+          "page": 3,
+          "section": "Pin Functions, IN\u2212"
+        }
+      ],
+      "name": "IN\u2212",
+      "numbers": [
+        "9"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d47ac326aebaaa45c5502c2a1000c8441e37808e8d3a0c961f8349827e705dcb",
+          "method": "table",
+          "page": 3,
+          "section": "Pin Functions, IN+"
+        }
+      ],
+      "name": "IN+",
+      "numbers": [
+        "10"
+      ],
+      "type": "input"
+    }
+  ],
+  "quality": {
+    "base_specs": 85,
+    "category_specs": 70,
+    "evidence": 95,
+    "identity": 100,
+    "overall": 88,
+    "pinout": 100
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d47ac326aebaaa45c5502c2a1000c8441e37808e8d3a0c961f8349827e705dcb",
+          "method": "table",
+          "page": 3,
+          "section": "Table 4-1, VS operating supply"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 5.5,
+      "min": 2.7,
+      "name": "supply_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d47ac326aebaaa45c5502c2a1000c8441e37808e8d3a0c961f8349827e705dcb",
+          "method": "table",
+          "page": 5,
+          "section": "5.5 Electrical Characteristics, bus voltage input range"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 36,
+      "min": 0,
+      "name": "bus_voltage_input_range",
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d47ac326aebaaa45c5502c2a1000c8441e37808e8d3a0c961f8349827e705dcb",
+          "method": "table",
+          "page": 5,
+          "section": "5.5 Electrical Characteristics, shunt voltage input range"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 81.92,
+      "min": -81.9175,
+      "name": "shunt_voltage_range",
+      "unit": "mV"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d47ac326aebaaa45c5502c2a1000c8441e37808e8d3a0c961f8349827e705dcb",
+          "method": "table",
+          "page": 4,
+          "section": "5.1 Absolute Maximum Ratings, VVBUS"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 40,
+      "min": -0.3,
+      "name": "bus_voltage_absolute_maximum",
+      "unit": "V"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d47ac326aebaaa45c5502c2a1000c8441e37808e8d3a0c961f8349827e705dcb",
+          "method": "table",
+          "page": 4,
+          "section": "5.3 Recommended Operating Conditions, TA"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 125,
+      "min": -40,
+      "name": "ambient_temperature",
+      "unit": "degC"
+    },
+    {
+      "classification": "typical_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d47ac326aebaaa45c5502c2a1000c8441e37808e8d3a0c961f8349827e705dcb",
+          "method": "table",
+          "page": 5,
+          "section": "5.5 Electrical Characteristics, ADC native resolution"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "adc_resolution",
+      "typ": 16,
+      "unit": "bit"
+    }
+  ],
+  "status": "candidate"
+}

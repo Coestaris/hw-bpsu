@@ -1,0 +1,181 @@
+{
+  "categories": [
+    "diode"
+  ],
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "66632e67a9edf536ef3f6825eb0fc5e7d1fdd6d7bed1902833884a1cd2333941",
+          "method": "table",
+          "page": 2,
+          "section": "Ordering information, DFN1006-2 package for exact base device"
+        }
+      ],
+      "family_members": [
+        "PTVS5V5D1BLYL"
+      ],
+      "package_variant": "DFN1006-2 (SOD882)",
+      "requested_mpn": "PTVS5V5D1BLYL",
+      "status": "family"
+    },
+    "manufacturer": "Nexperia",
+    "pages": 12,
+    "path": "PTVS5V5D1BLYL.pdf",
+    "sha256": "66632e67a9edf536ef3f6825eb0fc5e7d1fdd6d7bed1902833884a1cd2333941"
+  },
+  "extracted_at": "2026-12-01T14:37:05.311641+00:00",
+  "extractor_version": "manual-manufacturer-review",
+  "manufacturer": "Nexperia",
+  "missing": [
+    "Surge clamp and dynamic resistance depend on pulse waveform, amplitude, and layout. Refer to the dated characteristics and test fixture tables.",
+    "Board-level residual surge voltage and ESD immunity are not established by this exact-package review."
+  ],
+  "mpn": "PTVS5V5D1BLYL",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "PTVS5V5D1BLYL"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "66632e67a9edf536ef3f6825eb0fc5e7d1fdd6d7bed1902833884a1cd2333941",
+          "method": "table",
+          "page": 2,
+          "section": "Table 3 Ordering information, SOD882 DFN1006-2"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "DFN1006-2 (SOD882)",
+      "package_body": {
+        "height_mm": 0.5,
+        "length_mm": 1,
+        "width_mm": 0.6
+      },
+      "pin_count": 2,
+      "pitch_mm": 0.65
+    }
+  ],
+  "pins": [
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "66632e67a9edf536ef3f6825eb0fc5e7d1fdd6d7bed1902833884a1cd2333941",
+          "method": "table",
+          "page": 2,
+          "section": "Pinning information"
+        }
+      ],
+      "name": "K1",
+      "numbers": [
+        "1"
+      ],
+      "type": "passive"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "66632e67a9edf536ef3f6825eb0fc5e7d1fdd6d7bed1902833884a1cd2333941",
+          "method": "table",
+          "page": 2,
+          "section": "Pinning information"
+        }
+      ],
+      "name": "K2",
+      "numbers": [
+        "2"
+      ],
+      "type": "passive"
+    }
+  ],
+  "quality": {
+    "base_specs": 90,
+    "category_specs": 75,
+    "evidence": 95,
+    "identity": 90,
+    "overall": 88,
+    "pinout": 100
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "66632e67a9edf536ef3f6825eb0fc5e7d1fdd6d7bed1902833884a1cd2333941",
+          "method": "table",
+          "page": 3,
+          "section": "Characteristics, VRWM"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 5.5,
+      "name": "reverse_standoff_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "reverse_current",
+          "unit": "mA",
+          "value": 5
+        },
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "66632e67a9edf536ef3f6825eb0fc5e7d1fdd6d7bed1902833884a1cd2333941",
+          "method": "table",
+          "page": 3,
+          "section": "Characteristics, VBR at 5 mA"
+        }
+      ],
+      "fact_kind": "fact",
+      "min": 5.6,
+      "name": "breakdown_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "surge_waveform",
+          "unit": null,
+          "value": "8/20 \u03bcs"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "66632e67a9edf536ef3f6825eb0fc5e7d1fdd6d7bed1902833884a1cd2333941",
+          "method": "table",
+          "page": 2,
+          "section": "Limiting values, IPPM 8/20 \u03bcs"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 35,
+      "name": "peak_pulse_current",
+      "unit": "A"
+    }
+  ],
+  "status": "candidate"
+}

@@ -1,0 +1,172 @@
+{
+  "categories": [
+    "capacitor"
+  ],
+  "category_facts": {
+    "capacitor": {
+      "dielectric": "C0G"
+    }
+  },
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fcbcad908c6c321869c5ef7948315c2fe84700c50cf2e2e415e12de023482b2a",
+          "method": "table",
+          "page": 3,
+          "section": "Ordering Code, size, capacitance, tolerance, voltage and termination"
+        }
+      ],
+      "family_members": [
+        "0402CG221J500NT"
+      ],
+      "package_variant": "0402",
+      "requested_mpn": "0402CG221J500NT",
+      "status": "family"
+    },
+    "manufacturer": "Guangdong Fenghua Advanced Technology",
+    "pages": 30,
+    "path": "0402CG221J500NT.pdf",
+    "sha256": "fcbcad908c6c321869c5ef7948315c2fe84700c50cf2e2e415e12de023482b2a"
+  },
+  "extracted_at": "2026-12-01T14:37:05.202393+00:00",
+  "extractor_version": "manual-manufacturer-review",
+  "manufacturer": "Guangdong Fenghua Advanced Technology",
+  "missing": [
+    "The two end terminations are interchangeable and have no manufacturer pin numbering.",
+    "No exact-variant ESR, ESL, series-resonance frequency, permitted ripple current or circuit model is tabulated in this document.",
+    "The stated capacitance and tolerance are at the specified test conditions. The document does not establish a guaranteed exact-variant capacitance under every DC bias and aging condition."
+  ],
+  "mpn": "0402CG221J500NT",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "0402CG221J500NT"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fcbcad908c6c321869c5ef7948315c2fe84700c50cf2e2e415e12de023482b2a",
+          "method": "table",
+          "page": 4,
+          "section": "Product Dimensions, 0402 CB"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "0402",
+      "package_body": {
+        "height_mm": 0.5,
+        "length_mm": 1,
+        "width_mm": 0.5
+      },
+      "pin_count": 2
+    }
+  ],
+  "pins": [],
+  "quality": {
+    "base_specs": 90,
+    "category_specs": 75,
+    "evidence": 95,
+    "identity": 90,
+    "overall": 88,
+    "pinout": 100
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fcbcad908c6c321869c5ef7948315c2fe84700c50cf2e2e415e12de023482b2a",
+          "method": "table",
+          "page": 3,
+          "section": "Ordering Code, size, capacitance, tolerance, voltage and termination"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "capacitance",
+      "typ": 2.2e-10,
+      "unit": "F"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fcbcad908c6c321869c5ef7948315c2fe84700c50cf2e2e415e12de023482b2a",
+          "method": "table",
+          "page": 3,
+          "section": "Ordering Code, size, capacitance, tolerance, voltage and termination"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 5,
+      "min": -5,
+      "name": "capacitance_tolerance",
+      "unit": "percent"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fcbcad908c6c321869c5ef7948315c2fe84700c50cf2e2e415e12de023482b2a",
+          "method": "table",
+          "page": 3,
+          "section": "Ordering Code, size, capacitance, tolerance, voltage and termination"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 50,
+      "name": "rated_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fcbcad908c6c321869c5ef7948315c2fe84700c50cf2e2e415e12de023482b2a",
+          "method": "table",
+          "page": 4,
+          "section": "Temperature Coefficient / Characteristics, C0G row"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 125,
+      "min": -55,
+      "name": "operating_temperature",
+      "unit": "degC"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fcbcad908c6c321869c5ef7948315c2fe84700c50cf2e2e415e12de023482b2a",
+          "method": "table",
+          "page": 4,
+          "section": "Temperature Coefficient / Characteristics, C0G row"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 30,
+      "min": -30,
+      "name": "temperature_coefficient",
+      "unit": "ppm/degC"
+    }
+  ],
+  "status": "candidate"
+}

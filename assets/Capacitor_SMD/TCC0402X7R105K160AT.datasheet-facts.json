@@ -1,0 +1,171 @@
+{
+  "categories": [
+    "capacitor"
+  ],
+  "category_facts": {
+    "capacitor": {
+      "dielectric": "X7R"
+    }
+  },
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "b2df0acdc0462daab468502151c77ae88d3fd5a5e101254e6079d3fafacfac4e",
+          "method": "table",
+          "page": 7,
+          "section": "Ordering Information, size 0402, X7R, 105, K, 160, A, T"
+        }
+      ],
+      "family_members": [
+        "TCC0402X7R105K160AT"
+      ],
+      "package_variant": "0402",
+      "requested_mpn": "TCC0402X7R105K160AT",
+      "status": "family"
+    },
+    "manufacturer": "Chaozhou Three-Circle (Group) Co., Ltd.",
+    "pages": 56,
+    "path": "TCC0402X7R105K160AT.pdf",
+    "sha256": "b2df0acdc0462daab468502151c77ae88d3fd5a5e101254e6079d3fafacfac4e"
+  },
+  "extracted_at": "2026-12-01T14:44:48.589329+00:00",
+  "extractor_version": "manual-manufacturer-review",
+  "manufacturer": "Chaozhou Three-Circle (Group) Co., Ltd.",
+  "missing": [
+    "The two end terminations are interchangeable and have no manufacturer pin numbering.",
+    "No exact-variant ESR, ESL, series-resonance frequency, permitted ripple current or circuit model is tabulated in this document.",
+    "The stated capacitance and tolerance are at the specified test conditions. The document does not establish a guaranteed exact-variant capacitance under every DC bias and aging condition."
+  ],
+  "mpn": "TCC0402X7R105K160AT",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "TCC0402X7R105K160AT"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "b2df0acdc0462daab468502151c77ae88d3fd5a5e101254e6079d3fafacfac4e",
+          "method": "table",
+          "page": 11,
+          "section": "0402 capability matrix, 105 row, X7R 16 V column, thickness A"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "0402",
+      "package_body": {
+        "height_mm": 0.5,
+        "length_mm": 1,
+        "width_mm": 0.5
+      },
+      "pin_count": 2
+    }
+  ],
+  "pins": [],
+  "quality": {
+    "base_specs": 90,
+    "category_specs": 75,
+    "evidence": 95,
+    "identity": 90,
+    "overall": 88,
+    "pinout": 100
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "b2df0acdc0462daab468502151c77ae88d3fd5a5e101254e6079d3fafacfac4e",
+          "method": "table",
+          "page": 11,
+          "section": "Size 0402 X7R 16 V, 105 row"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "capacitance",
+      "typ": 1e-06,
+      "unit": "F"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "b2df0acdc0462daab468502151c77ae88d3fd5a5e101254e6079d3fafacfac4e",
+          "method": "table",
+          "page": 7,
+          "section": "Ordering information, code K"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "tolerance_magnitude",
+      "typ": 10,
+      "unit": "percent"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "b2df0acdc0462daab468502151c77ae88d3fd5a5e101254e6079d3fafacfac4e",
+          "method": "table",
+          "page": 11,
+          "section": "Size 0402 X7R 16 V, 105 row"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 16,
+      "name": "rated_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "b2df0acdc0462daab468502151c77ae88d3fd5a5e101254e6079d3fafacfac4e",
+          "method": "table",
+          "page": 8,
+          "section": "Dielectrics, X7R operating temperature"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 125,
+      "min": -55,
+      "name": "operating_temperature",
+      "unit": "degC"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "b2df0acdc0462daab468502151c77ae88d3fd5a5e101254e6079d3fafacfac4e",
+          "method": "table",
+          "page": 8,
+          "section": "Dielectrics, X7R temperature characteristic"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 15,
+      "min": -15,
+      "name": "capacitance_change_with_temperature",
+      "unit": "percent"
+    }
+  ],
+  "status": "candidate"
+}

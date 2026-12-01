@@ -1,0 +1,172 @@
+{
+  "categories": [
+    "capacitor"
+  ],
+  "category_facts": {
+    "capacitor": {
+      "dielectric": "X7R"
+    }
+  },
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "61a606825ab314ea318cfb5362848a62fdffb851efa9818d642e9a541c56a648",
+          "method": "table",
+          "page": 2,
+          "section": "Global Part Number encoding, X7R, value, tolerance and voltage"
+        }
+      ],
+      "family_members": [
+        "CC0402KRX7R7BB473"
+      ],
+      "package_variant": "0402",
+      "requested_mpn": "CC0402KRX7R7BB473",
+      "status": "family"
+    },
+    "manufacturer": "YAGEO",
+    "pages": 29,
+    "path": "CC0402KRX7R7BB473.pdf",
+    "sha256": "61a606825ab314ea318cfb5362848a62fdffb851efa9818d642e9a541c56a648"
+  },
+  "extracted_at": "2026-12-01T14:37:05.285901+00:00",
+  "extractor_version": "manual-manufacturer-review",
+  "manufacturer": "YAGEO",
+  "missing": [
+    "The two end terminations are interchangeable and have no manufacturer pin numbering.",
+    "No exact-variant ESR, ESL, series-resonance frequency, permitted ripple current or circuit model is tabulated in this document.",
+    "The stated capacitance and tolerance are at the specified test conditions. The document does not establish a guaranteed exact-variant capacitance under every DC bias and aging condition."
+  ],
+  "mpn": "CC0402KRX7R7BB473",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "CC0402KRX7R7BB473"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "61a606825ab314ea318cfb5362848a62fdffb851efa9818d642e9a541c56a648",
+          "method": "table",
+          "page": 3,
+          "section": "Table 1 Dimensions, 0402"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "0402",
+      "package_body": {
+        "height_mm": 0.5,
+        "length_mm": 1,
+        "width_mm": 0.5
+      },
+      "pin_count": 2
+    }
+  ],
+  "pins": [],
+  "quality": {
+    "base_specs": 90,
+    "category_specs": 75,
+    "evidence": 95,
+    "identity": 90,
+    "overall": 88,
+    "pinout": 100
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "61a606825ab314ea318cfb5362848a62fdffb851efa9818d642e9a541c56a648",
+          "method": "table",
+          "page": 2,
+          "section": "Global Part Number encoding, X7R, value, tolerance and voltage"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "capacitance",
+      "typ": 4.7e-08,
+      "unit": "F"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "61a606825ab314ea318cfb5362848a62fdffb851efa9818d642e9a541c56a648",
+          "method": "table",
+          "page": 2,
+          "section": "Global Part Number encoding, X7R, value, tolerance and voltage"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 10,
+      "min": -10,
+      "name": "capacitance_tolerance",
+      "unit": "percent"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "61a606825ab314ea318cfb5362848a62fdffb851efa9818d642e9a541c56a648",
+          "method": "table",
+          "page": 2,
+          "section": "Global Part Number encoding, X7R, value, tolerance and voltage"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 16,
+      "name": "rated_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "61a606825ab314ea318cfb5362848a62fdffb851efa9818d642e9a541c56a648",
+          "method": "table",
+          "page": 14,
+          "section": "Electrical Characteristics, X7R"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 125,
+      "min": -55,
+      "name": "operating_temperature",
+      "unit": "degC"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "61a606825ab314ea318cfb5362848a62fdffb851efa9818d642e9a541c56a648",
+          "method": "table",
+          "page": 14,
+          "section": "Electrical Characteristics, X7R"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 15,
+      "min": -15,
+      "name": "capacitance_change_with_temperature",
+      "unit": "percent"
+    }
+  ],
+  "status": "candidate"
+}

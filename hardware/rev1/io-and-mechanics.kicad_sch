@@ -7880,7 +7880,51 @@
 				)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2407241031_Nexperia-PESD12VS1UL-315_C456142.pdf"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C456142"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C456142"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 80.01 43.18 0)
@@ -8074,7 +8118,51 @@
 				)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2411121020_Nexperia-PTVS5V5D1BLYL_C553450.pdf"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C553450"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C553450"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		))
 	(symbol
 		(lib_id "Mechanical:MountingHole")
 		(at 257.81 21.59 0)
@@ -10874,7 +10962,51 @@
 				)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2006101537_Nexperia-PESD15VS1UL-315_C552453.pdf"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C552453"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C552453"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		))
 	(symbol
 		(lib_id "Mechanical:MountingHole")
 		(at 267.97 40.64 0)

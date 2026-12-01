@@ -1,0 +1,165 @@
+{
+  "categories": [
+    "inductor"
+  ],
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a42edaeb8ac5719ed210e4e080217b8d555f8a028608ffa9208d0209b0385747",
+          "method": "table",
+          "page": 17,
+          "section": "MWSA1004S series, exact 4R7MT electrical row"
+        }
+      ],
+      "family_members": [
+        "MWSA1004S-4R7MT"
+      ],
+      "package_variant": "MWSA1004S",
+      "requested_mpn": "MWSA1004S-4R7MT",
+      "status": "exact"
+    },
+    "manufacturer": "Sunlord",
+    "pages": 46,
+    "path": "MWSA1004S-4R7MT.pdf",
+    "sha256": "a42edaeb8ac5719ed210e4e080217b8d555f8a028608ffa9208d0209b0385747"
+  },
+  "extracted_at": "2026-12-01T14:37:05.395834+00:00",
+  "extractor_version": "manual-manufacturer-review",
+  "manufacturer": "Sunlord",
+  "missing": [
+    "The manufacturer does not number the two interchangeable terminals in the dimensional specification.",
+    "Application-specific self-heating and switching ripple depend on frequency, board and ambient conditions.",
+    "No exact converter simulation with this inductor is established by the manufacturer sheet."
+  ],
+  "mpn": "MWSA1004S-4R7MT",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "MWSA1004S-4R7MT"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a42edaeb8ac5719ed210e4e080217b8d555f8a028608ffa9208d0209b0385747",
+          "method": "table",
+          "page": 5,
+          "section": "Outline dimensions and recommended land pattern, MWSA1004S row"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "MWSA1004S",
+      "package_body": {
+        "height_mm": 3.8,
+        "length_mm": 10,
+        "width_mm": 11
+      },
+      "pin_count": 2
+    }
+  ],
+  "pins": [],
+  "quality": {
+    "base_specs": 90,
+    "category_specs": 75,
+    "evidence": 95,
+    "identity": 90,
+    "overall": 88,
+    "pinout": 100
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a42edaeb8ac5719ed210e4e080217b8d555f8a028608ffa9208d0209b0385747",
+          "method": "table",
+          "page": 17,
+          "section": "MWSA1004S-4R7MT inductance"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "inductance",
+      "typ": 4.7e-06,
+      "unit": "H"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a42edaeb8ac5719ed210e4e080217b8d555f8a028608ffa9208d0209b0385747",
+          "method": "table",
+          "page": 17,
+          "section": "MWSA1004S-4R7MT inductance tolerance"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 20,
+      "min": -20,
+      "name": "inductance_tolerance",
+      "unit": "percent"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a42edaeb8ac5719ed210e4e080217b8d555f8a028608ffa9208d0209b0385747",
+          "method": "table",
+          "page": 17,
+          "section": "MWSA1004S-4R7MT DCR max"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.02,
+      "name": "dc_resistance",
+      "unit": "ohm"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a42edaeb8ac5719ed210e4e080217b8d555f8a028608ffa9208d0209b0385747",
+          "method": "table",
+          "page": 17,
+          "section": "MWSA1004S-4R7MT Isat minimum"
+        }
+      ],
+      "fact_kind": "fact",
+      "min": 10.4,
+      "name": "saturation_current",
+      "unit": "A"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a42edaeb8ac5719ed210e4e080217b8d555f8a028608ffa9208d0209b0385747",
+          "method": "table",
+          "page": 17,
+          "section": "MWSA1004S-4R7MT Irms minimum"
+        }
+      ],
+      "fact_kind": "fact",
+      "min": 7.5,
+      "name": "rms_current",
+      "unit": "A"
+    }
+  ],
+  "status": "candidate"
+}

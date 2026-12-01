@@ -1,0 +1,191 @@
+{
+  "categories": [
+    "resistor"
+  ],
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "0a729d144519a7021c82a0ef242b064e467c70d44afcf9eabd6c7ffdc4b673a3",
+          "method": "table",
+          "page": 2,
+          "section": "Ordering Information, RT0402 resistance, B tolerance and TCR option"
+        }
+      ],
+      "family_members": [
+        "RT0402BRD0795K3L"
+      ],
+      "package_variant": "0402",
+      "requested_mpn": "RT0402BRD0795K3L",
+      "status": "family"
+    },
+    "manufacturer": "YAGEO",
+    "pages": 10,
+    "path": "RT0402BRD0795K3L.pdf",
+    "sha256": "0a729d144519a7021c82a0ef242b064e467c70d44afcf9eabd6c7ffdc4b673a3"
+  },
+  "extracted_at": "2026-12-01T14:37:05.134345+00:00",
+  "extractor_version": "manual-manufacturer-review",
+  "manufacturer": "YAGEO",
+  "missing": [
+    "The series uses interchangeable terminals without manufacturer pin numbers.",
+    "The model-specific VCR, current noise and broadband impedance are not independently characterized in this sheet.",
+    "Series qualification and overload tests do not establish repetitive pulse energy for the selected part.",
+    "Use the datasheet derating curve when the ambient condition exceeds the stated rated-power condition."
+  ],
+  "mpn": "RT0402BRD0795K3L",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "RT0402BRD0795K3L"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "0a729d144519a7021c82a0ef242b064e467c70d44afcf9eabd6c7ffdc4b673a3",
+          "method": "table",
+          "page": 4,
+          "section": "Dimensions, RT0402 row"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "0402",
+      "package_body": {
+        "height_mm": 0.35,
+        "length_mm": 1,
+        "width_mm": 0.5
+      },
+      "pin_count": 2
+    }
+  ],
+  "pins": [],
+  "quality": {
+    "base_specs": 90,
+    "category_specs": 75,
+    "evidence": 95,
+    "identity": 90,
+    "overall": 88,
+    "pinout": 100
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "0a729d144519a7021c82a0ef242b064e467c70d44afcf9eabd6c7ffdc4b673a3",
+          "method": "table",
+          "page": 2,
+          "section": "Ordering Information, RT0402 resistance, B tolerance and TCR option"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "nominal_resistance",
+      "typ": 95300,
+      "unit": "ohm"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "0a729d144519a7021c82a0ef242b064e467c70d44afcf9eabd6c7ffdc4b673a3",
+          "method": "table",
+          "page": 2,
+          "section": "Ordering Information, RT0402 resistance, B tolerance and TCR option"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "tolerance_magnitude",
+      "typ": 0.1,
+      "unit": "percent"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [
+        {
+          "operator": "<=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 70
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "0a729d144519a7021c82a0ef242b064e467c70d44afcf9eabd6c7ffdc4b673a3",
+          "method": "table",
+          "page": 5,
+          "section": "Electrical Characteristics, RT0402 row"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.0625,
+      "name": "rated_power",
+      "unit": "W"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "0a729d144519a7021c82a0ef242b064e467c70d44afcf9eabd6c7ffdc4b673a3",
+          "method": "table",
+          "page": 5,
+          "section": "0402 operating voltage in ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 50,
+      "name": "maximum_working_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "0a729d144519a7021c82a0ef242b064e467c70d44afcf9eabd6c7ffdc4b673a3",
+          "method": "table",
+          "page": 2,
+          "section": "Ordering Information, RT0402 resistance, B tolerance and TCR option"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 25,
+      "name": "temperature_coefficient_magnitude",
+      "unit": "ppm/degC"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "0a729d144519a7021c82a0ef242b064e467c70d44afcf9eabd6c7ffdc4b673a3",
+          "method": "table",
+          "page": 5,
+          "section": "Operating or general mode temperature range"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 155,
+      "min": -55,
+      "name": "operating_temperature",
+      "unit": "degC"
+    }
+  ],
+  "status": "candidate"
+}

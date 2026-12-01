@@ -8285,7 +8285,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "6.70k"
+		(property "Value" "6.65k"
 			(at 238.76 63.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8366,7 +8366,73 @@
 				)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2405061537_RESI-PTFR0402B6K65P9_C2692936.pdf"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"PTFR0402B6K65P9"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Manufacturer"
+			"RESI"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C2692936"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C2692936"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 119.38 72.39 0)
@@ -11799,7 +11865,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "94.2k"
+		(property "Value" "93.1k"
 			(at 233.68 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11880,7 +11946,73 @@
 				)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Vishay-Intertech-TNPW040293K1BEED_C2088785.pdf"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"TNPW040293K1BEED"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Manufacturer"
+			"Vishay Intertech"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C2088785"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C2088785"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 265.43 48.26 0)
@@ -14394,7 +14526,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "18.8k"
+		(property "Value" "19.1k"
 			(at 240.03 172.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14475,7 +14607,73 @@
 				)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210190401_YAGEO-RT0402BRD0719K1L_C852587.pdf"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"RT0402BRD0719K1L"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Manufacturer"
+			"YAGEO"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C852587"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C852587"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 189.23 128.27 0)
@@ -19085,7 +19283,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "18.8k"
+		(property "Value" "19.1k"
 			(at 240.03 116.8399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19166,7 +19364,73 @@
 				)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210190401_YAGEO-RT0402BRD0719K1L_C852587.pdf"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"RT0402BRD0719K1L"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Manufacturer"
+			"YAGEO"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C852587"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C852587"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 237.49 185.42 0)

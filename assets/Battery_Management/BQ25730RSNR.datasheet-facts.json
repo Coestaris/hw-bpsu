@@ -1,0 +1,747 @@
+{
+  "application_notes": [
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 105,
+          "section": "Tape and Reel Information, exact device row"
+        }
+      ],
+      "text": "The exact BQ25730RSNR order code uses pin-1 tape orientation Q2."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "prose",
+          "page": 5,
+          "section": "Table 6-1 Pin Functions, BTST1 and BTST2"
+        }
+      ],
+      "text": "Use 47 nF bootstrap capacitors from BTST1/2 to SW1/2."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "prose",
+          "page": 7,
+          "section": "Table 6-1 Pin Functions, Thermal pad"
+        }
+      ],
+      "text": "Connect the exposed pad to power ground with thermal vias."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "prose",
+          "page": 7,
+          "section": "Table 6-1 Pin Functions, SRN, SRP, VDDA"
+        }
+      ],
+      "text": "Use matched 10 \u03a9 battery current sense filters and the REGN-to-VDDA 10 \u03a9 bias filter described in the pin table."
+    }
+  ],
+  "categories": [],
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 104,
+          "section": "Package Option Addendum, exact orderable device"
+        }
+      ],
+      "family_members": [
+        "BQ25730RSNR"
+      ],
+      "package_variant": "RSN0032B",
+      "requested_mpn": "BQ25730RSNR",
+      "status": "exact"
+    },
+    "manufacturer": "Texas Instruments",
+    "pages": 111,
+    "path": "BQ25730RSNR.pdf",
+    "sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f"
+  },
+  "extracted_at": "2026-12-01T14:24:34.153645+00:00",
+  "extractor_version": "manual-manufacturer-review",
+  "manufacturer": "Texas Instruments",
+  "missing": [
+    "Programmable charge and current-limit values depend on I\u00b2C settings, sense resistance, and cell count; see sections 7.5 and 8.",
+    "Converter stability and protection thresholds depend on compensation, charger programming, and board bring-up measurements.",
+    "The datasheet provides a layout example and functional blocks; it does not establish a simulation result for this board."
+  ],
+  "mpn": "BQ25730RSNR",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "BQ25730RSNR"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 108,
+          "section": "RSN0032B package outline"
+        }
+      ],
+      "exposed_pad": true,
+      "manufacturer_name": "RSN0032B",
+      "package_body": {
+        "height_mm": 0.8,
+        "length_mm": 4,
+        "width_mm": 4
+      },
+      "pin_count": 33,
+      "pitch_mm": 0.4
+    }
+  ],
+  "pins": [
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 7,
+          "section": "Pin Functions, VBUS"
+        }
+      ],
+      "name": "VBUS",
+      "numbers": [
+        "1"
+      ],
+      "type": "power_in"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 5,
+          "section": "Pin Functions, ACN"
+        }
+      ],
+      "name": "ACN",
+      "numbers": [
+        "2"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 5,
+          "section": "Pin Functions, ACP"
+        }
+      ],
+      "name": "ACP",
+      "numbers": [
+        "3"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 6,
+          "section": "Pin Functions, CHRG_OK"
+        }
+      ],
+      "name": "CHRG_OK",
+      "numbers": [
+        "4"
+      ],
+      "type": "output"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 6,
+          "section": "Pin Functions, OTG/VAP/FRS"
+        }
+      ],
+      "name": "OTG/VAP/FRS",
+      "numbers": [
+        "5"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 6,
+          "section": "Pin Functions, ILIM_HIZ"
+        }
+      ],
+      "name": "ILIM_HIZ",
+      "numbers": [
+        "6"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 7,
+          "section": "Pin Functions, VDDA"
+        }
+      ],
+      "name": "VDDA",
+      "numbers": [
+        "7"
+      ],
+      "type": "power_in"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 6,
+          "section": "Pin Functions, IADPT"
+        }
+      ],
+      "name": "IADPT",
+      "numbers": [
+        "8"
+      ],
+      "type": "output"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 6,
+          "section": "Pin Functions, IBAT"
+        }
+      ],
+      "name": "IBAT",
+      "numbers": [
+        "9"
+      ],
+      "type": "output"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 7,
+          "section": "Pin Functions, PSYS"
+        }
+      ],
+      "name": "PSYS",
+      "numbers": [
+        "10"
+      ],
+      "type": "output"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 6,
+          "section": "Pin Functions, PROCHOT"
+        }
+      ],
+      "name": "PROCHOT",
+      "numbers": [
+        "11"
+      ],
+      "type": "output"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 7,
+          "section": "Pin Functions, SDA"
+        }
+      ],
+      "name": "SDA",
+      "numbers": [
+        "12"
+      ],
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 7,
+          "section": "Pin Functions, SCL"
+        }
+      ],
+      "name": "SCL",
+      "numbers": [
+        "13"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 6,
+          "section": "Pin Functions, CMPIN"
+        }
+      ],
+      "name": "CMPIN",
+      "numbers": [
+        "14"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 6,
+          "section": "Pin Functions, CMPOUT"
+        }
+      ],
+      "name": "CMPOUT",
+      "numbers": [
+        "15"
+      ],
+      "type": "output"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 6,
+          "section": "Pin Functions, COMP1"
+        }
+      ],
+      "name": "COMP1",
+      "numbers": [
+        "16"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 6,
+          "section": "Pin Functions, COMP2"
+        }
+      ],
+      "name": "COMP2",
+      "numbers": [
+        "17"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 5,
+          "section": "Pin Functions, CELL_BATPRESZ"
+        }
+      ],
+      "name": "CELL_BATPRESZ",
+      "numbers": [
+        "18"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 7,
+          "section": "Pin Functions, SRN"
+        }
+      ],
+      "name": "SRN",
+      "numbers": [
+        "19"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 7,
+          "section": "Pin Functions, SRP"
+        }
+      ],
+      "name": "SRP",
+      "numbers": [
+        "20"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 5,
+          "section": "Pin Functions, BATDRV"
+        }
+      ],
+      "name": "BATDRV",
+      "numbers": [
+        "21"
+      ],
+      "type": "output"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 7,
+          "section": "Pin Functions, VSYS"
+        }
+      ],
+      "name": "VSYS",
+      "numbers": [
+        "22"
+      ],
+      "type": "input"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 7,
+          "section": "Pin Functions, SW2"
+        }
+      ],
+      "name": "SW2",
+      "numbers": [
+        "23"
+      ],
+      "type": "passive"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 6,
+          "section": "Pin Functions, HIDRV2"
+        }
+      ],
+      "name": "HIDRV2",
+      "numbers": [
+        "24"
+      ],
+      "type": "output"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 5,
+          "section": "Pin Functions, BTST2"
+        }
+      ],
+      "name": "BTST2",
+      "numbers": [
+        "25"
+      ],
+      "type": "power_in"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 6,
+          "section": "Pin Functions, LODRV2"
+        }
+      ],
+      "name": "LODRV2",
+      "numbers": [
+        "26"
+      ],
+      "type": "output"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 6,
+          "section": "Pin Functions, GND"
+        }
+      ],
+      "name": "GND",
+      "numbers": [
+        "27"
+      ],
+      "type": "ground"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 7,
+          "section": "Pin Functions, REGN"
+        }
+      ],
+      "name": "REGN",
+      "numbers": [
+        "28"
+      ],
+      "type": "power_out"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 6,
+          "section": "Pin Functions, LODRV1"
+        }
+      ],
+      "name": "LODRV1",
+      "numbers": [
+        "29"
+      ],
+      "type": "output"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 5,
+          "section": "Pin Functions, BTST1"
+        }
+      ],
+      "name": "BTST1",
+      "numbers": [
+        "30"
+      ],
+      "type": "power_in"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 6,
+          "section": "Pin Functions, HIDRV1"
+        }
+      ],
+      "name": "HIDRV1",
+      "numbers": [
+        "31"
+      ],
+      "type": "output"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 7,
+          "section": "Pin Functions, SW1"
+        }
+      ],
+      "name": "SW1",
+      "numbers": [
+        "32"
+      ],
+      "type": "passive"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 7,
+          "section": "Pin Functions, Thermal pad"
+        }
+      ],
+      "name": "Thermal pad",
+      "numbers": [
+        "EP"
+      ],
+      "type": "ground"
+    }
+  ],
+  "quality": {
+    "base_specs": 85,
+    "category_specs": 70,
+    "evidence": 95,
+    "identity": 100,
+    "overall": 88,
+    "pinout": 100
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 8,
+          "section": "7.3 Recommended Operating Conditions, ACN ACP VBUS"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 26,
+      "min": 0,
+      "name": "vbus_operating_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 8,
+          "section": "7.3 Recommended Operating Conditions, SRN SRP VSYS"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 23.15,
+      "min": 0,
+      "name": "vsys_operating_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 8,
+          "section": "7.3 Recommended Operating Conditions, BTSTn\u2013SWn"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 6.5,
+      "min": 0,
+      "name": "bootstrap_differential_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 8,
+          "section": "7.1 Absolute Maximum Ratings, input and system terminals"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 32,
+      "min": -0.3,
+      "name": "vbus_absolute_maximum",
+      "unit": "V"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e41ef289ce1de377d7b92bce609177d924e149099d9c4424d88f6b21ad57153f",
+          "method": "table",
+          "page": 8,
+          "section": "7.1 Absolute Maximum Ratings, TJ"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 150,
+      "min": -40,
+      "name": "junction_temperature_absolute_maximum",
+      "unit": "degC"
+    }
+  ],
+  "status": "candidate"
+}

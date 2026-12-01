@@ -2272,7 +2272,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2202011730_PANASONIC-ERA-2AEB3572X_C2075580.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5710e44f-4f30-59b3-96d7-031d70024f61")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a7ecc373-ecde-55fc-aba6-f3037bc3692c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"ERA-2AEB3572X"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "787362b8-c9ee-520a-8559-e589e5a236bd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"PANASONIC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eae73dae-c831-55ed-b837-2c5777a53aba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C2075580"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "68923f6f-3edf-5f55-98eb-19a23f994ffc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C2075580"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "791e131b-80a9-564d-a919-c6d09a862442")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "059b14ef-327c-4020-a930-476bd2740a5e")
@@ -3707,7 +3785,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308111507_Murata-Electronics-GRM1555C1H332GE01D_C3881585.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "78261a81-a343-5a4a-8ac9-881e25e4055e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "edb1220d-ced5-5adb-9e11-98085ddbe0e1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"GRM1555C1H332GE01D"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5fa6a93d-f6b3-587c-8910-dad72980cd53")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"Murata Electronics"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "277022de-5ae1-57bf-84dc-188e59766825")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C3881585"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c3d4c165-9ab0-5616-a439-696aa15c7f86")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C3881585"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8f93475d-200f-5582-9397-8de7d9676271")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "BPSU:AOS_DFN3x3A_8L_EP1_P"
 		(layer "F.Cu")
 		(uuid "0740eb37-62c9-4a02-b238-78fcf2913460")
@@ -5745,7 +5901,7 @@
 				)
 			)
 		)
-		(property "Value" "6.70k"
+		(property "Value" "6.65k"
 			(at 0 1.17 0)
 			(layer "F.Fab")
 			(uuid "967bff1d-3ecc-45bf-a358-daa8b0641af8")
@@ -5901,7 +6057,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2405061537_RESI-PTFR0402B6K65P9_C2692936.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "870ec284-6799-55c6-aa7f-b2c64220e9ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "32fadcbd-d9d6-596c-8629-c61e99bc6efb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"PTFR0402B6K65P9"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eedc3fac-6fe6-5474-af74-18f991b488b6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"RESI"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ec1f0aab-d98e-53c2-82ea-568d5a8967d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C2692936"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9a1a10db-fa47-5874-a800-f2f033a516b1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C2692936"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d6902f6-c00e-56d4-8eab-babd246e7b5e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_1206_3216Metric"
 		(layer "F.Cu")
 		(uuid "0ac76f2b-98f8-49ef-9f6a-9c675d9106c2")
@@ -8601,7 +8835,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2310251550_Sunlord-MWSA1004S-4R7MT_C408484.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e837223e-e5b4-5d84-9f40-25b9d30b3d25")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5c4a0146-d407-5ca1-b449-48e260a67b84")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"MWSA1004S-4R7MT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4934bda5-131c-5f34-9855-d1db8ed4e9fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"Sunlord"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "974085c5-378d-5e38-8386-64655294982f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C408484"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "44c946dd-a016-57db-817e-5f26c27889de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C408484"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "75273631-f19a-55d4-8be5-2ec480d529a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "0f64d236-d73f-4528-9ad8-cb773c4c3f0d")
@@ -15481,7 +15793,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF100JTCE_C25077.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "08599840-0954-5e90-a221-5f79a1f5b1ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Basic"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "624046b4-481f-5264-b37a-4c045ab2d890")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"0402WGF100JTCE"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "77dc3c89-7d87-5835-a951-da73acf4401b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "373c9dce-6e02-5040-acf1-f5445f42e03b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C25077"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "851bc538-7303-50ac-b7d0-4e6bf02bb6a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C25077"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6cf46839-ef76-5ed9-ac39-d2f01b9f64c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "2141370b-7be4-4b0e-bc24-ddac0e7b82b6")
@@ -22267,7 +22657,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF100JTCE_C25077.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "84432cd7-8d58-5594-af2d-17ba14dfc8e1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Basic"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6157e257-1882-5386-8d22-0a85e785a6fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"0402WGF100JTCE"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "97b7d2b1-a03d-58e5-8ac2-899d8ca9a2bf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "13630f1d-c255-5b0d-acd4-ddcce87501bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C25077"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c66540cd-3e25-5e79-89cf-8267da729475")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C25077"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5ccce35a-3430-5a9f-b7a2-1269ea8466f9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "2f8ca22b-558f-42eb-8ec6-a2d96bdde17a")
@@ -24653,7 +25121,59 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.ti.com/cn/lit/ds/symlink/bq25730.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "63eb1e9b-9078-5e57-ab75-94374b092fe6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b21a134c-8bd5-51d2-8790-89cb91588abb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C5219071"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "74bce8d9-ecd5-58d4-b8a2-55cdf832b6b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C5219071"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9b88bc60-a8cc-588b-95b2-aaf4c6081078")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Diode_SMD:D_SOD-882"
 		(layer "F.Cu")
 		(uuid "329d98b8-0515-44b6-a9be-e9d6774779f7")
@@ -25046,7 +25566,67 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2006101537_Nexperia-PESD15VS1UL-315_C552453.pdf"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ea5f174d-c07c-5811-a3fc-8df5e84cc392")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4ddd3abd-622b-5fb0-abba-d1b7ca731b17")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C552453"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ed255d0f-942c-5f84-aa98-f0aaed39c1a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C552453"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c1313215-2116-5810-9f26-bc749cc205e1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		))
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "34f26073-f84b-46f9-b8c7-89411247b272")
@@ -25297,7 +25877,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2205312300_UNI-ROYAL-Uniroyal-Elec-0402WGF8250TCE_C270580.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "62d9d724-c6ed-52ff-98ba-a3763c8787fb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6c21bd65-63e1-5919-b2ca-867c47d451c9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"0402WGF8250TCE"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "25042deb-93bc-595b-a854-d82925c88090")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "25d82954-50c2-5aaa-8da7-4a40646702b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C270580"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "582c862b-5834-514c-b157-4d45ab88bd8a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C270580"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bff8a881-1abc-5f12-bb89-a9fa7faeb9f0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "37e62f4e-c72a-4984-80ff-fd97bf98e156")
@@ -26887,7 +27545,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2205312300_UNI-ROYAL-Uniroyal-Elec-0402WGF8250TCE_C270580.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9f4add84-9ae9-577b-8523-82c9e72656fa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2f91749b-f9bf-5fcd-a85f-37387d974852")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"0402WGF8250TCE"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "60fe21dc-6928-568f-b033-34d17296a815")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "012f47d3-6c4c-5c92-8236-5422f644987f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C270580"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "76d53d24-7504-5607-95ea-562170ebdb15")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C270580"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e4da0db5-0236-54a9-a682-2a4a58a01939")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Diode_SMD:D_SOD-882"
 		(layer "F.Cu")
 		(uuid "3a1205af-e6b1-4b94-9b92-6ca6e802fdfd")
@@ -27270,7 +28006,67 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2411121020_Nexperia-PTVS5V5D1BLYL_C553450.pdf"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9fa160e7-17fa-5cb5-9423-305b54bc568b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c78ff844-0bc7-5c65-8ddb-dbd736902ac1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C553450"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5f5428b4-cf64-52c4-b3c0-b4fe5eff027a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C553450"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e41b6922-6835-5b44-9afa-dcfab2096b7a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		))
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "3a19469c-e935-483c-97c6-507d6f30e66b")
@@ -27878,7 +28674,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0402CG102J500NT_C53547.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "65914e7d-abb5-5899-8757-efdf05d56f57")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f197832f-5875-5b96-a2f6-51018c6ad0ed")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"0402CG102J500NT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0c5116be-ed34-59da-8b64-3a1b5628555e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"FH (Guangdong Fenghua Advanced Tech)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "467df038-eb1c-5d06-a393-99a510c7b91d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C53547"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aca6c435-dc5f-577b-89a0-5ec2350dd2ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C53547"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "98173947-dd4f-5411-9f72-0debba147659")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "3b03ba4e-3c94-4800-8e15-c9f50eded71f")
@@ -32363,7 +33237,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF100JTCE_C25077.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bdec1714-0ffc-5f1a-8766-f165dbae8127")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Basic"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "70416f42-582c-58b7-96c9-64a446deafa8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"0402WGF100JTCE"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef463916-1fc9-593a-831b-82f122929b4f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c1bdba99-9046-5027-bbfa-c439504a5c20")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C25077"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e649a089-8b16-5e5e-934d-e46753167f44")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C25077"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3cf9423a-a1b5-5dfa-826e-aa451a6d0abd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "44a8c800-bde1-4ae9-846b-efc1a636660b")
@@ -34224,7 +35176,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2205312300_UNI-ROYAL-Uniroyal-Elec-0402WGF8250TCE_C270580.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "841541f4-4a99-569e-b660-eab6db880979")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c7fbc7b9-f4ff-5789-8425-4b5139f887b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"0402WGF8250TCE"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1da3a9ce-560b-5b0e-848b-9de32afe9276")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "188c9697-af5f-5a95-ac61-02b9aa520237")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C270580"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6ac4481c-5bde-5e55-99a0-12bcd2c3a590")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C270580"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c71ba39b-53f8-5472-924f-cc6aaa48383b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "47b693ee-19d9-433d-9e3a-bd6daf966c6d")
@@ -34815,7 +35845,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Vishay-Intertech-TNPW040217K2BEED_C2075320.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "621b5308-a58e-5b94-b899-32bd93107ec6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dc80be27-8c1e-5b68-96d9-3ad67674c1cd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"TNPW040217K2BEED"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a405f347-1953-5a01-8806-812b5ef7765a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"Vishay Intertech"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4ef93a94-1099-5c95-9286-a0b61b984a7a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C2075320"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cf27fb7b-6e89-54ca-8ecc-05c87b7e3886")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C2075320"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d08b7ea-64be-5207-8abd-22ca1316028d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "48c6310c-b9d9-406e-8026-67ed1601385b")
@@ -36473,7 +37581,7 @@
 				)
 			)
 		)
-		(property "Value" "94.2k"
+		(property "Value" "93.1k"
 			(at 0 1.17 0)
 			(layer "F.Fab")
 			(uuid "33e9c30f-ea7b-4a51-a5fa-b783eb5845ed")
@@ -36629,7 +37737,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Vishay-Intertech-TNPW040293K1BEED_C2088785.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "408bd861-48e8-5456-88d0-c622cd6d11d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3dacc950-07d8-52a1-b38c-86e1b27b5ac2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"TNPW040293K1BEED"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8656034b-26a0-5744-8aaa-a51cbd3c03c1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"Vishay Intertech"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "45d1a066-0037-5f86-bb6e-15f1e89fd21a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C2088785"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8e72335a-fa66-5c8d-a141-ba9fb7a4ec53")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C2088785"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "28cbbea8-b90b-52bf-9c43-30e2f4d5dd45")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "BPSU:AOS_DFN3x3A_8L_EP1_P"
 		(layer "F.Cu")
 		(uuid "4ef653c4-7042-4ab2-b12f-c885e09158bd")
@@ -37658,7 +38844,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF499KTCE_C25122.pdf"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7cd12fc0-1430-5c51-a948-92b86ba8bd08")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "644f1a71-2d4a-5c7c-9e3d-c56aa1f47242")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"0402WGF499KTCE"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c3b7a8d1-5906-5227-b025-9551082d1bb3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "89827891-98ec-5a5d-b3a2-3ea6ac8d4c97")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C25122"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2e345f43-0ce8-57c5-bbdb-fbdb37c56b90")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C25122"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "946bff9b-b414-53df-b0a0-69f474c56daa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "501527ad-5f39-416d-a0a4-0c87810e76ca")
@@ -41428,7 +42692,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108182030_Murata-Electronics-GRM1555C1H222JA01D_C385029.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ab18d0a6-53f2-5c52-bb02-09632ec379f5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "250ab9e0-0139-56f7-aedc-7d8110dae9ed")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"GRM1555C1H222JA01D"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4f70f505-9a98-5daf-a915-94b94d1a6dbc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"Murata Electronics"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f15e0924-3024-5492-abae-865147828852")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C385029"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "46afb425-a88b-54f5-a942-9f97ae0e0c63")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C385029"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e951ba17-bccc-5919-a61a-9951de8c05f0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "5b8df13f-149a-490f-b741-9f23c01a1442")
@@ -43452,7 +44794,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.ti.com/cn/lit/gpn/tpd6s300a"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aead3e68-eb51-5d48-890a-3b35bea163e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e9cb04cf-26b1-544b-a822-600808b66543")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"TPD6S300ARUKR"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9d4cfa17-4eda-558c-80e9-d5d98f6693fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"Texas Instruments"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "268f31e4-33e4-5ff6-bf2c-0aac48326f59")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C2876380"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b2438241-2d25-5fb6-8698-0f29e51d9be8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C2876380"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "07c9e7ca-a88f-53ff-ae13-f769aa339976")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "62e0c78b-7245-4904-9b2d-2782d325687c")
@@ -44048,7 +45468,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2010201934_YAGEO-RT0402BRD07464RL_C705634.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "454916cb-717c-5464-add9-6db6b2c10028")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "469b32ed-9660-519e-8333-2536ba51b009")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"RT0402BRD07464RL"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "463ee5aa-cf0d-5418-a9f3-42742ee9678b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"YAGEO"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3c116fc4-037a-5e28-9f7b-5ee3d7f8cfa9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C705634"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "298d0edc-780c-5df2-9719-6d1f2f90df17")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C705634"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b9ae0740-7c47-50a2-9fb7-89ea46fb37a9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "66e9ad4a-8081-4296-a357-090de97930af")
@@ -46231,7 +47729,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108182030_Murata-Electronics-GRM1555C1H222JA01D_C385029.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e4698fed-8c7c-57b7-b1d9-df288cd35452")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "11d179bd-e716-53af-b093-b21696f8030b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"GRM1555C1H222JA01D"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c8810fc3-144f-50af-9294-c3c744b4fc21")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"Murata Electronics"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fcc86ac5-f9ec-5b9e-b158-d005297fe4a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C385029"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c4cfff11-204c-5c87-af7e-9d614814ee29")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C385029"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "48b3b5fd-22df-52aa-85a0-d26ece00d582")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Resistor_SMD:R_1206_3216Metric"
 		(layer "F.Cu")
 		(uuid "6ce92fea-3109-4478-8464-bef72e5f9cd5")
@@ -47725,7 +49301,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0402CG681J500NT_C301953.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e9193f19-d195-59fd-b80b-65224ab450f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ccfb575a-ab1b-5d00-aa15-8e218292d8ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"0402CG681J500NT"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8cb26a17-a598-5896-9d48-968bc112e195")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"FH (Guangdong Fenghua Advanced Tech)"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c2da827b-7648-527f-9bed-91e01683afc4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C301953"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "22cb0299-367f-5f62-a70e-82a0a6e33577")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C301953"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "466de033-433b-5bf7-b89a-244dd5999303")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "6fae1306-73f7-442f-aff3-cc2ea7639791")
@@ -47988,7 +49642,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bc2abfa3-117e-5a41-9c53-f36c141eb2dc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5626b5ef-dcbf-564c-af1d-84c7b0d98e43")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"TCC0402X7R105K160AT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2d7f7b8a-8d10-55a6-b9d3-64fc64f0bf00")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bb26185f-e851-5e6c-93ac-b4118dde0a67")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C49210445"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1422819b-f4c0-537e-b68e-4aa4036dfb6f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C49210445"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9059384d-333b-5a21-8476-4b1db93b4dc4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "6fb85cf1-c440-42e6-84d8-13b5d8740416")
@@ -49395,7 +51127,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2410121856_Murata-Electronics-GRM1555C1H332JE01D_C1518207.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "433daf89-0a39-55db-86bf-289cebc8bd20")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cbfec844-a692-5634-a6ac-945283712e6d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"GRM1555C1H332JE01D"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f356b63f-563d-5fc8-ac0b-e699b59de7b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"Murata Electronics"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "df223a7b-7152-599c-a1fe-3300eda776d8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C1518207"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a5c12d4-17d1-57d6-8481-b4ceb84ed63a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C1518207"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4d46fb4d-a8a9-50ee-bb10-dfcccfe300dd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "71e54911-6b98-46ca-bf42-ee4d4df79364")
@@ -52120,7 +53930,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2111031730_Murata-Electronics-GRM1555C1H472JE01D_C1518204.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2919920e-b43d-54ac-88e2-5643f5563df3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b2f4d7f5-19ab-5b7f-8424-c5a37c802641")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"GRM1555C1H472JE01D"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "369b8a60-d2ee-5142-bb07-aa30350bfa10")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"Murata Electronics"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a728dd46-0214-5e74-891e-5609a5b608bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C1518204"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "58e9619a-e77c-5e67-b168-c09eead0aadb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C1518204"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6439c6bb-1bed-57a8-a7a0-f9c3b13731b8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "78d9d9ef-fe90-4cef-b23d-8afb6211614c")
@@ -54189,7 +56077,7 @@
 				)
 			)
 		)
-		(property "Value" "18.8k"
+		(property "Value" "19.1k"
 			(at 0 1.17 0)
 			(layer "F.Fab")
 			(uuid "bc50d37e-8e20-4813-8aee-b3b9029b0814")
@@ -54345,7 +56233,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210190401_YAGEO-RT0402BRD0719K1L_C852587.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "55e1b42e-596c-5db1-be91-7738db8b9fdf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4f51eee8-44e6-5965-a3ff-9ab5af484071")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"RT0402BRD0719K1L"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9870dda3-2c6e-5500-b7f9-0a458a48f4ee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4f89900a-e2b5-5c3b-88a3-ae41e11eb287")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C852587"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5b7ff8bc-e549-560f-a8c4-4b460ff5bed5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C852587"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e471ddf-24fe-5eb7-9641-62806759c9c6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "7c207584-fdf8-4956-be5e-0d5e64ed47dc")
@@ -57292,7 +59258,97 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.ti.com/cn/lit/gpn/hdc1080"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f1a5338c-74fc-5792-afcb-4cd79d48c905")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "405eb7c1-22f1-58de-a3d1-1a0c2e5a6137")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"HDC1080DMBR"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "49d25935-7a7b-5952-942a-2d065fffc32c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"Texas Instruments"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0a1774c8-0154-5c17-b41e-61d653a2a57e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C82227"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a22d685a-e792-5a8d-9d28-62e637b94325")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C82227"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2e949b08-ad6f-5a08-83e8-3a17fdf1c558")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		))
 	(footprint "BPSU:MountingHole_3.2mm_M3_Nut_Keepout6.6"
 		(locked yes)
 		(layer "F.Cu")
@@ -62263,7 +64319,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0402CG221J500NT_C39122.pdf"
+			(at 0 0 135)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "67d15c4c-7094-5d7b-87b2-0c89e0d53776")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 135)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cfa48c2c-f2b9-5a5c-8aec-bc27534df31c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"0402CG221J500NT"
+			(at 0 0 135)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c6d1fb4e-1f47-5b52-9768-3e072a59ba4f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"FH (Guangdong Fenghua Advanced Tech)"
+			(at 0 0 135)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "72b52152-ed33-5ba7-9f64-99d9ca3880e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C39122"
+			(at 0 0 135)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "86c6390b-ac23-511c-89f1-5d16046783bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C39122"
+			(at 0 0 135)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "45353c42-f51f-5e14-af4e-b2e93cd65366")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "BPSU:MountingHole_3.2mm_M3_Nut_Keepout6.6"
 		(locked yes)
 		(layer "F.Cu")
@@ -66518,7 +68652,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0402CG102J500NT_C53547.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f5396d1e-e9e8-538b-a920-c281891d986c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bda8753a-3694-563b-bebe-e40a54d89d8e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"0402CG102J500NT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e155f9c0-e26c-5ae9-a5b5-d62f00a864a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"FH (Guangdong Fenghua Advanced Tech)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "babb37aa-70c7-5742-affe-cb2ce22bc237")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C53547"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "542a604c-9925-5526-9deb-1e1122fbdce7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C53547"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0fca9b8b-c110-5243-9ff8-aed78ab15f80")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "941a64ce-0c99-4300-b381-9689446df125")
@@ -66747,7 +68959,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210181700_YAGEO-RT0402BRD0795K3L_C852959.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c042ccac-c3fb-55d1-bdf7-0f0d212a5ad1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "151e5143-d9c1-5b5b-90b8-7130506e4a39")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"RT0402BRD0795K3L"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "42ac1828-e5ce-543d-8c13-4e0eeff3f385")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"YAGEO"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3677dcdb-c5ed-598c-9962-732617c01714")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C852959"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2c8b3562-6819-545a-8438-c4ef121b3531")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C852959"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a4915f09-4137-5614-98a3-363a0fed90a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "96b2ed8a-7c38-4ee3-9762-ad77c20c6578")
@@ -66978,7 +69268,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF100JTCE_C25077.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3cc75fe6-0168-5015-b98f-94c1566340ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Basic"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4f720253-8993-5911-99d1-3bff32f7ad81")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"0402WGF100JTCE"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5771a2ea-121d-5031-8849-bb3e6e22c813")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9d6daf19-9fa7-5008-b935-9848661985d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C25077"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "32c50448-db91-599a-978e-af50464f7e94")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C25077"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d58902e8-9745-5df4-9067-afe58f02cbc1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "974b6169-3e84-4f9b-b122-99501725a914")
@@ -67608,7 +69976,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108182030_Murata-Electronics-GRM1555C1H222JA01D_C385029.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "52740254-a535-5929-b804-949b7f676203")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ae8036e8-bd83-5b0c-9d3c-4caa8039670e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"GRM1555C1H222JA01D"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c7b65376-47fc-5fe8-ab53-2d4b86e52075")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"Murata Electronics"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cb657263-169c-5d16-8ee6-15f0c88ca4c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C385029"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "843e9d01-9760-5f9b-829a-a3f586803672")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C385029"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c82bebd7-d554-579a-9b01-bd0db70ddc1a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "99ed70b9-a6fc-4f50-ace1-2a75c776a06a")
@@ -72267,7 +74713,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			""
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3f451227-5f9e-535a-af3a-af7eeba0426b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "910a6988-4527-59ad-a6cd-9556458474fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"TCC0402X7R105K160AT"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "134f1171-926b-5f09-9450-d2424a42ee6b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"CCTC"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b4eddc28-3db3-54c9-ba2f-25e19aa15240")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C49210445"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3386a12d-3ce8-5bef-beaf-38e3034d8f02")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C49210445"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6c511704-9c17-5935-a5ed-6469e3188fba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "a799b816-4c2d-4c82-a4bf-524e30cadf90")
@@ -72486,7 +75010,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2012221940_YAGEO-RT0402BRD072K49L_C852700.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3fe2570c-9764-50ee-9b45-8a98301063c1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6e253637-cc82-558b-b7c6-5d3d57ebd746")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"RT0402BRD072K49L"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "39e699f2-935f-5b79-991b-5f7947bb5a76")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"YAGEO"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "779408ce-ae9c-5377-bcba-58e812ed0bdd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C852700"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "350af23d-da43-5814-b117-15441aceec53")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C852700"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2eaf4bf5-3f42-5cb4-85d1-b60189ea308f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "a7ad6dcb-eb30-49fd-a6cc-f47764bc7c70")
@@ -74227,7 +76829,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2202011800_PANASONIC-ERA-2AEB2212X_C2076266.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d1b3a3ef-1cb3-5485-a4fb-287792e41c03")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8909eb28-0bd1-59b7-bdc3-5b4dcac55295")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"ERA-2AEB2212X"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5f0ab86f-b3da-5040-bf73-898944d5bb5d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"PANASONIC"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "abea7494-4cff-5350-858c-e6335cf0a60b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C2076266"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "51baa588-1378-5ab8-b0c7-505f909a1bce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C2076266"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d6c7230f-41a9-5a94-8fd5-258d66cb661d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "ab4ee3a6-896d-4a75-8d5c-032c0247e869")
@@ -74448,7 +77128,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2012221940_YAGEO-RT0402BRD072K49L_C852700.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ca73b23e-759b-56d1-a8d3-8997c3baf9c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "edd46cfa-d975-511f-bfd1-b6f9c7916306")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"RT0402BRD072K49L"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "80ee5901-8b81-59de-82b3-01cbd95e50e6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"YAGEO"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c26656a3-f1c9-503d-842f-923e2db73ad8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C852700"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d7b4235b-4bb6-5dbf-918c-268f8101154d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C852700"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c1d995c4-3926-5aa9-aa07-8f2eb4f50a16")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "ac62ffb5-97f2-453e-8980-5494dc7d6e57")
@@ -75500,7 +78258,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF100JTCE_C25077.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9f90d90c-5f66-5d5f-9190-330e46f42abf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Basic"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "387c2b23-5ea6-5992-a5b0-8dabfa0f42d8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"0402WGF100JTCE"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bf511af7-7241-5085-ab1e-b78ccba61aa9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f841f9a0-bd31-5b25-ac84-8dea558efa57")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C25077"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ee939e5e-cf28-5d8d-a29f-d8dc6b4ee62d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C25077"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "da313db3-cb48-5a28-985e-0c8855783fa2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "afb95854-415d-4774-b7b1-035573b4b460")
@@ -76409,7 +79245,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF100JTCE_C25077.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9ba67cad-fee6-554c-8903-30f92f4c245f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Basic"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ff00dd64-f68e-541b-b07d-f3255cb9bc78")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"0402WGF100JTCE"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a305e862-b435-503c-b26b-4dbf3d0642b8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0cbe8583-7040-51da-9337-f488c578b988")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C25077"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7a701841-bebe-5ac1-8895-647ed92f657d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C25077"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dc484d38-4fab-5890-b2b2-edaaebe4ba48")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "b215ab8b-4d9d-4e60-82d6-96802f70fc73")
@@ -77284,7 +80198,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF220KTCE_C25101.pdf"
+			(at 0 0 135)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6001f938-a31f-55be-b9a0-9724a0fb0180")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 135)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "828f5031-b3a9-5429-ab04-7b0589e6073a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"0402WGF220KTCE"
+			(at 0 0 135)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "74305392-b29b-540c-941f-c6bb83988b5f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 135)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eb47ab14-3fda-5042-95e2-eea7d1380e75")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C25101"
+			(at 0 0 135)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8868256a-ee19-5fd2-9d6b-ee9a2201d0e2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C25101"
+			(at 0 0 135)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cf017efe-a362-50ef-823d-0570fe736406")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "b48a7f15-0aec-46dd-81bb-917d170eff0b")
@@ -79050,7 +82042,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1ddd4f4e-d724-5b37-ae53-78edfc04d596")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "81172d57-9e43-5a73-a5f8-38010769220f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"TCC0402X7R105K160AT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "69802321-f3ee-5a65-8721-41367a39f9db")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3996572c-1daa-5e4e-9f98-7b76eefa92a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C49210445"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d34d670-1812-5753-af1d-d0e6b21beaca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C49210445"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6ef7ab49-400e-55a7-af5a-921a029a6462")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "b9f3b8dc-b6cb-497c-89d7-5903eca55401")
@@ -85155,7 +88225,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF100JTCE_C25077.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1b1f1c50-3751-55f2-b24c-c86e718ae113")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Basic"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5d53578a-b696-5ddf-8b9f-3f327327a005")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"0402WGF100JTCE"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "98c45e10-205e-56c1-a224-a3e3a8e60d3c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d43cca81-e98f-56de-baa5-a432f4427179")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C25077"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4bab0e97-d7ad-553c-a677-a6669cf3c2fa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C25077"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "775dee0e-10cf-5fce-81ca-35fe55881fdd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "c37f6e88-d910-4b31-bb13-6fb3d1464b18")
@@ -85393,7 +88541,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0402CG221J500NT_C39122.pdf"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e18e415f-b824-50c9-b0a4-27744b87ead8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3cf3473b-91ec-5e4c-9abf-7b14539c8b19")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"0402CG221J500NT"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1038dbcf-d831-5a2a-90d2-daf9c5a7a6fa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"FH (Guangdong Fenghua Advanced Tech)"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1ae229de-c543-579d-ab5d-7ed43084b10e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C39122"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e2771195-6ce4-5e63-8796-c1910bbe1b86")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C39122"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af56a3a1-6d25-519d-9bf4-5822c23f79d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "BPSU:ST_LQFP32_7x7mm_P0.8mm"
 		(locked yes)
 		(layer "F.Cu")
@@ -88738,7 +91964,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2312041157_Texas-Instruments-INA226AIDGSR_C49851.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "14b32a54-4347-5d00-83a9-e98a6accee13")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5f19b095-86e0-5518-bbde-8ac6235c838f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"INA226AIDGSR"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bb54ebad-5b11-550b-ba24-7c5d650bec18")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"Texas Instruments"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d28339ba-7313-5cbf-94ce-eda9e35e4659")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C49851"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a5aeccac-cd38-53f4-91df-cfd806c630df")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C49851"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7a35f02-fa1d-5029-956b-1e8f8a4f71fb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "cca6d112-ffc1-4591-869d-147edef8b7bf")
@@ -91753,7 +95057,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF499KTCE_C25122.pdf"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c2835525-0359-5d1f-bb44-86f1f6909bf3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3236285b-7f17-5144-84aa-83184360425f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"0402WGF499KTCE"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1cfb34fc-4331-51e8-ba19-d0076c5e74ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ec06ec62-b97e-5444-8c89-28071108a72a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C25122"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b7a35694-5536-552e-82b0-4a819b4fe3e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C25122"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "48b835f6-cda0-52ca-9177-a6342c83352e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Package_SO:TSSOP-10_3x3mm_P0.5mm"
 		(layer "F.Cu")
 		(uuid "d0e25cf0-32e2-4219-8205-0784547bd375")
@@ -92181,7 +95563,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2312041157_Texas-Instruments-INA226AIDGSR_C49851.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6cb3413e-2b12-5098-9a4a-326170bd1c51")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2a5a183b-953c-530f-b144-897092c55203")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"INA226AIDGSR"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "32fbac20-c7f9-509f-b028-1da45552521d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"Texas Instruments"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b7ef35ec-66a2-5d0e-8ef4-7053cdeb3c7f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C49851"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "691547d0-a9cc-5541-905d-c19003e5fa55")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C49851"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "71696134-3142-5200-a2dc-6c52bf9d1124")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Connector_AMASS:AMASS_XT30U-F_1x02_P5.0mm_Vertical"
 		(locked yes)
 		(layer "F.Cu")
@@ -94861,7 +98321,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2409272231_YAGEO-CC0402KRX7R7BB473_C106260.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "66ed5772-a006-5ef6-bd8e-c5939e0f5893")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "86d6bafb-7ad2-5513-9caf-beb1bc38dc1e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"CC0402KRX7R7BB473"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7e68d730-bbfb-5b15-8331-a13e6f2b9dc3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "46f39918-6256-51c7-9359-549c8f039b9a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C106260"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3014e353-515b-584d-97b2-bb10c4cb695b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C106260"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f86ef75a-d271-5373-b4ba-fcabcf63fd06")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Diode_SMD:D_SOD-882"
 		(layer "F.Cu")
 		(uuid "d8899a42-7a6d-479d-958c-320c30e9d909")
@@ -95234,7 +98772,67 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2407241031_Nexperia-PESD12VS1UL-315_C456142.pdf"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "69269bd0-24a2-5054-8355-749a1ef003a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b643f6f6-e1d1-58c4-a3ad-fa9fdde41caa")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C456142"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "edf6a848-bd17-5c4e-9f58-593afc5bcab7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C456142"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "291683d1-ee8e-5b17-b7ec-fa965dee7902")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		))
 	(footprint "BPSU:Texas_DQK0006C_WSON-6_2x2mm"
 		(layer "F.Cu")
 		(uuid "dbb1e6b0-5097-44cd-b2d0-fe341facdff3")
@@ -96265,7 +99863,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108182030_Murata-Electronics-GRM1555C1H222JA01D_C385029.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7addc986-bedb-5244-baf7-4598c7c7ca0b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "48fdbc53-f72f-5eec-9dd4-81a996cb7371")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"GRM1555C1H222JA01D"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d3533341-e621-5670-a845-81a7b0af122d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"Murata Electronics"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "549815f5-6c86-513d-a989-481bb9a04cb1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C385029"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a5845dbf-d149-5317-8c57-2f7658d8f0bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C385029"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e2bbd345-2fec-5d6c-84ad-c4fa2154e249")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "BPSU:Texas_DQK0006C_WSON-6_2x2mm"
 		(layer "F.Cu")
 		(uuid "df4fad5a-50bf-4630-8d32-a7ec6e640654")
@@ -96935,7 +100611,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0402CG150J500NT_C1548.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "431db75b-6f20-5fe7-80c3-e95a863c637e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Basic"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3b90c6ca-2905-595d-acc4-aac110089cbc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"0402CG150J500NT"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7d0ba13b-91a9-547e-ae10-a7d3bf3444c6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"FH (Guangdong Fenghua Advanced Tech)"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "591f9b80-1257-5e02-91f2-3ba2b8a64dae")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C1548"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "25446b73-850d-5dbe-b8a2-d38cc1c43ec9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C1548"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2f2f673f-0fdb-54b9-9add-9b8be93c3a16")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "e343a4fd-6c4b-4dd5-9595-902f8c34926e")
@@ -98005,7 +101759,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2409272231_YAGEO-CC0402KRX7R7BB473_C106260.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "edc6236f-b182-5c17-a3dd-bcfc989f697b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f36c7b46-8e1a-5381-a3db-5ffb75ea1534")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"CC0402KRX7R7BB473"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "039549f0-6739-510a-9baf-8d0cefc7ec72")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f6d535c2-5c32-5144-9643-bd83eff16ce5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C106260"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "215eeaf6-4e40-5dda-85c2-b2925dbebf8d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C106260"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bea49646-8371-5b2f-aa96-a1cb586317f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "e4eea6f2-c8af-4df8-8927-cdd4d238d8ab")
@@ -98233,7 +102065,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308111507_Murata-Electronics-GRM1555C1H332GE01D_C3881585.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8ec88538-beb5-5374-be47-5e06f8820897")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f89d3130-c636-5ffa-9bd2-36a9c418e62e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"GRM1555C1H332GE01D"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "18a33fa7-a14f-5533-bd96-f3b75cc2f4b5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"Murata Electronics"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "960841a1-0655-51ba-adb6-f6532ea4d949")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C3881585"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e6088bf5-39fa-5819-b484-ca537b0863d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C3881585"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bbb67cc8-929e-55a1-be91-ed93b1d3fff6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "e5aae4d6-247f-4200-8d88-2e930ba2d6d0")
@@ -98468,7 +102378,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2010201934_YAGEO-RT0402BRD07464RL_C705634.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af08836f-ce97-55dc-a220-3a5f219fefa3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6d9a9620-b5f0-5f91-bfd3-8d367dc84f04")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"RT0402BRD07464RL"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef4d099d-c1a6-5730-93b1-18faf71c61eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"YAGEO"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7612c654-4c12-5a9c-8478-4b95662a931f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C705634"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "398fe457-8d8a-59b3-839d-0dfa9bd42a08")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C705634"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "68dc16d3-ccbe-5e6b-ab95-a7bec481c2c1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "e6e1b1c9-b097-4e64-be9f-648a3db17a01")
@@ -101053,7 +105041,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF100JTCE_C25077.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b37879db-501a-595d-b35e-8796d1d71298")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Basic"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a0bd7dee-c9dc-5aee-b1d7-7b16e178fc5d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"0402WGF100JTCE"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c1860308-33f5-5bf1-a6ea-443a64667a98")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "31c5439b-b7c5-5a00-8188-e821736a7b98")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C25077"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9efb049f-a4a4-547c-8f57-1339c6413b5a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C25077"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6eb9ecde-e779-5e3d-95ef-6e64189febeb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "ee9d6716-1526-48bc-ab6f-41f840f2bc62")
@@ -101297,7 +105363,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-CC0402KRX7R9BB333_C106862.pdf"
+			(at 0 0 135)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ce6f32e2-2caf-55d7-9505-64a36e1d7535")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 135)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "16047bd0-a759-5d47-a400-ad86e5440465")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"CC0402KRX7R9BB333"
+			(at 0 0 135)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "75ed697a-1e5f-5311-8a97-485edd028283")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"YAGEO"
+			(at 0 0 135)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bcb421a5-1e00-5936-9c1f-b26a93c1184b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C106862"
+			(at 0 0 135)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "74b7d27e-c31e-5059-96f5-0ede4b97057b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C106862"
+			(at 0 0 135)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9aeca6c7-5ea2-59f2-88b1-5322beee4ca7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Package_SO:TSSOP-10_3x3mm_P0.5mm"
 		(layer "F.Cu")
 		(uuid "ef35b4d6-aa78-41d6-9669-7bd862191386")
@@ -101734,7 +105878,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2312041157_Texas-Instruments-INA226AIDGSR_C49851.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5a63f030-1df0-5e94-8779-d8c7dbd32b6b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7f7011ab-da94-5a16-8abc-2fc111799137")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"INA226AIDGSR"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1440b936-be94-56f5-9487-3677302f502a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"Texas Instruments"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0bda9295-0a25-5f0f-8e14-93d8811786f5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C49851"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "535536f4-c364-5a99-9a86-e27cd35bff3a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C49851"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e94f8709-b579-5cc5-a403-7258acc76d2c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "BPSU:AOS_DFN3x3A_8L_EP1_P"
 		(layer "F.Cu")
 		(uuid "f08b9c5c-9de9-497e-924f-46f284d91617")
@@ -103081,7 +107303,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF100JTCE_C25077.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8f10f120-f909-50b9-bffe-77c3d047a395")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Basic"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "559fb2d7-d825-5808-a2e2-61469e761cb3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"0402WGF100JTCE"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "50166a6c-9c20-56e5-b0cb-7ffc5bdcecf3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fa75d48c-4445-56c3-8043-42d4529f7e23")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C25077"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4123a7c0-19e9-58fd-9cdf-616e9b5310c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C25077"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f821258e-3c61-59f2-af2e-aaf0c65014a9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "f6502541-a0b4-4aa2-ac27-c7593a4fd2d8")
@@ -103367,7 +107667,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2410121856_Murata-Electronics-GRM1555C1H332JE01D_C1518207.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2e90ff38-30cb-5ba0-a544-22cb242ba5c1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5e9842e5-5a7a-5c37-9fe6-984cc404d69d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"GRM1555C1H332JE01D"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2dd5859e-15e8-53f6-9f77-72d0fd693b80")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"Murata Electronics"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "53853452-4f80-5d40-8b0c-5cbcc4e13fcc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C1518207"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4b847312-5a8c-5c3d-915d-3707df81e454")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C1518207"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7cc4524e-5a79-5263-ad46-434e5471500a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "f750e39d-a65e-4bb7-839b-f86e42dfa9c0")
@@ -103623,7 +108001,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-CC0402KRX7R9BB333_C106862.pdf"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4fa87bae-b38d-5a99-9964-a153b54f9a98")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f342e5e7-7ac8-5e95-a11f-578debb1aa97")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"CC0402KRX7R9BB333"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a9bc6d40-cb85-5954-a274-d99fd73b226e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"YAGEO"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0f3cade3-1f17-530a-8f4f-9d96a455477e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C106862"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "037a2cfb-628b-570d-9b1d-a6cc63f0a657")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C106862"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "222d0bba-0df2-525c-8309-87e3777d4f19")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "f95f6fc8-7b70-4d13-90f0-82b3bbf4d913")
@@ -106313,7 +110769,7 @@
 				)
 			)
 		)
-		(property "Value" "18.8k"
+		(property "Value" "19.1k"
 			(at 0 1.17 0)
 			(layer "F.Fab")
 			(uuid "d7b78f00-8d0a-4445-bd50-89f889888e36")
@@ -106469,7 +110925,85 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
+	
+		(property
+			"JLCPCB Datasheet"
+			"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210190401_YAGEO-RT0402BRD0719K1L_C852587.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9f78d7ca-ab71-5cbb-b554-8436d7a1ab2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"JLCPCB Part Type"
+			"Extended"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "296f5ff9-f378-50c5-9dc2-8b28c5a6e680")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer Part Number"
+			"RT0402BRD0719K1L"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "38cfcf62-af37-5176-8e2a-18487089bcad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Manufacturer"
+			"YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bab0b76a-e935-58db-b53a-90293c8a2bc1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C852587"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4e309b69-9910-5b22-9fe4-aceb75c6676b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC Part #"
+			"C852587"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f3d87e84-3815-53b3-8c8f-ebe4d1a40018")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "fe194a1c-5920-40f8-87b3-ec1eed483012")

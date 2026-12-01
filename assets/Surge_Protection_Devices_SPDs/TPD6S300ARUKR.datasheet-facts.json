@@ -1,0 +1,506 @@
+{
+  "application_notes": [
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "table",
+          "page": 30,
+          "section": "Tape and Reel Information, exact device row"
+        }
+      ],
+      "text": "The exact TPD6S300ARUKR order code uses pin-1 tape orientation Q2."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "prose",
+          "page": 4,
+          "section": "Pin Functions"
+        }
+      ],
+      "text": "VBIAS requires an ESD support capacitor. RPD_G1 and RPD_G2 may strap to their corresponding connector CC nodes for dead-battery Rd."
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "prose",
+          "page": 5,
+          "section": "Pin Functions"
+        }
+      ],
+      "text": "Unused pins 16 and 17 and the thermal pad connect to ground."
+    }
+  ],
+  "categories": [],
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "table",
+          "page": 29,
+          "section": "Package Option Addendum, exact orderable device"
+        }
+      ],
+      "family_members": [
+        "TPD6S300ARUKR"
+      ],
+      "package_variant": "RUK0020B",
+      "requested_mpn": "TPD6S300ARUKR",
+      "status": "exact"
+    },
+    "manufacturer": "Texas Instruments",
+    "pages": 36,
+    "path": "TPD6S300ARUKR.pdf",
+    "sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61"
+  },
+  "extracted_at": "2026-12-01T14:24:34.162461+00:00",
+  "extractor_version": "manual-manufacturer-review",
+  "manufacturer": "Texas Instruments",
+  "missing": [
+    "Short-to-VBUS clamping, IEC ESD results, and capacitance depend on the fixture and pin being stressed; see section 7.6.",
+    "No board-level ESD, short-to-VBUS, or operating margin measurement is established by this review."
+  ],
+  "mpn": "TPD6S300ARUKR",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "TPD6S300ARUKR"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "table",
+          "page": 33,
+          "section": "RUK0020B package outline"
+        }
+      ],
+      "exposed_pad": true,
+      "manufacturer_name": "RUK0020B",
+      "package_body": {
+        "height_mm": 0.8,
+        "length_mm": 3,
+        "width_mm": 3
+      },
+      "pin_count": 21,
+      "pitch_mm": 0.4
+    }
+  ],
+  "pins": [
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "table",
+          "page": 4,
+          "section": "Pin Functions, C_SBU1"
+        }
+      ],
+      "name": "C_SBU1",
+      "numbers": [
+        "1"
+      ],
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "table",
+          "page": 4,
+          "section": "Pin Functions, C_SBU2"
+        }
+      ],
+      "name": "C_SBU2",
+      "numbers": [
+        "2"
+      ],
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "table",
+          "page": 4,
+          "section": "Pin Functions, VBIAS"
+        }
+      ],
+      "name": "VBIAS",
+      "numbers": [
+        "3"
+      ],
+      "type": "passive"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "table",
+          "page": 4,
+          "section": "Pin Functions, C_CC1"
+        }
+      ],
+      "name": "C_CC1",
+      "numbers": [
+        "4"
+      ],
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "table",
+          "page": 4,
+          "section": "Pin Functions, C_CC2"
+        }
+      ],
+      "name": "C_CC2",
+      "numbers": [
+        "5"
+      ],
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "table",
+          "page": 4,
+          "section": "Pin Functions, RPD_G2"
+        }
+      ],
+      "name": "RPD_G2",
+      "numbers": [
+        "6"
+      ],
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "table",
+          "page": 4,
+          "section": "Pin Functions, RPD_G1"
+        }
+      ],
+      "name": "RPD_G1",
+      "numbers": [
+        "7"
+      ],
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "table",
+          "page": 4,
+          "section": "Pin Functions, GND"
+        }
+      ],
+      "name": "GND",
+      "numbers": [
+        "8"
+      ],
+      "type": "ground"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "table",
+          "page": 4,
+          "section": "Pin Functions, FLT"
+        }
+      ],
+      "name": "FLT",
+      "numbers": [
+        "9"
+      ],
+      "type": "output"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "table",
+          "page": 4,
+          "section": "Pin Functions, VPWR"
+        }
+      ],
+      "name": "VPWR",
+      "numbers": [
+        "10"
+      ],
+      "type": "power_in"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "table",
+          "page": 4,
+          "section": "Pin Functions, CC2"
+        }
+      ],
+      "name": "CC2",
+      "numbers": [
+        "11"
+      ],
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "table",
+          "page": 4,
+          "section": "Pin Functions, CC1"
+        }
+      ],
+      "name": "CC1",
+      "numbers": [
+        "12"
+      ],
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "table",
+          "page": 4,
+          "section": "Pin Functions, GND"
+        }
+      ],
+      "name": "GND",
+      "numbers": [
+        "13"
+      ],
+      "type": "ground"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "table",
+          "page": 4,
+          "section": "Pin Functions, SBU2"
+        }
+      ],
+      "name": "SBU2",
+      "numbers": [
+        "14"
+      ],
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "table",
+          "page": 4,
+          "section": "Pin Functions, SBU1"
+        }
+      ],
+      "name": "SBU1",
+      "numbers": [
+        "15"
+      ],
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "table",
+          "page": 5,
+          "section": "Pin Functions, NC"
+        }
+      ],
+      "name": "NC",
+      "numbers": [
+        "16"
+      ],
+      "type": "no_connect"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "table",
+          "page": 5,
+          "section": "Pin Functions, NC"
+        }
+      ],
+      "name": "NC",
+      "numbers": [
+        "17"
+      ],
+      "type": "no_connect"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "table",
+          "page": 5,
+          "section": "Pin Functions, GND"
+        }
+      ],
+      "name": "GND",
+      "numbers": [
+        "18"
+      ],
+      "type": "ground"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "table",
+          "page": 5,
+          "section": "Pin Functions, D2"
+        }
+      ],
+      "name": "D2",
+      "numbers": [
+        "19"
+      ],
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "table",
+          "page": 5,
+          "section": "Pin Functions, D1"
+        }
+      ],
+      "name": "D1",
+      "numbers": [
+        "20"
+      ],
+      "type": "bidirectional"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "table",
+          "page": 5,
+          "section": "Pin Functions, Thermal Pad"
+        }
+      ],
+      "name": "Thermal Pad",
+      "numbers": [
+        "EP"
+      ],
+      "type": "ground"
+    }
+  ],
+  "quality": {
+    "base_specs": 85,
+    "category_specs": 70,
+    "evidence": 95,
+    "identity": 100,
+    "overall": 88,
+    "pinout": 100
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "table",
+          "page": 4,
+          "section": "Pin Functions, VPWR"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 4.5,
+      "min": 2.7,
+      "name": "supply_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "table",
+          "page": 7,
+          "section": "7.6 Electrical Characteristics, VOVPCC"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 6.2,
+      "min": 5.75,
+      "name": "cc_overvoltage_trip",
+      "typ": 6,
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "e0f3f108e67f29d98d52828cbf69ec744f054a902767e3662ff2e1f258bf5b61",
+          "method": "table",
+          "page": 8,
+          "section": "7.6 Electrical Characteristics, VOVPSBU"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 4.7,
+      "min": 4.35,
+      "name": "sbu_overvoltage_trip",
+      "typ": 4.5,
+      "unit": "V"
+    }
+  ],
+  "status": "candidate"
+}
