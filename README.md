@@ -20,14 +20,4 @@ flowchart LR
   MCU --> Monitoring[Current and environmental monitoring]
 ```
 
-## Hardware projects
-
-| Board | Purpose | Design | Simulation |
-| --- | --- | --- | --- |
-| rev1 | Battery-backed supply and load control | [KiCad project](hardware/rev1/bpsu.kicad_pro) | — |
-
-### rev1 - battery-backed supply and load control
-
-Rev1 integrates the USB-C PD input, battery power path, regulators, and protected outputs. The controller is designed to sequence loads and shed nonessential outputs during a source interruption.
-
 The [firmware](software/fw/) covers autonomous startup and board diagnostics. The [mechanical sources](mechanical/) include the [5S3P battery assembly](mechanical/battery_5s3p/).
