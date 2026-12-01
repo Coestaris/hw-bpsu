@@ -131,17 +131,17 @@
 		(layer "F.Fab")
 		(uuid "d628a310-9941-4701-9ed1-0896e4b2c651")
 	)
-	(pad "" np_thru_hole rect
+	(pad "" np_thru_hole oval
 		(at -3.15 -9.6)
-		(size 0.9 2)
-		(drill oval 0.6 1.7)
+		(size 1.2 2.2)
+		(drill oval 1.2 2.2)
 		(layers "*.Cu" "*.Mask")
 		(uuid "85f78e23-b72d-4754-a256-e1048071eaf3")
 	)
-	(pad "" np_thru_hole rect
+	(pad "" np_thru_hole oval
 		(at 10.35 -9.6)
-		(size 0.9 2)
-		(drill oval 0.6 1.7)
+		(size 1.2 2.2)
+		(drill oval 1.2 2.2)
 		(layers "*.Cu" "*.Mask")
 		(uuid "9285440d-69b8-4b43-bcb5-488f896d3a45")
 	)

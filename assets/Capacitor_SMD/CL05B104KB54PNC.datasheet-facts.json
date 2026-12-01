@@ -1,0 +1,238 @@
+{
+  "categories": [
+    "capacitor"
+  ],
+  "category_facts": {
+    "capacitor": {
+      "dielectric": "X7R"
+    }
+  },
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a15320e1c476a6411d0abd6aaac7d9c5ad2106f3f6912ae4d725a8b0f4e48da5",
+          "method": "table",
+          "page": 1,
+          "section": "B. Samsung Part Number"
+        }
+      ],
+      "family_members": [
+        "CL05B104KB54PNC"
+      ],
+      "package_variant": "0402",
+      "requested_mpn": "CL05B104KB54PNC",
+      "status": "exact"
+    },
+    "manufacturer": "Samsung Electro-Mechanics",
+    "pages": 36,
+    "path": "CL05B104KB54PNC.pdf",
+    "sha256": "a15320e1c476a6411d0abd6aaac7d9c5ad2106f3f6912ae4d725a8b0f4e48da5"
+  },
+  "extracted_at": "2026-11-30T20:17:05.072604+00:00",
+  "extractor_version": "1.0",
+  "manufacturer": "Samsung Electro-Mechanics",
+  "missing": [
+    "The manufacturer does not number the two interchangeable end terminations.",
+    "No guaranteed exact-part capacitance at applied DC bias or exact-part aging rate is specified.",
+    "No tabulated exact-part ESR, ESL, self-resonant frequency or ripple-current rating was identified.",
+    "No separately specified surge-voltage rating or exact-part circuit model is included."
+  ],
+  "mpn": "CL05B104KB54PNC",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "CL05B104KB54PNC"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a15320e1c476a6411d0abd6aaac7d9c5ad2106f3f6912ae4d725a8b0f4e48da5",
+          "method": "table",
+          "page": 1,
+          "section": "A. Dimension"
+        }
+      ],
+      "manufacturer_name": "0402",
+      "package_body": {
+        "height_mm": 0.5,
+        "length_mm": 1.0,
+        "width_mm": 0.5
+      },
+      "pin_count": null
+    }
+  ],
+  "pins": [],
+  "quality": {
+    "base_specs": 90,
+    "category_specs": 85,
+    "evidence": 90,
+    "identity": 100,
+    "overall": 88,
+    "pinout": 80
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "measurement_frequency",
+          "unit": "Hz",
+          "value": 1000
+        },
+        {
+          "operator": "=",
+          "parameter": "ac_test_voltage",
+          "unit": "Vrms",
+          "value": 1.0
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a15320e1c476a6411d0abd6aaac7d9c5ad2106f3f6912ae4d725a8b0f4e48da5",
+          "method": "table",
+          "page": 1,
+          "section": "B. Samsung Part Number"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "capacitance",
+      "typ": 1e-07,
+      "unit": "F"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a15320e1c476a6411d0abd6aaac7d9c5ad2106f3f6912ae4d725a8b0f4e48da5",
+          "method": "table",
+          "page": 1,
+          "section": "B. Samsung Part Number"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 10,
+      "min": -10,
+      "name": "capacitance_tolerance",
+      "unit": "%"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a15320e1c476a6411d0abd6aaac7d9c5ad2106f3f6912ae4d725a8b0f4e48da5",
+          "method": "table",
+          "page": 1,
+          "section": "B. Samsung Part Number"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 50,
+      "name": "rated_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a15320e1c476a6411d0abd6aaac7d9c5ad2106f3f6912ae4d725a8b0f4e48da5",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characterization, Temperature Characteristic"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 125,
+      "min": -55,
+      "name": "operating_temperature",
+      "unit": "\u00b0C"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a15320e1c476a6411d0abd6aaac7d9c5ad2106f3f6912ae4d725a8b0f4e48da5",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characterization, Temperature Characteristic"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 15,
+      "min": -15,
+      "name": "temperature_capacitance_change",
+      "unit": "%"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a15320e1c476a6411d0abd6aaac7d9c5ad2106f3f6912ae4d725a8b0f4e48da5",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characterization, Dielectric Strength"
+        }
+      ],
+      "fact_kind": "fact",
+      "min": 125,
+      "name": "dielectric_withstand_test_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a15320e1c476a6411d0abd6aaac7d9c5ad2106f3f6912ae4d725a8b0f4e48da5",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characterization, initial at 25 \u00b0C"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 10,
+      "name": "dissipation_factor",
+      "unit": "%"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "confidence": "high",
+      "derivation": {
+        "expression": "min(10000 M\u03a9, 50 M\u03a9\u00b7\u00b5F / 0.1 \u00b5F)",
+        "inputs": [
+          "nominal capacitance 0.1 \u00b5F",
+          "25 \u00b0C insulation resistance limit"
+        ]
+      },
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "a15320e1c476a6411d0abd6aaac7d9c5ad2106f3f6912ae4d725a8b0f4e48da5",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characterization, 25 \u00b0C, 10000 M\u03a9 or 50 M\u03a9\u00b7\u00b5F, whichever is smaller"
+        }
+      ],
+      "fact_kind": "derived",
+      "min": 500,
+      "name": "insulation_resistance",
+      "unit": "M\u03a9"
+    }
+  ]
+}

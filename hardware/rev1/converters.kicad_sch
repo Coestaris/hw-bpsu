@@ -5480,7 +5480,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL05C330JB5NNNC_Spec.pdf"
+		(property "Datasheet" "https://www.fhcomp.com/uploads/20260922/110408_%E9%80%9A%E7%94%A8%E5%9E%8B%E7%B3%BB%E5%88%97%E5%A4%9A%E5%B1%82%E7%89%87%E5%BC%8F%E9%99%B6%E7%93%B7%E7%94%B5%E5%AE%B9%E5%99%A8-A0006.pdf"
 			(at 246.38 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -5546,7 +5546,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1811151137_Samsung-Electro-Mechanics-CL05C330JB5NNNC_C70465.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0402CG330J500NT_C1562.pdf"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -5557,7 +5557,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part Type" "Extended"
+		(property "JLCPCB Part Type" "Basic"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -5568,7 +5568,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL05C330JB5NNNC"
+		(property "Manufacturer Part Number" "0402CG330J500NT"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -5579,7 +5579,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -5590,7 +5590,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C70465"
+		(property "LCSC" "C1562"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -5601,7 +5601,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C70465"
+		(property "LCSC Part #" "C1562"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -5623,7 +5623,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL05C330JB5NNNC.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Capacitor_SMD/0402CG330J500NT.datasheet-facts.json"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -12743,7 +12743,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL05B104KB5NNNC_Spec.pdf"
+		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL05B104KB54PNC_Spec.pdf"
 			(at 275.59 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -12809,7 +12809,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210201001_Samsung-Electro-Mechanics-CL05B104KB5NNNC_C960916.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KB54PNC_C307331.pdf"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -12820,7 +12820,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part Type" "Extended"
+		(property "JLCPCB Part Type" "Basic"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -12831,7 +12831,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL05B104KB5NNNC"
+		(property "Manufacturer Part Number" "CL05B104KB54PNC"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -12853,7 +12853,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C960916"
+		(property "LCSC" "C307331"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -12864,7 +12864,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C960916"
+		(property "LCSC Part #" "C307331"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -12886,7 +12886,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL05B104KB5NNNC.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Capacitor_SMD/CL05B104KB54PNC.datasheet-facts.json"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -13630,7 +13630,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL05C330JB5NNNC_Spec.pdf"
+		(property "Datasheet" "https://www.fhcomp.com/uploads/20260922/110408_%E9%80%9A%E7%94%A8%E5%9E%8B%E7%B3%BB%E5%88%97%E5%A4%9A%E5%B1%82%E7%89%87%E5%BC%8F%E9%99%B6%E7%93%B7%E7%94%B5%E5%AE%B9%E5%99%A8-A0006.pdf"
 			(at 246.38 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -13696,7 +13696,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1811151137_Samsung-Electro-Mechanics-CL05C330JB5NNNC_C70465.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0402CG330J500NT_C1562.pdf"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -13707,7 +13707,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part Type" "Extended"
+		(property "JLCPCB Part Type" "Basic"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -13718,7 +13718,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL05C330JB5NNNC"
+		(property "Manufacturer Part Number" "0402CG330J500NT"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -13729,7 +13729,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -13740,7 +13740,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C70465"
+		(property "LCSC" "C1562"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -13751,7 +13751,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C70465"
+		(property "LCSC Part #" "C1562"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -13773,7 +13773,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL05C330JB5NNNC.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Capacitor_SMD/0402CG330J500NT.datasheet-facts.json"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -15482,7 +15482,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL05C330JB5NNNC_Spec.pdf"
+		(property "Datasheet" "https://www.fhcomp.com/uploads/20260922/110408_%E9%80%9A%E7%94%A8%E5%9E%8B%E7%B3%BB%E5%88%97%E5%A4%9A%E5%B1%82%E7%89%87%E5%BC%8F%E9%99%B6%E7%93%B7%E7%94%B5%E5%AE%B9%E5%99%A8-A0006.pdf"
 			(at 245.11 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -15548,7 +15548,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1811151137_Samsung-Electro-Mechanics-CL05C330JB5NNNC_C70465.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0402CG330J500NT_C1562.pdf"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -15559,7 +15559,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part Type" "Extended"
+		(property "JLCPCB Part Type" "Basic"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -15570,7 +15570,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL05C330JB5NNNC"
+		(property "Manufacturer Part Number" "0402CG330J500NT"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -15581,7 +15581,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -15592,7 +15592,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C70465"
+		(property "LCSC" "C1562"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -15603,7 +15603,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C70465"
+		(property "LCSC Part #" "C1562"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -15625,7 +15625,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL05C330JB5NNNC.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Capacitor_SMD/0402CG330J500NT.datasheet-facts.json"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)

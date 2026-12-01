@@ -1,0 +1,199 @@
+{
+  "categories": [
+    "capacitor"
+  ],
+  "category_facts": {
+    "capacitor": {
+      "dielectric": "C0G"
+    }
+  },
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fcbcad908c6c321869c5ef7948315c2fe84700c50cf2e2e415e12de023482b2a",
+          "method": "table",
+          "page": 3,
+          "section": "Ordering Code, size, capacitance, tolerance, voltage and termination"
+        },
+        {
+          "confidence": "high",
+          "document_sha256": "fcbcad908c6c321869c5ef7948315c2fe84700c50cf2e2e415e12de023482b2a",
+          "method": "table",
+          "page": 5,
+          "section": "Capacitance Range and Voltage, 0402, C0G, 50 V"
+        }
+      ],
+      "family_members": [
+        "0402CG101J500NT"
+      ],
+      "package_variant": "0402",
+      "requested_mpn": "0402CG101J500NT",
+      "status": "family"
+    },
+    "manufacturer": "Guangdong Fenghua Advanced Technology",
+    "pages": 30,
+    "path": "0402CG101J500NT.pdf",
+    "revision": "A0006",
+    "revision_date": "2026-09-09",
+    "sha256": "fcbcad908c6c321869c5ef7948315c2fe84700c50cf2e2e415e12de023482b2a"
+  },
+  "extracted_at": "2026-11-30T20:17:05.044595+00:00",
+  "extractor_version": "1.0",
+  "manufacturer": "Guangdong Fenghua Advanced Technology",
+  "missing": [
+    "The manufacturer does not number the two interchangeable end terminations.",
+    "No guaranteed exact-part capacitance at applied DC bias or exact-part aging rate is specified.",
+    "No tabulated exact-part ESR, ESL, self-resonant frequency or ripple-current rating was identified.",
+    "No separately specified surge-voltage rating or exact-part circuit model is included."
+  ],
+  "mpn": "0402CG101J500NT",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "0402CG101J500NT"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fcbcad908c6c321869c5ef7948315c2fe84700c50cf2e2e415e12de023482b2a",
+          "method": "table",
+          "page": 4,
+          "section": "Product Dimensions, CA"
+        },
+        {
+          "confidence": "high",
+          "document_sha256": "fcbcad908c6c321869c5ef7948315c2fe84700c50cf2e2e415e12de023482b2a",
+          "method": "table",
+          "page": 5,
+          "section": "Capacitance Range and Voltage, 0402, C0G, 50 V"
+        }
+      ],
+      "manufacturer_name": "0402",
+      "package_body": {
+        "height_mm": 0.5,
+        "length_mm": 1.0,
+        "width_mm": 0.5
+      },
+      "pin_count": null
+    }
+  ],
+  "pins": [],
+  "quality": {
+    "base_specs": 90,
+    "category_specs": 85,
+    "evidence": 90,
+    "identity": 90,
+    "overall": 88,
+    "pinout": 80
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fcbcad908c6c321869c5ef7948315c2fe84700c50cf2e2e415e12de023482b2a",
+          "method": "table",
+          "page": 3,
+          "section": "Ordering Code, size, capacitance, tolerance, voltage and termination"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "capacitance",
+      "typ": 1e-10,
+      "unit": "F"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fcbcad908c6c321869c5ef7948315c2fe84700c50cf2e2e415e12de023482b2a",
+          "method": "table",
+          "page": 3,
+          "section": "Ordering Code, size, capacitance, tolerance, voltage and termination"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 5,
+      "min": -5,
+      "name": "capacitance_tolerance",
+      "unit": "%"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fcbcad908c6c321869c5ef7948315c2fe84700c50cf2e2e415e12de023482b2a",
+          "method": "table",
+          "page": 3,
+          "section": "Ordering Code, size, capacitance, tolerance, voltage and termination"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 50,
+      "name": "rated_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fcbcad908c6c321869c5ef7948315c2fe84700c50cf2e2e415e12de023482b2a",
+          "method": "table",
+          "page": 4,
+          "section": "Temperature Coefficient / Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 125,
+      "min": -55,
+      "name": "operating_temperature",
+      "unit": "\u00b0C"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fcbcad908c6c321869c5ef7948315c2fe84700c50cf2e2e415e12de023482b2a",
+          "method": "table",
+          "page": 4,
+          "section": "Temperature Coefficient / Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 30,
+      "min": -30,
+      "name": "temperature_coefficient",
+      "unit": "ppm/\u00b0C"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "fcbcad908c6c321869c5ef7948315c2fe84700c50cf2e2e415e12de023482b2a",
+          "method": "table",
+          "page": 17,
+          "section": "Reliability Test Methods, Withstanding"
+        }
+      ],
+      "fact_kind": "fact",
+      "min": 150,
+      "name": "dielectric_withstand_test_voltage",
+      "unit": "V"
+    }
+  ]
+}

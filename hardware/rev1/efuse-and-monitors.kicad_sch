@@ -8860,7 +8860,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL05B104KB5NNNC_Spec.pdf"
+		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL05B104KB54PNC_Spec.pdf"
 			(at 262.89 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -8926,7 +8926,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210201001_Samsung-Electro-Mechanics-CL05B104KB5NNNC_C960916.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KB54PNC_C307331.pdf"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -8937,7 +8937,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part Type" "Extended"
+		(property "JLCPCB Part Type" "Basic"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -8948,7 +8948,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL05B104KB5NNNC"
+		(property "Manufacturer Part Number" "CL05B104KB54PNC"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -8970,7 +8970,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C960916"
+		(property "LCSC" "C307331"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -8981,7 +8981,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C960916"
+		(property "LCSC Part #" "C307331"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -9003,7 +9003,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL05B104KB5NNNC.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Capacitor_SMD/CL05B104KB54PNC.datasheet-facts.json"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -14581,7 +14581,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL05B104KB5NNNC_Spec.pdf"
+		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL05B104KB54PNC_Spec.pdf"
 			(at 262.89 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -14647,7 +14647,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210201001_Samsung-Electro-Mechanics-CL05B104KB5NNNC_C960916.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KB54PNC_C307331.pdf"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -14658,7 +14658,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part Type" "Extended"
+		(property "JLCPCB Part Type" "Basic"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -14669,7 +14669,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL05B104KB5NNNC"
+		(property "Manufacturer Part Number" "CL05B104KB54PNC"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -14691,7 +14691,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C960916"
+		(property "LCSC" "C307331"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -14702,7 +14702,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C960916"
+		(property "LCSC Part #" "C307331"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -14724,7 +14724,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL05B104KB5NNNC.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Capacitor_SMD/CL05B104KB54PNC.datasheet-facts.json"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -19266,7 +19266,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL05B104KB5NNNC_Spec.pdf"
+		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL05B104KB54PNC_Spec.pdf"
 			(at 262.89 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -19332,7 +19332,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210201001_Samsung-Electro-Mechanics-CL05B104KB5NNNC_C960916.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KB54PNC_C307331.pdf"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -19343,7 +19343,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part Type" "Extended"
+		(property "JLCPCB Part Type" "Basic"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -19354,7 +19354,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL05B104KB5NNNC"
+		(property "Manufacturer Part Number" "CL05B104KB54PNC"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -19376,7 +19376,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C960916"
+		(property "LCSC" "C307331"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -19387,7 +19387,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C960916"
+		(property "LCSC Part #" "C307331"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -19409,7 +19409,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../../../assets/Capacitor_SMD/CL05B104KB5NNNC.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Capacitor_SMD/CL05B104KB54PNC.datasheet-facts.json"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
