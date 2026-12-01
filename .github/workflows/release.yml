@@ -123,11 +123,13 @@ jobs:
           RELEASE_IMAGE: ${{ steps.image.outputs.name }}
         run: docker pull "$RELEASE_IMAGE"
       - name: Gate release
+        id: gate
         uses: ./infra/actions/gate
         with:
           project: ${{ steps.project.outputs.key }}
           image: ${{ steps.image.outputs.name }}
       - name: Export manufacturing artifacts
+        if: ${{ !cancelled() && (steps.gate.outcome == 'success' || steps.gate.outcome == 'failure') }}
         uses: ./infra/actions/export
         with:
           project: ${{ steps.project.outputs.key }}
