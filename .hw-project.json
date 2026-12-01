@@ -1,5 +1,8 @@
 {
   "schema_version": 1,
   "name": "bpsu",
-  "infra": "infra"
+  "infra": "infra",
+  "placement_reviews": [
+    "evidence:path:assets/Assembly_Review/bpsu-rev1-2026-12-01-placement-review.json"
+  ]
 }

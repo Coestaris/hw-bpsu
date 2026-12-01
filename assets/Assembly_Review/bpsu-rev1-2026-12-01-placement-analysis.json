@@ -1,0 +1,1909 @@
+{
+  "schema_version": 1,
+  "kind": "placement_alignment_analysis",
+  "board": "hardware/rev1/bpsu.kicad_pcb",
+  "board_sha256": "67e22bbd2672726562c0df2eebb3f9d37a35b3bc4a2f4296c346e948442192ee",
+  "published_tag": "rev1",
+  "published_commit": "7b5a51ebab0f05aabdc4ce9908972e4d9b38b039",
+  "conventions": "Top view, local X right and Y down. Positive CPL angle is counterclockwise. CPL uses board X and negated board Y. Supplier drawing unit is 0.254 mm.",
+  "attribution": {
+    "source": "JLCEDA/EasyEDA Official Library",
+    "links": [
+      "https://lceda.cn/",
+      "https://easyeda.com/"
+    ]
+  },
+  "pendant_method_reference": {
+    "repository": "Coestaris/hw-pendant",
+    "path": "assets/Assembly_Review/pendant_motherboard-J2-2026-11-19-position-analysis.json",
+    "scope": "Use the same two-locator method. That review uses a different HRO part and its offset is inapplicable to this GCT connector."
+  },
+  "manufacturer_drawings": {
+    "C3020560": {
+      "path": "assets/Connector_USB/USB4105-GF-A.pdf",
+      "page": 1,
+      "sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5"
+    },
+    "C16072": {
+      "path": "assets/Transistor_FET/AO4407A.pdf",
+      "page": 1,
+      "sha256": "ef4b3686383ca7264dad41bd466b750785a08c709d886a61d68ad39d21538bf8"
+    },
+    "C20512": {
+      "path": "assets/Package_TO_SOT_SMD/DMG1012T-7.pdf",
+      "page": 1,
+      "sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40"
+    }
+  },
+  "vendor_packages": {
+    "C3020560": {
+      "part": "C3020560",
+      "mpn": "USB4105-GF-A",
+      "footprint": "TYPE-C-SMD_SBC-160S1A-20-S412",
+      "footprint_uuid": "7e144840cd3f4b0c8b8c64840722fb11",
+      "origin_drawing_units": [
+        3971.122,
+        2957.225
+      ],
+      "locator_holes_local_mm": [
+        [
+          -2.890012,
+          -1.32715
+        ],
+        [
+          2.890012,
+          -1.32715
+        ]
+      ],
+      "pads": {
+        "A12": {
+          "center_local_mm": [
+            3.350006,
+            -2.372106
+          ],
+          "size_mm": [
+            0.2999994,
+            1.1500104
+          ],
+          "layer": "1"
+        },
+        "B1": {
+          "center_local_mm": [
+            3.050032,
+            -2.372106
+          ],
+          "size_mm": [
+            0.2999994,
+            1.1500104
+          ],
+          "layer": "1"
+        },
+        "A9": {
+          "center_local_mm": [
+            2.549906,
+            -2.37236
+          ],
+          "size_mm": [
+            0.2999994,
+            1.1500104
+          ],
+          "layer": "1"
+        },
+        "B4": {
+          "center_local_mm": [
+            2.249932,
+            -2.37236
+          ],
+          "size_mm": [
+            0.2999994,
+            1.1500104
+          ],
+          "layer": "1"
+        },
+        "B5": {
+          "center_local_mm": [
+            1.75006,
+            -2.372106
+          ],
+          "size_mm": [
+            0.2999994,
+            1.1500104
+          ],
+          "layer": "1"
+        },
+        "A8": {
+          "center_local_mm": [
+            1.24968,
+            -2.373122
+          ],
+          "size_mm": [
+            0.2999994,
+            1.1500104
+          ],
+          "layer": "1"
+        },
+        "B6": {
+          "center_local_mm": [
+            0.750062,
+            -2.372106
+          ],
+          "size_mm": [
+            0.2999994,
+            1.1500104
+          ],
+          "layer": "1"
+        },
+        "A7": {
+          "center_local_mm": [
+            0.249936,
+            -2.372106
+          ],
+          "size_mm": [
+            0.2999994,
+            1.1500104
+          ],
+          "layer": "1"
+        },
+        "A6": {
+          "center_local_mm": [
+            -0.249936,
+            -2.372106
+          ],
+          "size_mm": [
+            0.2999994,
+            1.1500104
+          ],
+          "layer": "1"
+        },
+        "B7": {
+          "center_local_mm": [
+            -0.750062,
+            -2.372106
+          ],
+          "size_mm": [
+            0.2999994,
+            1.1500104
+          ],
+          "layer": "1"
+        },
+        "A5": {
+          "center_local_mm": [
+            -1.249934,
+            -2.372106
+          ],
+          "size_mm": [
+            0.2999994,
+            1.1500104
+          ],
+          "layer": "1"
+        },
+        "B8": {
+          "center_local_mm": [
+            -1.75006,
+            -2.373122
+          ],
+          "size_mm": [
+            0.2999994,
+            1.1500104
+          ],
+          "layer": "1"
+        },
+        "B9": {
+          "center_local_mm": [
+            -2.249932,
+            -2.372106
+          ],
+          "size_mm": [
+            0.2999994,
+            1.1500104
+          ],
+          "layer": "1"
+        },
+        "A4": {
+          "center_local_mm": [
+            -2.549906,
+            -2.372106
+          ],
+          "size_mm": [
+            0.2999994,
+            1.1500104
+          ],
+          "layer": "1"
+        },
+        "B12": {
+          "center_local_mm": [
+            -3.050032,
+            -2.372106
+          ],
+          "size_mm": [
+            0.2999994,
+            1.1500104
+          ],
+          "layer": "1"
+        },
+        "A1": {
+          "center_local_mm": [
+            -3.350006,
+            -2.372106
+          ],
+          "size_mm": [
+            0.2999994,
+            1.1500104
+          ],
+          "layer": "1"
+        },
+        "1": {
+          "center_local_mm": [
+            -4.320032,
+            -1.806956
+          ],
+          "size_mm": [
+            1.0999978000000001,
+            2.0999958
+          ],
+          "layer": "11"
+        },
+        "2": {
+          "center_local_mm": [
+            4.320032,
+            -1.806956
+          ],
+          "size_mm": [
+            1.0999978000000001,
+            2.0999958
+          ],
+          "layer": "11"
+        },
+        "3": {
+          "center_local_mm": [
+            4.320032,
+            2.373122
+          ],
+          "size_mm": [
+            1.0999978000000001,
+            1.7999964
+          ],
+          "layer": "11"
+        },
+        "4": {
+          "center_local_mm": [
+            -4.320032,
+            2.373122
+          ],
+          "size_mm": [
+            1.0999978000000001,
+            1.7999964
+          ],
+          "layer": "11"
+        }
+      },
+      "model_uuid": "b568c80088e44e7787ac98e18b16aaa3",
+      "model_rotation_xyz_deg": "0,0,0",
+      "model_origin_local_mm": [
+        0.0,
+        1.1450066
+      ],
+      "raw_path": "assets/Assembly_Review/bpsu-rev1-2026-12-01-placement-C3020560-easyeda.json",
+      "retrieval_url": "https://easyeda.com/api/products/C3020560/components"
+    },
+    "C16072": {
+      "part": "C16072",
+      "mpn": "AO4407A",
+      "footprint": "SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL",
+      "footprint_uuid": "806a55eb4d3c40ab838f70f86785d85e",
+      "origin_drawing_units": [
+        4000.0,
+        3000.0
+      ],
+      "locator_holes_local_mm": [],
+      "pads": {
+        "5": {
+          "center_local_mm": [
+            1.905,
+            -2.599944
+          ],
+          "size_mm": [
+            0.58801,
+            1.7999964
+          ],
+          "layer": "1"
+        },
+        "6": {
+          "center_local_mm": [
+            0.635,
+            -2.599944
+          ],
+          "size_mm": [
+            0.58801,
+            1.7999964
+          ],
+          "layer": "1"
+        },
+        "7": {
+          "center_local_mm": [
+            -0.635,
+            -2.599944
+          ],
+          "size_mm": [
+            0.58801,
+            1.7999964
+          ],
+          "layer": "1"
+        },
+        "8": {
+          "center_local_mm": [
+            -1.905,
+            -2.599944
+          ],
+          "size_mm": [
+            0.58801,
+            1.7999964
+          ],
+          "layer": "1"
+        },
+        "4": {
+          "center_local_mm": [
+            1.905,
+            2.599944
+          ],
+          "size_mm": [
+            0.58801,
+            1.7999964
+          ],
+          "layer": "1"
+        },
+        "3": {
+          "center_local_mm": [
+            0.635,
+            2.599944
+          ],
+          "size_mm": [
+            0.58801,
+            1.7999964
+          ],
+          "layer": "1"
+        },
+        "2": {
+          "center_local_mm": [
+            -0.635,
+            2.599944
+          ],
+          "size_mm": [
+            0.58801,
+            1.7999964
+          ],
+          "layer": "1"
+        },
+        "1": {
+          "center_local_mm": [
+            -1.905,
+            2.599944
+          ],
+          "size_mm": [
+            0.58801,
+            1.7999964
+          ],
+          "layer": "1"
+        }
+      },
+      "model_uuid": "ec3b9f9b31a74655be3e55848dbee9c1",
+      "model_rotation_xyz_deg": "0,0,0",
+      "model_origin_local_mm": [
+        0.0,
+        0.0
+      ],
+      "raw_path": "assets/Assembly_Review/bpsu-rev1-2026-12-01-placement-C16072-easyeda.json",
+      "retrieval_url": "https://easyeda.com/api/products/C16072/components"
+    },
+    "C20512": {
+      "part": "C20512",
+      "mpn": "DMG1012T-7",
+      "footprint": "SOT-523-3_L1.6-W0.8-P1.00-LS1.6-BR",
+      "footprint_uuid": "ac772c61db684b6b87d94de5c318f06f",
+      "origin_drawing_units": [
+        401.646,
+        299.9635
+      ],
+      "locator_holes_local_mm": [],
+      "pads": {
+        "3": {
+          "center_local_mm": [
+            -0.649986,
+            0.000127
+          ],
+          "size_mm": [
+            0.3999992,
+            0.5100066
+          ],
+          "layer": "1"
+        },
+        "1": {
+          "center_local_mm": [
+            0.649986,
+            0.499999
+          ],
+          "size_mm": [
+            0.3999992,
+            0.5100066
+          ],
+          "layer": "1"
+        },
+        "2": {
+          "center_local_mm": [
+            0.649986,
+            -0.499999
+          ],
+          "size_mm": [
+            0.3999992,
+            0.5100066
+          ],
+          "layer": "1"
+        }
+      },
+      "model_uuid": "3dc99d09648d4392979bbf6561129f61",
+      "model_rotation_xyz_deg": "0,0,180",
+      "model_origin_local_mm": [
+        0.0,
+        0.0
+      ],
+      "raw_path": "assets/Assembly_Review/bpsu-rev1-2026-12-01-placement-C20512-easyeda.json",
+      "retrieval_url": "https://easyeda.com/api/products/C20512/components"
+    }
+  },
+  "native_pads": {
+    "J1": [
+      {
+        "number": "",
+        "at": [
+          "-2.89",
+          "-2.605",
+          "90"
+        ],
+        "size": [
+          "0.65",
+          "0.65"
+        ],
+        "type": "np_thru_hole",
+        "net": null,
+        "drill": [
+          "0.65"
+        ]
+      },
+      {
+        "number": "",
+        "at": [
+          "2.89",
+          "-2.605",
+          "90"
+        ],
+        "size": [
+          "0.65",
+          "0.65"
+        ],
+        "type": "np_thru_hole",
+        "net": null,
+        "drill": [
+          "0.65"
+        ]
+      },
+      {
+        "number": "A1",
+        "at": [
+          "-3.2",
+          "-3.73",
+          "90"
+        ],
+        "size": [
+          "0.6",
+          "1.05"
+        ],
+        "type": "smd",
+        "net": "GND",
+        "drill": []
+      },
+      {
+        "number": "A4",
+        "at": [
+          "-2.4",
+          "-3.68",
+          "90"
+        ],
+        "size": [
+          "0.6",
+          "1.15"
+        ],
+        "type": "smd",
+        "net": "/PD Sink/vbus_raw",
+        "drill": []
+      },
+      {
+        "number": "A5",
+        "at": [
+          "-1.25",
+          "-3.68",
+          "90"
+        ],
+        "size": [
+          "0.3",
+          "1.15"
+        ],
+        "type": "smd",
+        "net": "Net-(J1-CC1)",
+        "drill": []
+      },
+      {
+        "number": "A6",
+        "at": [
+          "-0.25",
+          "-3.68",
+          "90"
+        ],
+        "size": [
+          "0.3",
+          "1.15"
+        ],
+        "type": "smd",
+        "net": "Net-(U1-D2)",
+        "drill": []
+      },
+      {
+        "number": "A7",
+        "at": [
+          "0.25",
+          "-3.68",
+          "90"
+        ],
+        "size": [
+          "0.3",
+          "1.15"
+        ],
+        "type": "smd",
+        "net": "Net-(U1-D1)",
+        "drill": []
+      },
+      {
+        "number": "A8",
+        "at": [
+          "1.25",
+          "-3.68",
+          "90"
+        ],
+        "size": [
+          "0.3",
+          "1.15"
+        ],
+        "type": "smd",
+        "net": "Net-(J1-SBU1)",
+        "drill": []
+      },
+      {
+        "number": "A9",
+        "at": [
+          "2.4",
+          "-3.68",
+          "90"
+        ],
+        "size": [
+          "0.6",
+          "1.15"
+        ],
+        "type": "smd",
+        "net": "/PD Sink/vbus_raw",
+        "drill": []
+      },
+      {
+        "number": "A12",
+        "at": [
+          "3.2",
+          "-3.73",
+          "90"
+        ],
+        "size": [
+          "0.6",
+          "1.05"
+        ],
+        "type": "smd",
+        "net": "GND",
+        "drill": []
+      },
+      {
+        "number": "B1",
+        "at": [
+          "3.2",
+          "-3.73",
+          "90"
+        ],
+        "size": [
+          "0.6",
+          "1.05"
+        ],
+        "type": "smd",
+        "net": "GND",
+        "drill": []
+      },
+      {
+        "number": "B4",
+        "at": [
+          "2.4",
+          "-3.68",
+          "90"
+        ],
+        "size": [
+          "0.6",
+          "1.15"
+        ],
+        "type": "smd",
+        "net": "/PD Sink/vbus_raw",
+        "drill": []
+      },
+      {
+        "number": "B5",
+        "at": [
+          "1.75",
+          "-3.68",
+          "90"
+        ],
+        "size": [
+          "0.3",
+          "1.15"
+        ],
+        "type": "smd",
+        "net": "Net-(J1-CC2)",
+        "drill": []
+      },
+      {
+        "number": "B6",
+        "at": [
+          "0.75",
+          "-3.68",
+          "90"
+        ],
+        "size": [
+          "0.3",
+          "1.15"
+        ],
+        "type": "smd",
+        "net": "Net-(U1-D2)",
+        "drill": []
+      },
+      {
+        "number": "B7",
+        "at": [
+          "-0.75",
+          "-3.68",
+          "90"
+        ],
+        "size": [
+          "0.3",
+          "1.15"
+        ],
+        "type": "smd",
+        "net": "Net-(U1-D1)",
+        "drill": []
+      },
+      {
+        "number": "B8",
+        "at": [
+          "-1.75",
+          "-3.68",
+          "90"
+        ],
+        "size": [
+          "0.3",
+          "1.15"
+        ],
+        "type": "smd",
+        "net": "Net-(J1-SBU2)",
+        "drill": []
+      },
+      {
+        "number": "B9",
+        "at": [
+          "-2.4",
+          "-3.68",
+          "90"
+        ],
+        "size": [
+          "0.6",
+          "1.15"
+        ],
+        "type": "smd",
+        "net": "/PD Sink/vbus_raw",
+        "drill": []
+      },
+      {
+        "number": "B12",
+        "at": [
+          "-3.2",
+          "-3.73",
+          "90"
+        ],
+        "size": [
+          "0.6",
+          "1.05"
+        ],
+        "type": "smd",
+        "net": "GND",
+        "drill": []
+      },
+      {
+        "number": "SH",
+        "at": [
+          "-4.32",
+          "-3.105",
+          "90"
+        ],
+        "size": [
+          "1",
+          "2.1"
+        ],
+        "type": "thru_hole",
+        "net": "GND",
+        "drill": [
+          "oval",
+          "0.6",
+          "1.7"
+        ]
+      },
+      {
+        "number": "SH",
+        "at": [
+          "-4.32",
+          "1.075",
+          "90"
+        ],
+        "size": [
+          "1",
+          "1.8"
+        ],
+        "type": "thru_hole",
+        "net": "GND",
+        "drill": [
+          "oval",
+          "0.6",
+          "1.4"
+        ]
+      },
+      {
+        "number": "SH",
+        "at": [
+          "4.32",
+          "-3.105",
+          "90"
+        ],
+        "size": [
+          "1",
+          "2.1"
+        ],
+        "type": "thru_hole",
+        "net": "GND",
+        "drill": [
+          "oval",
+          "0.6",
+          "1.7"
+        ]
+      },
+      {
+        "number": "SH",
+        "at": [
+          "4.32",
+          "1.075",
+          "90"
+        ],
+        "size": [
+          "1",
+          "1.8"
+        ],
+        "type": "thru_hole",
+        "net": "GND",
+        "drill": [
+          "oval",
+          "0.6",
+          "1.4"
+        ]
+      }
+    ],
+    "Q7": [
+      {
+        "number": "1",
+        "at": [
+          "-2.475",
+          "-1.905"
+        ],
+        "size": [
+          "1.95",
+          "0.6"
+        ],
+        "type": "smd",
+        "net": "Net-(C42-Pad1)",
+        "drill": []
+      },
+      {
+        "number": "2",
+        "at": [
+          "-2.475",
+          "-0.635"
+        ],
+        "size": [
+          "1.95",
+          "0.6"
+        ],
+        "type": "smd",
+        "net": "Net-(C42-Pad1)",
+        "drill": []
+      },
+      {
+        "number": "3",
+        "at": [
+          "-2.475",
+          "0.635"
+        ],
+        "size": [
+          "1.95",
+          "0.6"
+        ],
+        "type": "smd",
+        "net": "Net-(C42-Pad1)",
+        "drill": []
+      },
+      {
+        "number": "4",
+        "at": [
+          "-2.475",
+          "1.905"
+        ],
+        "size": [
+          "1.95",
+          "0.6"
+        ],
+        "type": "smd",
+        "net": "Net-(Q7-G)",
+        "drill": []
+      },
+      {
+        "number": "5",
+        "at": [
+          "2.475",
+          "1.905"
+        ],
+        "size": [
+          "1.95",
+          "0.6"
+        ],
+        "type": "smd",
+        "net": "VSYS",
+        "drill": []
+      },
+      {
+        "number": "6",
+        "at": [
+          "2.475",
+          "0.635"
+        ],
+        "size": [
+          "1.95",
+          "0.6"
+        ],
+        "type": "smd",
+        "net": "VSYS",
+        "drill": []
+      },
+      {
+        "number": "7",
+        "at": [
+          "2.475",
+          "-0.635"
+        ],
+        "size": [
+          "1.95",
+          "0.6"
+        ],
+        "type": "smd",
+        "net": "VSYS",
+        "drill": []
+      },
+      {
+        "number": "8",
+        "at": [
+          "2.475",
+          "-1.905"
+        ],
+        "size": [
+          "1.95",
+          "0.6"
+        ],
+        "type": "smd",
+        "net": "VSYS",
+        "drill": []
+      }
+    ],
+    "Q8": [
+      {
+        "number": "1",
+        "at": [
+          "-0.644999",
+          "-0.5"
+        ],
+        "size": [
+          "0.51",
+          "0.4"
+        ],
+        "type": "smd",
+        "net": "Net-(Q8-G)",
+        "drill": []
+      },
+      {
+        "number": "2",
+        "at": [
+          "-0.644999",
+          "0.5"
+        ],
+        "size": [
+          "0.51",
+          "0.4"
+        ],
+        "type": "smd",
+        "net": "GND",
+        "drill": []
+      },
+      {
+        "number": "3",
+        "at": [
+          "0.645",
+          "0"
+        ],
+        "size": [
+          "0.51",
+          "0.4"
+        ],
+        "type": "smd",
+        "net": "Net-(D2-K)",
+        "drill": []
+      }
+    ],
+    "Q9": [
+      {
+        "number": "1",
+        "at": [
+          "-0.644999",
+          "-0.5"
+        ],
+        "size": [
+          "0.51",
+          "0.4"
+        ],
+        "type": "smd",
+        "net": "Net-(Q9-G)",
+        "drill": []
+      },
+      {
+        "number": "2",
+        "at": [
+          "-0.644999",
+          "0.5"
+        ],
+        "size": [
+          "0.51",
+          "0.4"
+        ],
+        "type": "smd",
+        "net": "GND",
+        "drill": []
+      },
+      {
+        "number": "3",
+        "at": [
+          "0.645",
+          "0"
+        ],
+        "size": [
+          "0.51",
+          "0.4"
+        ],
+        "type": "smd",
+        "net": "Net-(D3-K)",
+        "drill": []
+      }
+    ],
+    "Q10": [
+      {
+        "number": "1",
+        "at": [
+          "-0.644999",
+          "-0.5"
+        ],
+        "size": [
+          "0.51",
+          "0.4"
+        ],
+        "type": "smd",
+        "net": "Net-(Q10-G)",
+        "drill": []
+      },
+      {
+        "number": "2",
+        "at": [
+          "-0.644999",
+          "0.5"
+        ],
+        "size": [
+          "0.51",
+          "0.4"
+        ],
+        "type": "smd",
+        "net": "GND",
+        "drill": []
+      },
+      {
+        "number": "3",
+        "at": [
+          "0.645",
+          "0"
+        ],
+        "size": [
+          "0.51",
+          "0.4"
+        ],
+        "type": "smd",
+        "net": "Net-(D4-K)",
+        "drill": []
+      }
+    ],
+    "Q11": [
+      {
+        "number": "1",
+        "at": [
+          "-0.644999",
+          "-0.5",
+          "90"
+        ],
+        "size": [
+          "0.51",
+          "0.4"
+        ],
+        "type": "smd",
+        "net": "Net-(D2-K)",
+        "drill": []
+      },
+      {
+        "number": "2",
+        "at": [
+          "-0.644999",
+          "0.5",
+          "90"
+        ],
+        "size": [
+          "0.51",
+          "0.4"
+        ],
+        "type": "smd",
+        "net": "GND",
+        "drill": []
+      },
+      {
+        "number": "3",
+        "at": [
+          "0.645",
+          "0",
+          "90"
+        ],
+        "size": [
+          "0.51",
+          "0.4"
+        ],
+        "type": "smd",
+        "net": "Net-(JP2-C)",
+        "drill": []
+      }
+    ],
+    "Q12": [
+      {
+        "number": "1",
+        "at": [
+          "-0.644999",
+          "-0.5",
+          "90"
+        ],
+        "size": [
+          "0.51",
+          "0.4"
+        ],
+        "type": "smd",
+        "net": "Net-(D3-K)",
+        "drill": []
+      },
+      {
+        "number": "2",
+        "at": [
+          "-0.644999",
+          "0.5",
+          "90"
+        ],
+        "size": [
+          "0.51",
+          "0.4"
+        ],
+        "type": "smd",
+        "net": "GND",
+        "drill": []
+      },
+      {
+        "number": "3",
+        "at": [
+          "0.645",
+          "0",
+          "90"
+        ],
+        "size": [
+          "0.51",
+          "0.4"
+        ],
+        "type": "smd",
+        "net": "Net-(Q12-D)",
+        "drill": []
+      }
+    ],
+    "Q13": [
+      {
+        "number": "1",
+        "at": [
+          "-0.644999",
+          "-0.5",
+          "90"
+        ],
+        "size": [
+          "0.51",
+          "0.4"
+        ],
+        "type": "smd",
+        "net": "Net-(D4-K)",
+        "drill": []
+      },
+      {
+        "number": "2",
+        "at": [
+          "-0.644999",
+          "0.5",
+          "90"
+        ],
+        "size": [
+          "0.51",
+          "0.4"
+        ],
+        "type": "smd",
+        "net": "GND",
+        "drill": []
+      },
+      {
+        "number": "3",
+        "at": [
+          "0.645",
+          "0",
+          "90"
+        ],
+        "size": [
+          "0.51",
+          "0.4"
+        ],
+        "type": "smd",
+        "net": "Net-(Q13-D)",
+        "drill": []
+      }
+    ]
+  },
+  "j1": {
+    "native_locator_pair_mm": [
+      [
+        -2.89,
+        -2.605
+      ],
+      [
+        2.89,
+        -2.605
+      ]
+    ],
+    "supplier_locator_pair_mm": [
+      [
+        -2.890012,
+        -1.32715
+      ],
+      [
+        2.890012,
+        -1.32715
+      ]
+    ],
+    "corrected_locator_residual_mm": 1.1999999999900979e-05,
+    "native_shell_land_centers_mm": [
+      [
+        -4.32,
+        -3.105
+      ],
+      [
+        -4.32,
+        1.075
+      ],
+      [
+        4.32,
+        -3.105
+      ],
+      [
+        4.32,
+        1.075
+      ]
+    ],
+    "corrected_supplier_shell_land_centers_mm": [
+      [
+        -4.320032,
+        -3.084806
+      ],
+      [
+        -4.320032,
+        1.095272
+      ],
+      [
+        4.320032,
+        -3.084806
+      ],
+      [
+        4.320032,
+        1.095272
+      ]
+    ],
+    "corrected_shell_land_residual_mm": 0.02027202525649578,
+    "signal_land_overlay": {
+      "A1": {
+        "board_land_mm": [
+          -3.2,
+          -3.73
+        ],
+        "supplier_land_mm": [
+          -3.350006,
+          -3.649956
+        ]
+      },
+      "A4": {
+        "board_land_mm": [
+          -2.4,
+          -3.68
+        ],
+        "supplier_land_mm": [
+          -2.549906,
+          -3.649956
+        ]
+      },
+      "A5": {
+        "board_land_mm": [
+          -1.25,
+          -3.68
+        ],
+        "supplier_land_mm": [
+          -1.249934,
+          -3.649956
+        ]
+      },
+      "A6": {
+        "board_land_mm": [
+          -0.25,
+          -3.68
+        ],
+        "supplier_land_mm": [
+          -0.249936,
+          -3.649956
+        ]
+      },
+      "A7": {
+        "board_land_mm": [
+          0.25,
+          -3.68
+        ],
+        "supplier_land_mm": [
+          0.249936,
+          -3.649956
+        ]
+      },
+      "A8": {
+        "board_land_mm": [
+          1.25,
+          -3.68
+        ],
+        "supplier_land_mm": [
+          1.24968,
+          -3.650972
+        ]
+      },
+      "A9": {
+        "board_land_mm": [
+          2.4,
+          -3.68
+        ],
+        "supplier_land_mm": [
+          2.549906,
+          -3.65021
+        ]
+      },
+      "A12": {
+        "board_land_mm": [
+          3.2,
+          -3.73
+        ],
+        "supplier_land_mm": [
+          3.350006,
+          -3.649956
+        ]
+      },
+      "B1": {
+        "board_land_mm": [
+          3.2,
+          -3.73
+        ],
+        "supplier_land_mm": [
+          3.050032,
+          -3.649956
+        ]
+      },
+      "B4": {
+        "board_land_mm": [
+          2.4,
+          -3.68
+        ],
+        "supplier_land_mm": [
+          2.249932,
+          -3.65021
+        ]
+      },
+      "B5": {
+        "board_land_mm": [
+          1.75,
+          -3.68
+        ],
+        "supplier_land_mm": [
+          1.75006,
+          -3.649956
+        ]
+      },
+      "B6": {
+        "board_land_mm": [
+          0.75,
+          -3.68
+        ],
+        "supplier_land_mm": [
+          0.750062,
+          -3.649956
+        ]
+      },
+      "B7": {
+        "board_land_mm": [
+          -0.75,
+          -3.68
+        ],
+        "supplier_land_mm": [
+          -0.750062,
+          -3.649956
+        ]
+      },
+      "B8": {
+        "board_land_mm": [
+          -1.75,
+          -3.68
+        ],
+        "supplier_land_mm": [
+          -1.75006,
+          -3.650972
+        ]
+      },
+      "B9": {
+        "board_land_mm": [
+          -2.4,
+          -3.68
+        ],
+        "supplier_land_mm": [
+          -2.249932,
+          -3.649956
+        ]
+      },
+      "B12": {
+        "board_land_mm": [
+          -3.2,
+          -3.73
+        ],
+        "supplier_land_mm": [
+          -3.050032,
+          -3.649956
+        ]
+      }
+    },
+    "local_translation_mm": [
+      0.0,
+      -1.27785
+    ],
+    "cpl_translation_mm": [
+      -1.27785,
+      7.824574561452225e-17
+    ],
+    "cpl_base_mm": [
+      168.775,
+      -66.057479
+    ],
+    "cpl_target_mm": [
+      167.49715,
+      -66.057479
+    ],
+    "preview_check": {
+      "supplier_locator_marks_px": [
+        [
+          251.0,
+          175.0
+        ],
+        [
+          251,
+          414
+        ]
+      ],
+      "scale_px_per_mm": 41.34948096885813,
+      "pcb_signal_land_center_x_px": 154.0,
+      "estimated_board_locator_x_px": 198.45069204152247,
+      "estimated_delta_x_mm": -1.2708577405857746
+    }
+  },
+  "numbered_pin_alignment": {
+    "Q7": {
+      "correction_deg_ccw": -90,
+      "corrected_max_residual_mm": 0.12494400000000017,
+      "numbered_pads": {
+        "1": {
+          "pcb_center_offset_mm": [
+            -2.475,
+            -1.905
+          ],
+          "preview_center_offset_mm": [
+            -1.905,
+            2.599944
+          ],
+          "corrected_vendor_center_offset_mm": [
+            -2.5999439999999994,
+            -1.9050000000000005
+          ],
+          "corrected_center_residual_mm": 0.12494399999999928,
+          "net": "Net-(C42-Pad1)"
+        },
+        "2": {
+          "pcb_center_offset_mm": [
+            -2.475,
+            -0.635
+          ],
+          "preview_center_offset_mm": [
+            -0.635,
+            2.599944
+          ],
+          "corrected_vendor_center_offset_mm": [
+            -2.599944,
+            -0.6350000000000005
+          ],
+          "corrected_center_residual_mm": 0.12494399999999972,
+          "net": "Net-(C42-Pad1)"
+        },
+        "3": {
+          "pcb_center_offset_mm": [
+            -2.475,
+            0.635
+          ],
+          "preview_center_offset_mm": [
+            0.635,
+            2.599944
+          ],
+          "corrected_vendor_center_offset_mm": [
+            -2.599944,
+            0.6349999999999996
+          ],
+          "corrected_center_residual_mm": 0.12494399999999972,
+          "net": "Net-(C42-Pad1)"
+        },
+        "4": {
+          "pcb_center_offset_mm": [
+            -2.475,
+            1.905
+          ],
+          "preview_center_offset_mm": [
+            1.905,
+            2.599944
+          ],
+          "corrected_vendor_center_offset_mm": [
+            -2.5999440000000003,
+            1.9049999999999996
+          ],
+          "corrected_center_residual_mm": 0.12494400000000017,
+          "net": "Net-(Q7-G)"
+        },
+        "5": {
+          "pcb_center_offset_mm": [
+            2.475,
+            1.905
+          ],
+          "preview_center_offset_mm": [
+            1.905,
+            -2.599944
+          ],
+          "corrected_vendor_center_offset_mm": [
+            2.5999439999999994,
+            1.9050000000000005
+          ],
+          "corrected_center_residual_mm": 0.12494399999999928,
+          "net": "VSYS"
+        },
+        "6": {
+          "pcb_center_offset_mm": [
+            2.475,
+            0.635
+          ],
+          "preview_center_offset_mm": [
+            0.635,
+            -2.599944
+          ],
+          "corrected_vendor_center_offset_mm": [
+            2.599944,
+            0.6350000000000005
+          ],
+          "corrected_center_residual_mm": 0.12494399999999972,
+          "net": "VSYS"
+        },
+        "7": {
+          "pcb_center_offset_mm": [
+            2.475,
+            -0.635
+          ],
+          "preview_center_offset_mm": [
+            -0.635,
+            -2.599944
+          ],
+          "corrected_vendor_center_offset_mm": [
+            2.599944,
+            -0.6349999999999996
+          ],
+          "corrected_center_residual_mm": 0.12494399999999972,
+          "net": "VSYS"
+        },
+        "8": {
+          "pcb_center_offset_mm": [
+            2.475,
+            -1.905
+          ],
+          "preview_center_offset_mm": [
+            -1.905,
+            -2.599944
+          ],
+          "corrected_vendor_center_offset_mm": [
+            2.5999440000000003,
+            -1.9049999999999996
+          ],
+          "corrected_center_residual_mm": 0.12494400000000017,
+          "net": "VSYS"
+        }
+      }
+    },
+    "Q8": {
+      "correction_deg_ccw": 180,
+      "corrected_max_residual_mm": 0.004987617166543496,
+      "numbered_pads": {
+        "1": {
+          "pcb_center_offset_mm": [
+            0.6449989999999999,
+            0.5000000000000001
+          ],
+          "preview_center_offset_mm": [
+            -0.6499859999999998,
+            -0.4999990000000001
+          ],
+          "corrected_vendor_center_offset_mm": [
+            0.649986,
+            0.499999
+          ],
+          "corrected_center_residual_mm": 0.004987000100260751,
+          "net": "Net-(Q8-G)"
+        },
+        "2": {
+          "pcb_center_offset_mm": [
+            0.6449990000000001,
+            -0.49999999999999994
+          ],
+          "preview_center_offset_mm": [
+            -0.6499860000000001,
+            0.49999899999999997
+          ],
+          "corrected_vendor_center_offset_mm": [
+            0.649986,
+            -0.499999
+          ],
+          "corrected_center_residual_mm": 0.004987000100260529,
+          "net": "GND"
+        },
+        "3": {
+          "pcb_center_offset_mm": [
+            -0.645,
+            -7.898971854500428e-17
+          ],
+          "preview_center_offset_mm": [
+            0.649986,
+            -0.0001269999999999204
+          ],
+          "corrected_vendor_center_offset_mm": [
+            -0.649986,
+            0.000127
+          ],
+          "corrected_center_residual_mm": 0.004987617166543496,
+          "net": "Net-(D2-K)"
+        }
+      }
+    },
+    "Q9": {
+      "correction_deg_ccw": 180,
+      "corrected_max_residual_mm": 0.004987617166543496,
+      "numbered_pads": {
+        "1": {
+          "pcb_center_offset_mm": [
+            0.6449989999999999,
+            0.5000000000000001
+          ],
+          "preview_center_offset_mm": [
+            -0.6499859999999998,
+            -0.4999990000000001
+          ],
+          "corrected_vendor_center_offset_mm": [
+            0.649986,
+            0.499999
+          ],
+          "corrected_center_residual_mm": 0.004987000100260751,
+          "net": "Net-(Q9-G)"
+        },
+        "2": {
+          "pcb_center_offset_mm": [
+            0.6449990000000001,
+            -0.49999999999999994
+          ],
+          "preview_center_offset_mm": [
+            -0.6499860000000001,
+            0.49999899999999997
+          ],
+          "corrected_vendor_center_offset_mm": [
+            0.649986,
+            -0.499999
+          ],
+          "corrected_center_residual_mm": 0.004987000100260529,
+          "net": "GND"
+        },
+        "3": {
+          "pcb_center_offset_mm": [
+            -0.645,
+            -7.898971854500428e-17
+          ],
+          "preview_center_offset_mm": [
+            0.649986,
+            -0.0001269999999999204
+          ],
+          "corrected_vendor_center_offset_mm": [
+            -0.649986,
+            0.000127
+          ],
+          "corrected_center_residual_mm": 0.004987617166543496,
+          "net": "Net-(D3-K)"
+        }
+      }
+    },
+    "Q10": {
+      "correction_deg_ccw": 180,
+      "corrected_max_residual_mm": 0.004987617166543496,
+      "numbered_pads": {
+        "1": {
+          "pcb_center_offset_mm": [
+            0.6449989999999999,
+            0.5000000000000001
+          ],
+          "preview_center_offset_mm": [
+            -0.6499859999999998,
+            -0.4999990000000001
+          ],
+          "corrected_vendor_center_offset_mm": [
+            0.649986,
+            0.499999
+          ],
+          "corrected_center_residual_mm": 0.004987000100260751,
+          "net": "Net-(Q10-G)"
+        },
+        "2": {
+          "pcb_center_offset_mm": [
+            0.6449990000000001,
+            -0.49999999999999994
+          ],
+          "preview_center_offset_mm": [
+            -0.6499860000000001,
+            0.49999899999999997
+          ],
+          "corrected_vendor_center_offset_mm": [
+            0.649986,
+            -0.499999
+          ],
+          "corrected_center_residual_mm": 0.004987000100260529,
+          "net": "GND"
+        },
+        "3": {
+          "pcb_center_offset_mm": [
+            -0.645,
+            -7.898971854500428e-17
+          ],
+          "preview_center_offset_mm": [
+            0.649986,
+            -0.0001269999999999204
+          ],
+          "corrected_vendor_center_offset_mm": [
+            -0.649986,
+            0.000127
+          ],
+          "corrected_center_residual_mm": 0.004987617166543496,
+          "net": "Net-(D4-K)"
+        }
+      }
+    },
+    "Q11": {
+      "correction_deg_ccw": 180,
+      "corrected_max_residual_mm": 0.004987617166543496,
+      "numbered_pads": {
+        "1": {
+          "pcb_center_offset_mm": [
+            0.5000000000000001,
+            -0.6449989999999999
+          ],
+          "preview_center_offset_mm": [
+            -0.49999900000000014,
+            0.6499859999999998
+          ],
+          "corrected_vendor_center_offset_mm": [
+            0.4999990000000001,
+            -0.649986
+          ],
+          "corrected_center_residual_mm": 0.004987000100260751,
+          "net": "Net-(D2-K)"
+        },
+        "2": {
+          "pcb_center_offset_mm": [
+            -0.4999999999999999,
+            -0.6449990000000001
+          ],
+          "preview_center_offset_mm": [
+            0.4999989999999999,
+            0.6499860000000001
+          ],
+          "corrected_vendor_center_offset_mm": [
+            -0.49999899999999997,
+            -0.649986
+          ],
+          "corrected_center_residual_mm": 0.004987000100260529,
+          "net": "GND"
+        },
+        "3": {
+          "pcb_center_offset_mm": [
+            -1.1848457781750643e-16,
+            0.645
+          ],
+          "preview_center_offset_mm": [
+            -0.0001269999999998806,
+            -0.649986
+          ],
+          "corrected_vendor_center_offset_mm": [
+            0.0001269999999999602,
+            0.649986
+          ],
+          "corrected_center_residual_mm": 0.004987617166543496,
+          "net": "Net-(JP2-C)"
+        }
+      }
+    },
+    "Q12": {
+      "correction_deg_ccw": 180,
+      "corrected_max_residual_mm": 0.004987617166543496,
+      "numbered_pads": {
+        "1": {
+          "pcb_center_offset_mm": [
+            0.5000000000000001,
+            -0.6449989999999999
+          ],
+          "preview_center_offset_mm": [
+            -0.49999900000000014,
+            0.6499859999999998
+          ],
+          "corrected_vendor_center_offset_mm": [
+            0.4999990000000001,
+            -0.649986
+          ],
+          "corrected_center_residual_mm": 0.004987000100260751,
+          "net": "Net-(D3-K)"
+        },
+        "2": {
+          "pcb_center_offset_mm": [
+            -0.4999999999999999,
+            -0.6449990000000001
+          ],
+          "preview_center_offset_mm": [
+            0.4999989999999999,
+            0.6499860000000001
+          ],
+          "corrected_vendor_center_offset_mm": [
+            -0.49999899999999997,
+            -0.649986
+          ],
+          "corrected_center_residual_mm": 0.004987000100260529,
+          "net": "GND"
+        },
+        "3": {
+          "pcb_center_offset_mm": [
+            -1.1848457781750643e-16,
+            0.645
+          ],
+          "preview_center_offset_mm": [
+            -0.0001269999999998806,
+            -0.649986
+          ],
+          "corrected_vendor_center_offset_mm": [
+            0.0001269999999999602,
+            0.649986
+          ],
+          "corrected_center_residual_mm": 0.004987617166543496,
+          "net": "Net-(Q12-D)"
+        }
+      }
+    },
+    "Q13": {
+      "correction_deg_ccw": 180,
+      "corrected_max_residual_mm": 0.004987617166543496,
+      "numbered_pads": {
+        "1": {
+          "pcb_center_offset_mm": [
+            0.5000000000000001,
+            -0.6449989999999999
+          ],
+          "preview_center_offset_mm": [
+            -0.49999900000000014,
+            0.6499859999999998
+          ],
+          "corrected_vendor_center_offset_mm": [
+            0.4999990000000001,
+            -0.649986
+          ],
+          "corrected_center_residual_mm": 0.004987000100260751,
+          "net": "Net-(D4-K)"
+        },
+        "2": {
+          "pcb_center_offset_mm": [
+            -0.4999999999999999,
+            -0.6449990000000001
+          ],
+          "preview_center_offset_mm": [
+            0.4999989999999999,
+            0.6499860000000001
+          ],
+          "corrected_vendor_center_offset_mm": [
+            -0.49999899999999997,
+            -0.649986
+          ],
+          "corrected_center_residual_mm": 0.004987000100260529,
+          "net": "GND"
+        },
+        "3": {
+          "pcb_center_offset_mm": [
+            -1.1848457781750643e-16,
+            0.645
+          ],
+          "preview_center_offset_mm": [
+            -0.0001269999999998806,
+            -0.649986
+          ],
+          "corrected_vendor_center_offset_mm": [
+            0.0001269999999999602,
+            0.649986
+          ],
+          "corrected_center_residual_mm": 0.004987617166543496,
+          "net": "Net-(Q13-D)"
+        }
+      }
+    }
+  },
+  "limit": "Targets are established from the as-released top preview, exact supplier footprints and native pads. JLCPCB has not rendered a new preview using these targets."
+}

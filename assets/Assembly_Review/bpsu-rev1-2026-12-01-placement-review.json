@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "kind": "placement_rotation_review",
+  "project": "bpsu",
+  "board": "hardware/rev1/bpsu.kicad_pcb",
+  "board_sha256": "67e22bbd2672726562c0df2eebb3f9d37a35b3bc4a2f4296c346e948442192ee",
+  "sources": [
+    {
+      "role": "cpl",
+      "path": "assets/Assembly_Review/bpsu-rev1-2026-12-01-placement-published-cpl.csv",
+      "sha256": "c38370a4ef6c05b04e34ea5aecb5b703f64b04f11419a7c543eb76e5461d611f"
+    },
+    {
+      "role": "preview",
+      "path": "assets/Assembly_Review/bpsu-rev1-2026-12-01-placement-preview-j1.png",
+      "sha256": "aa494b50e0696efd60952bad7d6c7724949c91bc3ed3696117d0ba7196c5304b"
+    },
+    {
+      "role": "preview",
+      "path": "assets/Assembly_Review/bpsu-rev1-2026-12-01-placement-preview-q7.png",
+      "sha256": "f9bca24e864c65c078f08f510ddbf10fedd5dfc15d24d1c2c1f53f8d26481277"
+    },
+    {
+      "role": "preview",
+      "path": "assets/Assembly_Review/bpsu-rev1-2026-12-01-placement-preview-q10-q13.png",
+      "sha256": "524fdb4f5013a5a1ad21d2d5cbaab42be7ca7284ca51b4bda06fd094113dea57"
+    },
+    {
+      "role": "preview",
+      "path": "assets/Assembly_Review/bpsu-rev1-2026-12-01-placement-preview-q8-q9-q11-q12.png",
+      "sha256": "129e6c45e15a65e1dcf69377ef2c2f15330e971b21adae3e046054581c66d403"
+    },
+    {
+      "role": "vendor_footprint",
+      "path": "assets/Assembly_Review/bpsu-rev1-2026-12-01-placement-C3020560-easyeda.json",
+      "sha256": "72c4c024c8e7ef06cf63d406d9d007e38d241d993503cbe8b9fabd219e1eff80"
+    },
+    {
+      "role": "vendor_footprint",
+      "path": "assets/Assembly_Review/bpsu-rev1-2026-12-01-placement-C16072-easyeda.json",
+      "sha256": "c6f62072fb8e2d5957664c8e1f7084b7b725b9896b45067241dc5112b3c52e45"
+    },
+    {
+      "role": "vendor_footprint",
+      "path": "assets/Assembly_Review/bpsu-rev1-2026-12-01-placement-C20512-easyeda.json",
+      "sha256": "32b8bf5b0dba0d3bbdfb09f0bbc5020420ed70e3a971031a2095936fe24b9ccf"
+    },
+    {
+      "role": "manufacturer_drawing",
+      "path": "assets/Connector_USB/USB4105-GF-A.pdf",
+      "sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5"
+    },
+    {
+      "role": "manufacturer_drawing",
+      "path": "assets/Transistor_FET/AO4407A.pdf",
+      "sha256": "ef4b3686383ca7264dad41bd466b750785a08c709d886a61d68ad39d21538bf8"
+    },
+    {
+      "role": "manufacturer_drawing",
+      "path": "assets/Package_TO_SOT_SMD/DMG1012T-7.pdf",
+      "sha256": "2f226aaee67a900773753a79c93d565820d01a300a4b1b7409fd07072da8aa40"
+    },
+    {
+      "role": "analysis",
+      "path": "assets/Assembly_Review/bpsu-rev1-2026-12-01-placement-analysis.json",
+      "sha256": "c5c29b235510baff6d8c4f32c6f987dc7e8b60eea636cb71a8813c6720674bec"
+    }
+  ],
+  "placements": [
+    {
+      "reference": "J1",
+      "lcsc_part": "C3020560",
+      "footprint": "GCT:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",
+      "value": "USB4105-GF-A",
+      "side": "Top",
+      "source_rotation_deg": 90.0,
+      "base_rotation_deg": 90.0,
+      "target_rotation_deg": 90.0,
+      "status": "proposed",
+      "position": {
+        "base_x_mm": 168.775,
+        "base_y_mm": -66.057479,
+        "target_x_mm": 167.49715,
+        "target_y_mm": -66.057479
+      },
+      "notes": "Exact C3020560 vendor locator pair and four retention land centers align after moving the CPL placement 1.277850 mm inward along board X. A 5.78 mm locator span in the reported preview independently implies about 1.27 mm. J1 stays at 90 degrees. Corrected JLCPCB preview remains to be checked."
+    },
+    {
+      "reference": "Q7",
+      "lcsc_part": "C16072",
+      "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+      "value": "AO4407A",
+      "side": "Top",
+      "source_rotation_deg": 0.0,
+      "base_rotation_deg": 0.0,
+      "target_rotation_deg": 270.0,
+      "status": "proposed",
+      "notes": "C16072 preview attaches eight leads along the horizontal edges, with pin 1 lower left. Turning 90 degrees clockwise moves pin 1 to PCB pad 1 upper left and aligns all SOIC-8 pads. AOS top view identifies three source leads, gate 4 and four drain leads. The 0.125 mm center residual is across the two longer land rows."
+    },
+    {
+      "reference": "Q8",
+      "lcsc_part": "C20512",
+      "footprint": "Package_TO_SOT_SMD:SOT-523",
+      "value": "DMG1012T-7",
+      "side": "Top",
+      "source_rotation_deg": 180.0,
+      "base_rotation_deg": 180.0,
+      "target_rotation_deg": 0.0,
+      "status": "proposed",
+      "notes": "The exact C20512 supplier 1/2 paired leads and single lead 3 are opposite the KiCad footprint at the released angle, as confirmed in the reported preview. Turning 180 degrees aligns all three pads for the DMG1012T-7 gate/source/drain."
+    },
+    {
+      "reference": "Q9",
+      "lcsc_part": "C20512",
+      "footprint": "Package_TO_SOT_SMD:SOT-523",
+      "value": "DMG1012T-7",
+      "side": "Top",
+      "source_rotation_deg": 180.0,
+      "base_rotation_deg": 180.0,
+      "target_rotation_deg": 0.0,
+      "status": "proposed",
+      "notes": "The exact C20512 supplier 1/2 paired leads and single lead 3 are opposite the KiCad footprint at the released angle, as confirmed in the reported preview. Turning 180 degrees aligns all three pads for the DMG1012T-7 gate/source/drain."
+    },
+    {
+      "reference": "Q10",
+      "lcsc_part": "C20512",
+      "footprint": "Package_TO_SOT_SMD:SOT-523",
+      "value": "DMG1012T-7",
+      "side": "Top",
+      "source_rotation_deg": 180.0,
+      "base_rotation_deg": 180.0,
+      "target_rotation_deg": 0.0,
+      "status": "proposed",
+      "notes": "The exact C20512 supplier 1/2 paired leads and single lead 3 are opposite the KiCad footprint at the released angle, as confirmed in the reported preview. Turning 180 degrees aligns all three pads for the DMG1012T-7 gate/source/drain."
+    },
+    {
+      "reference": "Q11",
+      "lcsc_part": "C20512",
+      "footprint": "Package_TO_SOT_SMD:SOT-523",
+      "value": "DMG1012T-7",
+      "side": "Top",
+      "source_rotation_deg": 270.0,
+      "base_rotation_deg": 270.0,
+      "target_rotation_deg": 90.0,
+      "status": "proposed",
+      "notes": "The exact C20512 supplier 1/2 paired leads and single lead 3 are opposite the KiCad footprint at the released angle, as confirmed in the reported preview. Turning 180 degrees aligns all three pads for the DMG1012T-7 gate/source/drain."
+    },
+    {
+      "reference": "Q12",
+      "lcsc_part": "C20512",
+      "footprint": "Package_TO_SOT_SMD:SOT-523",
+      "value": "DMG1012T-7",
+      "side": "Top",
+      "source_rotation_deg": 270.0,
+      "base_rotation_deg": 270.0,
+      "target_rotation_deg": 90.0,
+      "status": "proposed",
+      "notes": "The exact C20512 supplier 1/2 paired leads and single lead 3 are opposite the KiCad footprint at the released angle, as confirmed in the reported preview. Turning 180 degrees aligns all three pads for the DMG1012T-7 gate/source/drain."
+    },
+    {
+      "reference": "Q13",
+      "lcsc_part": "C20512",
+      "footprint": "Package_TO_SOT_SMD:SOT-523",
+      "value": "DMG1012T-7",
+      "side": "Top",
+      "source_rotation_deg": 270.0,
+      "base_rotation_deg": 270.0,
+      "target_rotation_deg": 90.0,
+      "status": "proposed",
+      "notes": "The exact C20512 supplier 1/2 paired leads and single lead 3 are opposite the KiCad footprint at the released angle, as confirmed in the reported preview. Turning 180 degrees aligns all three pads for the DMG1012T-7 gate/source/drain."
+    }
+  ]
+}

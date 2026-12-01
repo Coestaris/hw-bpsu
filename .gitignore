@@ -67,6 +67,7 @@ components.sqlite3-wal
 *.xml
 
 *.csv
+!assets/Assembly_Review/*-published-cpl.csv
 
 # Generated release artifacts are published by GitHub Actions, never committed.
 hardware/**/manufacturing/
