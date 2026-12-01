@@ -107449,6 +107449,7 @@
 		(attr through_hole exclude_from_bom))
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
+		(attr exclude_from_bom)
 		(uuid "01126dd6-7982-4298-8bd2-3c866ab9e987")
 		(at 156.488647 86.152137 180)
 		(descr "SMD pad as test Point, diameter 1.0mm")
@@ -107737,6 +107738,7 @@
 	)
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
+		(attr exclude_from_bom)
 		(uuid "05392b87-21c5-4897-af3f-68f6caf6b17f")
 		(at 152.46536 133.7564 180)
 		(descr "SMD pad as test Point, diameter 1.0mm")
@@ -107980,6 +107982,7 @@
 	)
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
+		(attr exclude_from_bom)
 		(uuid "1591beea-8126-4e56-8995-26c10ecf3c11")
 		(at 158.066144 70.25 180)
 		(descr "SMD pad as test Point, diameter 1.0mm")
@@ -108214,6 +108217,7 @@
 	)
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
+		(attr exclude_from_bom)
 		(uuid "1ea6660b-78cb-4ee8-ab7f-11b59c0f72e1")
 		(at 127.508 138.7348 180)
 		(descr "SMD pad as test Point, diameter 1.0mm")
@@ -108455,6 +108459,7 @@
 	)
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
+		(attr exclude_from_bom)
 		(uuid "240588fb-2c49-4afe-a8c8-e262bf1b9f82")
 		(at 156.718 133.027075 180)
 		(descr "SMD pad as test Point, diameter 1.0mm")
@@ -109073,6 +109078,7 @@
 	)
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
+		(attr exclude_from_bom)
 		(uuid "2960778f-2c4f-42bb-8ac2-b34a76816d2b")
 		(at 161.505972 124.291939 180)
 		(descr "SMD pad as test Point, diameter 1.0mm")
@@ -109337,6 +109343,7 @@
 	)
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
+		(attr exclude_from_bom)
 		(uuid "303a96fc-9d2c-4db5-9942-61e0dc563ab2")
 		(at 147.024215 55.899244 180)
 		(descr "SMD pad as test Point, diameter 1.0mm")
@@ -109552,6 +109559,7 @@
 	)
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
+		(attr exclude_from_bom)
 		(uuid "31d48e1b-fa9e-46bf-926a-ae2784a8538c")
 		(at 156.718 128.811114)
 		(descr "SMD pad as test Point, diameter 1.0mm")
@@ -109818,6 +109826,7 @@
 	)
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
+		(attr exclude_from_bom)
 		(uuid "3aad5d4c-db8f-4d0f-bbfe-68b5d3250ffb")
 		(at 120.3452 133.700358)
 		(descr "SMD pad as test Point, diameter 1.0mm")
@@ -110065,6 +110074,7 @@
 	)
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
+		(attr exclude_from_bom)
 		(uuid "3fb1ae0d-5a3a-4c16-ad45-d7ce0a8e2628")
 		(at 164.487478 73.671423 180)
 		(descr "SMD pad as test Point, diameter 1.0mm")
@@ -110329,6 +110339,7 @@
 	)
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
+		(attr exclude_from_bom)
 		(uuid "5a337d7a-f734-427f-a887-7fe9702c6df9")
 		(at 152.46536 112.58 180)
 		(descr "SMD pad as test Point, diameter 1.0mm")
@@ -110563,6 +110574,7 @@
 	)
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
+		(attr exclude_from_bom)
 		(uuid "6dddbdef-f851-4a35-a370-bcf0299480bc")
 		(at 132.334 85.1916 180)
 		(descr "SMD pad as test Point, diameter 1.0mm")
@@ -110760,6 +110772,7 @@
 	)
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
+		(attr exclude_from_bom)
 		(uuid "71e963e5-5c88-424a-90af-ea91e7a4bde0")
 		(at 169.034415 79.801645 180)
 		(descr "SMD pad as test Point, diameter 1.0mm")
@@ -112717,6 +112730,7 @@
 	)
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
+		(attr exclude_from_bom)
 		(uuid "8b7a5e8b-792e-404c-a26d-31efba3b0a65")
 		(at 152.46536 122.980651 180)
 		(descr "SMD pad as test Point, diameter 1.0mm")
@@ -112981,6 +112995,7 @@
 	)
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
+		(attr exclude_from_bom)
 		(uuid "909ef440-c9d9-4179-9ed3-11719b3436e9")
 		(at 154.280429 61.73208 180)
 		(descr "SMD pad as test Point, diameter 1.0mm")
@@ -113229,6 +113244,7 @@
 	)
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
+		(attr exclude_from_bom)
 		(uuid "968a4195-18cb-4d19-a36d-37690f5dcb60")
 		(at 128.27 100.8888 180)
 		(descr "SMD pad as test Point, diameter 1.0mm")
@@ -113529,7 +113545,7 @@
 			)
 		)
 		(zone_connect 1)
-		(attr allow_soldermask_bridges)
+		(attr allow_soldermask_bridges exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
 			(pts
@@ -113743,6 +113759,7 @@
 	)
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
+		(attr exclude_from_bom)
 		(uuid "ab4936ca-28f7-4c44-96f3-ecb9e0033716")
 		(at 144.881793 121.801602 180)
 		(descr "SMD pad as test Point, diameter 1.0mm")
@@ -114089,7 +114106,7 @@
 			)
 		)
 		(zone_connect 1)
-		(attr allow_soldermask_bridges)
+		(attr allow_soldermask_bridges exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
 			(pts
@@ -114303,6 +114320,7 @@
 	)
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
+		(attr exclude_from_bom)
 		(uuid "bd095db9-9ce4-487c-8f75-1a9a70f6e1f8")
 		(at 156.846527 112.295829 180)
 		(descr "SMD pad as test Point, diameter 1.0mm")
@@ -114538,6 +114556,7 @@
 	)
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
+		(attr exclude_from_bom)
 		(uuid "c867d0a0-7020-45bb-a52a-4dcf4881668f")
 		(at 128.1684 106.5276 180)
 		(descr "SMD pad as test Point, diameter 1.0mm")
@@ -115131,6 +115150,7 @@
 	)
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
+		(attr exclude_from_bom)
 		(uuid "cfdd1110-8358-4466-98ca-464827a58187")
 		(at 144.8308 132.4356 180)
 		(descr "SMD pad as test Point, diameter 1.0mm")
@@ -115700,6 +115720,7 @@
 	)
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
+		(attr exclude_from_bom)
 		(uuid "e1e4d0b7-354f-4921-ace6-2699aa320e35")
 		(at 158.6992 107.0356 180)
 		(descr "SMD pad as test Point, diameter 1.0mm")
@@ -115886,6 +115907,7 @@
 	)
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
+		(attr exclude_from_bom)
 		(uuid "e2bbbc25-338d-4a0a-ae13-2da485c86030")
 		(at 161.505972 111.033139 180)
 		(descr "SMD pad as test Point, diameter 1.0mm")
@@ -116273,6 +116295,7 @@
 	)
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
+		(attr exclude_from_bom)
 		(uuid "ef888397-fe9b-4104-97bb-bfa76b123be1")
 		(at 123.9012 133.700358 180)
 		(descr "SMD pad as test Point, diameter 1.0mm")
