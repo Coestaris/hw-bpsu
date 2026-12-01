@@ -1,6 +1,7 @@
-# BPSU - battery-backed power supply
+# BPSU - Battery Power Supply Unit (UPS)
 
-Work in progress. BPSU combines USB-C Power Delivery input, a five-series-cell battery, and regulated outputs for a Banana Pi M1 Plus and peripheral loads. It is also intended to support standalone 12 V UPS use.
+The board combines USB-C Power Delivery input (up to 60W), a five-series-cell Li-ion battery, and regulated 3 outputs: 12V, switchable 9V or 5V, and non-switchable 5V. Mounting holes are compatible 
+with both Raspberry PI 3 model B and later, and Banana PI M1 Plus using separate 2 mounting sets and compatible 40-pin connector.
 
 ## Goals and architecture
 
