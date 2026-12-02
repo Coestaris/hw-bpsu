@@ -1,0 +1,293 @@
+{
+  "categories": [
+    "resistor"
+  ],
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 1,
+          "section": "0603 thick-film chip resistor family"
+        },
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 2,
+          "section": "Ordering Procedure"
+        }
+      ],
+      "family_members": [
+        "0603WAF220KT5E"
+      ],
+      "package_variant": "0603",
+      "requested_mpn": "0603WAF220KT5E",
+      "status": "family"
+    },
+    "manufacturer": "Royalohm",
+    "pages": 5,
+    "path": "0603WAF220KT5E.pdf",
+    "sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d"
+  },
+  "extracted_at": "2026-12-02T13:19:20+00:00",
+  "extractor_version": "manual-review-1",
+  "manufacturer": "Royalohm",
+  "missing": [
+    "The manufacturer does not number the two symmetric terminals.",
+    "The PDF does not identify a part-specific simulation model.",
+    "The complete order code is decoded from the family ordering table and corroborated by the exact JLCPCB catalog record.",
+    "The 0603 power rating derates above 70 \u00b0C to zero at 155 \u00b0C as shown by the family derating curve on page 1.",
+    "The short-time overload characteristic is a qualification test. The PDF gives no exact-value pulse power and energy curve for VBUS hot-plug qualification.",
+    "No exact-value voltage coefficient, current noise index or frequency-dependent impedance curve is provided.",
+    "The family publishes load-life qualification limits. It does not publish an in-circuit aging rate or an exact resistance-drift distribution.",
+    "No numeric application-specific PCB land dimensions are asserted by this evidence.",
+    "The family performance table shows 200 ppm/\u00b0C for 0603 at 1\u201310 \u03a9. The exact C22939 catalog record lists 400 ppm/\u00b0C. Use the wider catalog magnitude for circuit margin until the manufacturer resolves the discrepancy."
+  ],
+  "mpn": "0603WAF220KT5E",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "0603WAF220KT5E"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 1,
+          "section": "Dimensions, 0603 row"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "0603",
+      "package_body": {
+        "height_mm": 0.45,
+        "length_mm": 1.6,
+        "width_mm": 0.8
+      },
+      "pin_count": 2,
+      "thermal_pad": false
+    }
+  ],
+  "pins": [],
+  "quality": {
+    "base_specs": 90,
+    "category_specs": 90,
+    "evidence": 100,
+    "identity": 90,
+    "overall": 94,
+    "pinout": 100
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "order_code",
+          "unit": null,
+          "value": "0603WAF220KT5E"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 2,
+          "section": "Ordering Procedure"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "nominal_resistance",
+      "typ": 2.2,
+      "unit": "ohm"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "order_code",
+          "unit": null,
+          "value": "0603WAF220KT5E"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 2,
+          "section": "Ordering Procedure"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "tolerance_magnitude",
+      "typ": 1,
+      "unit": "percent"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [
+        {
+          "operator": "<=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 70
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 1,
+          "section": "0603 power, voltage, and temperature rating table"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.1,
+      "name": "rated_power",
+      "unit": "W"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "actual_applied_voltage",
+          "unit": null,
+          "value": "limited by rated power and resistance"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 1,
+          "section": "0603 power, voltage, and temperature rating table"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 75,
+      "name": "maximum_working_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "applicability",
+          "unit": "",
+          "value": "package voltage ceiling"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 1,
+          "section": "0603 power, voltage, and temperature rating table"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 150,
+      "name": "maximum_overload_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 1,
+          "section": "0603 power, voltage, and temperature rating table"
+        }
+      ],
+      "fact_kind": "fact",
+      "min": 300,
+      "name": "dielectric_withstand_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 1,
+          "section": "0603 power, voltage, and temperature rating table"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 155,
+      "min": -55,
+      "name": "operating_temperature",
+      "unit": "degC"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "resistance_range",
+          "unit": null,
+          "value": "1\u201310 \u03a9 family row"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 2,
+          "section": "Performance Specifications, 0603 row"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 200,
+      "name": "temperature_coefficient_magnitude",
+      "unit": "ppm/degC"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6344d3f6a60ea3d3a4c4726f3562df5847a0e5910ce0bd4356328c1363a25f0d",
+          "method": "table",
+          "page": 2,
+          "section": "Performance Specifications, 0603 row"
+        }
+      ],
+      "fact_kind": "fact",
+      "min": 1000000000.0,
+      "name": "insulation_resistance",
+      "unit": "ohm"
+    }
+  ],
+  "status": "candidate"
+}

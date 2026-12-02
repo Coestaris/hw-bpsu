@@ -1,0 +1,274 @@
+{
+  "categories": [
+    "capacitor"
+  ],
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "74381eec69914a89fda7636337abb707e81898499dec3d28c3d2fd8a78d05e35",
+          "method": "table",
+          "page": 1,
+          "section": "Samsung Part Number"
+        }
+      ],
+      "family_members": [
+        "CL10B223KB8NNNC"
+      ],
+      "package_variant": "0603",
+      "requested_mpn": "CL10B223KB8NNNC",
+      "status": "exact"
+    },
+    "manufacturer": "Samsung Electro-Mechanics",
+    "pages": 3,
+    "path": "CL10B223KB8NNNC.pdf",
+    "sha256": "74381eec69914a89fda7636337abb707e81898499dec3d28c3d2fd8a78d05e35"
+  },
+  "extracted_at": "2026-12-02T13:19:20+00:00",
+  "extractor_version": "manual-review-1",
+  "manufacturer": "Samsung Electro-Mechanics",
+  "missing": [
+    "The manufacturer does not number the two symmetric terminals.",
+    "The PDF does not identify a part-specific simulation model.",
+    "The PDF specifies insulation resistance as the smaller of 10000 M\u03a9 and 500 M\u03a9\u00b7\u00b5F divided by capacitance, measured at rated voltage after 60\u2013120 s.",
+    "The reference sheet does not publish a DC bias curve. Samsung's separate product chart provides typical DC-bias behavior for the exact part family.",
+    "The reference sheet does not guarantee effective capacitance over combined tolerance, bias, temperature and aging, and it gives no aging rate.",
+    "No guaranteed exact-part ESR, ESL, self-resonance frequency, ripple current or thermal resistance is given.",
+    "No application land pattern appears in the reference sheet."
+  ],
+  "mpn": "CL10B223KB8NNNC",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "CL10B223KB8NNNC"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "74381eec69914a89fda7636337abb707e81898499dec3d28c3d2fd8a78d05e35",
+          "method": "table",
+          "page": 1,
+          "section": "Structure & Dimension, CL10B223KB8NNNC row"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "0603",
+      "package_body": {
+        "height_mm": 0.8,
+        "length_mm": 1.6,
+        "width_mm": 0.8
+      },
+      "pin_count": 2,
+      "thermal_pad": false
+    }
+  ],
+  "pins": [],
+  "quality": {
+    "base_specs": 90,
+    "category_specs": 90,
+    "evidence": 100,
+    "identity": 100,
+    "overall": 94,
+    "pinout": 100
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "test_frequency",
+          "unit": "Hz",
+          "value": 1000
+        },
+        {
+          "operator": "=",
+          "parameter": "ac_test_voltage",
+          "unit": "Vrms",
+          "value": 1.0
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "74381eec69914a89fda7636337abb707e81898499dec3d28c3d2fd8a78d05e35",
+          "method": "table",
+          "page": 1,
+          "section": "Samsung Part Number"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "capacitance",
+      "typ": 2.2e-08,
+      "unit": "F"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "test_frequency",
+          "unit": "Hz",
+          "value": 1000
+        },
+        {
+          "operator": "=",
+          "parameter": "ac_test_voltage",
+          "unit": "Vrms",
+          "value": 1.0
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "74381eec69914a89fda7636337abb707e81898499dec3d28c3d2fd8a78d05e35",
+          "method": "table",
+          "page": 1,
+          "section": "Samsung Part Number"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 10,
+      "min": -10,
+      "name": "tolerance",
+      "unit": "percent"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "74381eec69914a89fda7636337abb707e81898499dec3d28c3d2fd8a78d05e35",
+          "method": "table",
+          "page": 1,
+          "section": "Samsung Part Number"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 50,
+      "name": "rated_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "74381eec69914a89fda7636337abb707e81898499dec3d28c3d2fd8a78d05e35",
+          "method": "table",
+          "page": 2,
+          "section": "Samsung Reliability Test and Judgement Condition"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 125,
+      "min": -55,
+      "name": "operating_temperature",
+      "unit": "degC"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "temperature_range",
+          "unit": null,
+          "value": "\u221255 to +125 \u00b0C"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "74381eec69914a89fda7636337abb707e81898499dec3d28c3d2fd8a78d05e35",
+          "method": "table",
+          "page": 2,
+          "section": "Samsung Reliability Test and Judgement Condition"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 15,
+      "min": -15,
+      "name": "temperature_capacitance_change",
+      "unit": "percent"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "74381eec69914a89fda7636337abb707e81898499dec3d28c3d2fd8a78d05e35",
+          "method": "table",
+          "page": 2,
+          "section": "Samsung Reliability Test and Judgement Condition"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.025,
+      "name": "dissipation_factor",
+      "unit": null
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test_basis",
+          "unit": null,
+          "value": "250% of rated voltage"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "74381eec69914a89fda7636337abb707e81898499dec3d28c3d2fd8a78d05e35",
+          "method": "table",
+          "page": 2,
+          "section": "Samsung Reliability Test and Judgement Condition"
+        }
+      ],
+      "fact_kind": "fact",
+      "min": 125,
+      "name": "dielectric_withstand_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "application_recommendation",
+      "conditions": [
+        {
+          "operator": "<=",
+          "parameter": "peak_duration",
+          "unit": "s",
+          "value": 10
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "74381eec69914a89fda7636337abb707e81898499dec3d28c3d2fd8a78d05e35",
+          "method": "prose",
+          "page": 2,
+          "section": "Recommended Soldering Method"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 260,
+      "min": 255,
+      "name": "reflow_peak_temperature",
+      "unit": "degC"
+    }
+  ],
+  "status": "candidate"
+}
