@@ -1,0 +1,465 @@
+{
+  "categories": [
+    "diode"
+  ],
+  "document": {
+    "document_number": "FGH/BD-0053.01-21B",
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "3a6caf350b15816633bfee4b063cc7ad5a3f337d32b0366817f95e4b7b77eb76",
+          "method": "prose",
+          "page": 1,
+          "section": "NationStar part identification"
+        }
+      ],
+      "family_members": [
+        "NCD0805R1"
+      ],
+      "package_variant": "0805 red LED",
+      "requested_mpn": "NCD0805R1",
+      "status": "exact"
+    },
+    "manufacturer": "Foshan NationStar Optoelectronics",
+    "pages": 2,
+    "path": "NCD0805R1.pdf",
+    "sha256": "3a6caf350b15816633bfee4b063cc7ad5a3f337d32b0366817f95e4b7b77eb76"
+  },
+  "extracted_at": "2026-12-02T11:15:48+00:00",
+  "extractor_version": "manual-review-1",
+  "manufacturer": "Foshan NationStar Optoelectronics",
+  "missing": [
+    "No guaranteed forward voltage or luminous intensity is given at the board's sub-milliamp indicator currents.",
+    "No numeric ESD withstand rating, junction temperature limit, thermal resistance or thermal derating curve is specified.",
+    "No junction capacitance, reverse recovery or aging drift curve is specified.",
+    "No manufacturer simulation model or lifecycle status is stated.",
+    "The manufacturer diode drawing identifies the cathode at the end with green corner marks and the anode opposite. It does not assign terminal numbers.",
+    "The manufacturer labels electro-optical values as reference only and directs the reader to the delivered product label for actual bins.",
+    "No soldering temperature or time profile is specified in this two-page document."
+  ],
+  "mpn": "NCD0805R1",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "NCD0805R1"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "3a6caf350b15816633bfee4b063cc7ad5a3f337d32b0366817f95e4b7b77eb76",
+          "method": "table",
+          "page": 2,
+          "section": "Outline Dimension, diode diagram and lands"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "0805 LED",
+      "package_body": {
+        "height_mm": 0.6,
+        "length_mm": 2.0,
+        "width_mm": 1.2
+      },
+      "pin_count": 2,
+      "recommended_land_pattern": {
+        "dimensions": {
+          "gap_mm": 0.9,
+          "pad_center_pitch_mm": 1.7,
+          "pad_length_mm": 0.8,
+          "pad_width_mm": 1.2
+        },
+        "evidence": [
+          {
+            "confidence": "high",
+            "document_sha256": "3a6caf350b15816633bfee4b063cc7ad5a3f337d32b0366817f95e4b7b77eb76",
+            "method": "table",
+            "page": 2,
+            "section": "Outline Dimension, diode diagram and lands"
+          }
+        ],
+        "page": 2
+      },
+      "thermal_pad": false
+    }
+  ],
+  "pins": [],
+  "quality": {
+    "base_specs": 90,
+    "category_specs": 90,
+    "evidence": 100,
+    "identity": 100,
+    "overall": 92,
+    "pinout": 90
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "3a6caf350b15816633bfee4b063cc7ad5a3f337d32b0366817f95e4b7b77eb76",
+          "method": "table",
+          "page": 1,
+          "section": "Absolute Maximum Ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 25,
+      "name": "dc_forward_current",
+      "unit": "mA"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "<=",
+          "parameter": "pulse_width",
+          "unit": "ms",
+          "value": 0.1
+        },
+        {
+          "operator": "<=",
+          "parameter": "duty_cycle",
+          "unit": "%",
+          "value": 10
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "3a6caf350b15816633bfee4b063cc7ad5a3f337d32b0366817f95e4b7b77eb76",
+          "method": "table",
+          "page": 1,
+          "section": "Absolute Maximum Ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 50,
+      "name": "peak_forward_current",
+      "unit": "mA"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "3a6caf350b15816633bfee4b063cc7ad5a3f337d32b0366817f95e4b7b77eb76",
+          "method": "table",
+          "page": 1,
+          "section": "Absolute Maximum Ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 65,
+      "name": "power_dissipation",
+      "unit": "mW"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "3a6caf350b15816633bfee4b063cc7ad5a3f337d32b0366817f95e4b7b77eb76",
+          "method": "table",
+          "page": 1,
+          "section": "Absolute Maximum Ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 5,
+      "name": "reverse_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "3a6caf350b15816633bfee4b063cc7ad5a3f337d32b0366817f95e4b7b77eb76",
+          "method": "table",
+          "page": 1,
+          "section": "Absolute Maximum Ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 85,
+      "min": -30,
+      "name": "operating_temperature",
+      "unit": "degC"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "3a6caf350b15816633bfee4b063cc7ad5a3f337d32b0366817f95e4b7b77eb76",
+          "method": "table",
+          "page": 1,
+          "section": "Absolute Maximum Ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 100,
+      "min": -40,
+      "name": "storage_temperature",
+      "unit": "degC"
+    },
+    {
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "reverse_voltage",
+          "unit": "V",
+          "value": 5
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "3a6caf350b15816633bfee4b063cc7ad5a3f337d32b0366817f95e4b7b77eb76",
+          "method": "table",
+          "page": 1,
+          "section": "Electro-Optical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 10,
+      "name": "reverse_current",
+      "unit": "uA"
+    },
+    {
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "mA",
+          "value": 20
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "3a6caf350b15816633bfee4b063cc7ad5a3f337d32b0366817f95e4b7b77eb76",
+          "method": "table",
+          "page": 1,
+          "section": "Electro-Optical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 2.6,
+      "min": 1.5,
+      "name": "forward_voltage",
+      "typ": 2.0,
+      "unit": "V"
+    },
+    {
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "mA",
+          "value": 20
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "3a6caf350b15816633bfee4b063cc7ad5a3f337d32b0366817f95e4b7b77eb76",
+          "method": "table",
+          "page": 1,
+          "section": "Electro-Optical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 230,
+      "min": 50,
+      "name": "luminous_intensity",
+      "typ": 115,
+      "unit": "mcd"
+    },
+    {
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "3a6caf350b15816633bfee4b063cc7ad5a3f337d32b0366817f95e4b7b77eb76",
+          "method": "table",
+          "page": 1,
+          "section": "Electro-Optical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "viewing_angle",
+      "typ": 130,
+      "unit": "deg"
+    },
+    {
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "mA",
+          "value": 20
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "3a6caf350b15816633bfee4b063cc7ad5a3f337d32b0366817f95e4b7b77eb76",
+          "method": "table",
+          "page": 1,
+          "section": "Electro-Optical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "spectral_half_width",
+      "typ": 15,
+      "unit": "nm"
+    },
+    {
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "mA",
+          "value": 20
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "3a6caf350b15816633bfee4b063cc7ad5a3f337d32b0366817f95e4b7b77eb76",
+          "method": "table",
+          "page": 1,
+          "section": "Electro-Optical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 630,
+      "min": 615,
+      "name": "dominant_wavelength",
+      "typ": 620,
+      "unit": "nm"
+    },
+    {
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "mA",
+          "value": 20
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "3a6caf350b15816633bfee4b063cc7ad5a3f337d32b0366817f95e4b7b77eb76",
+          "method": "table",
+          "page": 1,
+          "section": "Electro-Optical Characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "peak_wavelength",
+      "typ": 630,
+      "unit": "nm"
+    }
+  ],
+  "status": "candidate"
+}

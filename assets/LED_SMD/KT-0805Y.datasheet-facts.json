@@ -1,0 +1,1180 @@
+{
+  "categories": [
+    "diode"
+  ],
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "prose",
+          "page": 1,
+          "section": "Approval specification, manufacturer, package variant and issue date"
+        }
+      ],
+      "family_members": [
+        "KT-0805Y"
+      ],
+      "package_variant": "0805 yellow LED",
+      "requested_mpn": "KT-0805Y",
+      "status": "family"
+    },
+    "manufacturer": "Hubei KENTO Elec",
+    "pages": 11,
+    "path": "KT-0805Y.pdf",
+    "revision": "A.0",
+    "revision_date": "2018-12-06",
+    "sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972"
+  },
+  "extracted_at": "2026-12-02T11:15:48+00:00",
+  "extractor_version": "manual-review-1",
+  "manufacturer": "Hubei KENTO Elec",
+  "missing": [
+    "No guaranteed forward voltage or luminous intensity is given at the board's sub-milliamp indicator currents.",
+    "No numeric ESD withstand rating, junction temperature limit, thermal resistance or thermal derating curve is specified.",
+    "No junction capacitance, reverse recovery or aging drift curve is specified.",
+    "No manufacturer simulation model or lifecycle status is stated.",
+    "The approval document labels the yellow 0805 variant. The exact KT-0805Y order code is supplied by its linked C-code catalog record C2296.",
+    "The manufacturer publishes separate optical and electrical bins. The catalog order code has no fixed bin."
+  ],
+  "mpn": "KT-0805Y",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "KT-0805Y"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 2,
+          "section": "Section 2 package profile, diode diagram and suggested land pattern"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "0805 LED",
+      "package_body": {
+        "height_mm": 0.85,
+        "length_mm": 2.0,
+        "width_mm": 1.25
+      },
+      "pin_count": 2,
+      "recommended_land_pattern": {
+        "dimensions": {
+          "gap_mm": 0.9,
+          "pad_center_pitch_mm": 1.9,
+          "pad_length_mm": 1.0,
+          "pad_width_mm": 1.4
+        },
+        "evidence": [
+          {
+            "confidence": "high",
+            "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+            "method": "table",
+            "page": 2,
+            "section": "Section 2 package profile, diode diagram and suggested land pattern"
+          }
+        ],
+        "page": 2
+      },
+      "thermal_pad": false
+    }
+  ],
+  "pins": [
+    {
+      "description": "Unmarked end in the top view.",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 2,
+          "section": "Section 2 package profile, diode diagram and suggested land pattern"
+        }
+      ],
+      "functions": [
+        "anode"
+      ],
+      "name": "A",
+      "numbers": [
+        "1"
+      ],
+      "type": "passive"
+    },
+    {
+      "description": "Marked end in the top view. The underside triangle points toward the cathode.",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 2,
+          "section": "Section 2 package profile, diode diagram and suggested land pattern"
+        }
+      ],
+      "functions": [
+        "cathode"
+      ],
+      "name": "K",
+      "numbers": [
+        "2"
+      ],
+      "type": "passive"
+    }
+  ],
+  "quality": {
+    "base_specs": 90,
+    "category_specs": 90,
+    "evidence": 100,
+    "identity": 85,
+    "overall": 92,
+    "pinout": 100
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 3,
+          "section": "Section 4 absolute maximum ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 25,
+      "name": "dc_forward_current",
+      "unit": "mA"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "<=",
+          "parameter": "pulse_width",
+          "unit": "ms",
+          "value": 0.1
+        },
+        {
+          "operator": "<=",
+          "parameter": "duty_cycle",
+          "unit": "%",
+          "value": 10
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 3,
+          "section": "Section 4 absolute maximum ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 60,
+      "name": "peak_forward_current",
+      "unit": "mA"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 3,
+          "section": "Section 4 absolute maximum ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 40,
+      "name": "power_dissipation",
+      "unit": "mW"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 3,
+          "section": "Section 4 absolute maximum ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 5,
+      "name": "reverse_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 3,
+          "section": "Section 4 absolute maximum ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 85,
+      "min": -40,
+      "name": "operating_temperature",
+      "unit": "degC"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 3,
+          "section": "Section 4 absolute maximum ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 85,
+      "min": -40,
+      "name": "storage_temperature",
+      "unit": "degC"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "<=",
+          "parameter": "duration",
+          "unit": "s",
+          "value": 10
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 3,
+          "section": "Section 4 absolute maximum ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 260,
+      "name": "reflow_peak_temperature",
+      "unit": "degC"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "<=",
+          "parameter": "duration",
+          "unit": "s",
+          "value": 3
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 3,
+          "section": "Section 4 absolute maximum ratings"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 300,
+      "name": "hand_soldering_temperature",
+      "unit": "degC"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "reverse_voltage",
+          "unit": "V",
+          "value": 5
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 3,
+          "section": "Section 5 electrical and optical characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 5,
+      "name": "reverse_current",
+      "unit": "uA"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "mA",
+          "value": 10
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 3,
+          "section": "Section 5 electrical and optical characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 2.4,
+      "min": 1.8,
+      "name": "forward_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "mA",
+          "value": 20
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 3,
+          "section": "Section 5 electrical and optical characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 175,
+      "min": 70,
+      "name": "luminous_intensity",
+      "unit": "mcd"
+    },
+    {
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "mA",
+          "value": 20
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 3,
+          "section": "Section 5 electrical and optical characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "viewing_angle",
+      "typ": 120,
+      "unit": "deg"
+    },
+    {
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "mA",
+          "value": 20
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 3,
+          "section": "Section 5 electrical and optical characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "spectral_half_width",
+      "typ": 20,
+      "unit": "nm"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "mA",
+          "value": 20
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 3,
+          "section": "Section 5 electrical and optical characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 594,
+      "min": 584,
+      "name": "dominant_wavelength",
+      "unit": "nm"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "mA",
+          "value": 20
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 3,
+          "section": "Section 5 electrical and optical characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 596,
+      "min": 586,
+      "name": "peak_wavelength",
+      "unit": "nm"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "mA",
+          "value": 20
+        },
+        {
+          "operator": "text",
+          "parameter": "bin",
+          "unit": null,
+          "value": "P18"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 4,
+          "section": "Section 6.1, bin P18"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 85,
+      "min": 70,
+      "name": "luminous_intensity",
+      "unit": "mcd"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "mA",
+          "value": 20
+        },
+        {
+          "operator": "text",
+          "parameter": "bin",
+          "unit": null,
+          "value": "P19"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 4,
+          "section": "Section 6.1, bin P19"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 100,
+      "min": 85,
+      "name": "luminous_intensity",
+      "unit": "mcd"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "mA",
+          "value": 20
+        },
+        {
+          "operator": "text",
+          "parameter": "bin",
+          "unit": null,
+          "value": "P20"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 4,
+          "section": "Section 6.1, bin P20"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 120,
+      "min": 100,
+      "name": "luminous_intensity",
+      "unit": "mcd"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "mA",
+          "value": 20
+        },
+        {
+          "operator": "text",
+          "parameter": "bin",
+          "unit": null,
+          "value": "P21"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 4,
+          "section": "Section 6.1, bin P21"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 145,
+      "min": 120,
+      "name": "luminous_intensity",
+      "unit": "mcd"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "mA",
+          "value": 20
+        },
+        {
+          "operator": "text",
+          "parameter": "bin",
+          "unit": null,
+          "value": "P22"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 4,
+          "section": "Section 6.1, bin P22"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 175,
+      "min": 145,
+      "name": "luminous_intensity",
+      "unit": "mcd"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "mA",
+          "value": 20
+        },
+        {
+          "operator": "text",
+          "parameter": "bin",
+          "unit": null,
+          "value": "VE"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 4,
+          "section": "Section 6.2, bin VE"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1.9,
+      "min": 1.8,
+      "name": "forward_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "mA",
+          "value": 20
+        },
+        {
+          "operator": "text",
+          "parameter": "bin",
+          "unit": null,
+          "value": "VF"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 4,
+          "section": "Section 6.2, bin VF"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 2.0,
+      "min": 1.9,
+      "name": "forward_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "mA",
+          "value": 20
+        },
+        {
+          "operator": "text",
+          "parameter": "bin",
+          "unit": null,
+          "value": "VG"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 4,
+          "section": "Section 6.2, bin VG"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 2.1,
+      "min": 2.0,
+      "name": "forward_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "mA",
+          "value": 20
+        },
+        {
+          "operator": "text",
+          "parameter": "bin",
+          "unit": null,
+          "value": "VH"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 4,
+          "section": "Section 6.2, bin VH"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 2.2,
+      "min": 2.1,
+      "name": "forward_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "mA",
+          "value": 20
+        },
+        {
+          "operator": "text",
+          "parameter": "bin",
+          "unit": null,
+          "value": "VI"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 4,
+          "section": "Section 6.2, bin VI"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 2.3,
+      "min": 2.2,
+      "name": "forward_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "mA",
+          "value": 20
+        },
+        {
+          "operator": "text",
+          "parameter": "bin",
+          "unit": null,
+          "value": "VJ"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 4,
+          "section": "Section 6.2, bin VJ"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 2.4,
+      "min": 2.3,
+      "name": "forward_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "mA",
+          "value": 20
+        },
+        {
+          "operator": "text",
+          "parameter": "bin",
+          "unit": null,
+          "value": "Y3"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 4,
+          "section": "Section 6.3, bin Y3"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 586,
+      "min": 584,
+      "name": "dominant_wavelength",
+      "unit": "nm"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "mA",
+          "value": 20
+        },
+        {
+          "operator": "text",
+          "parameter": "bin",
+          "unit": null,
+          "value": "Y4"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 4,
+          "section": "Section 6.3, bin Y4"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 588,
+      "min": 586,
+      "name": "dominant_wavelength",
+      "unit": "nm"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "mA",
+          "value": 20
+        },
+        {
+          "operator": "text",
+          "parameter": "bin",
+          "unit": null,
+          "value": "Y5"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 4,
+          "section": "Section 6.3, bin Y5"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 590,
+      "min": 588,
+      "name": "dominant_wavelength",
+      "unit": "nm"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "mA",
+          "value": 20
+        },
+        {
+          "operator": "text",
+          "parameter": "bin",
+          "unit": null,
+          "value": "Y6"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 4,
+          "section": "Section 6.3, bin Y6"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 592,
+      "min": 590,
+      "name": "dominant_wavelength",
+      "unit": "nm"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "degC",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "forward_current",
+          "unit": "mA",
+          "value": 20
+        },
+        {
+          "operator": "text",
+          "parameter": "bin",
+          "unit": null,
+          "value": "Y7"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "method": "table",
+          "page": 4,
+          "section": "Section 6.3, bin Y7"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 594,
+      "min": 592,
+      "name": "dominant_wavelength",
+      "unit": "nm"
+    }
+  ],
+  "status": "candidate"
+}

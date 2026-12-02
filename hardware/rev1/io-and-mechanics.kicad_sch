@@ -4965,7 +4965,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "15k"
+		(property "Value" "2.2k"
 			(at 252.73 123.1899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5032,7 +5032,7 @@
 				(justify right)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0402WGF1502TCE_C25756.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF2201TCE_C25879.pdf"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -5054,7 +5054,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1502TCE"
+		(property "Manufacturer Part Number" "0402WGF2201TCE"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -5076,7 +5076,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25756"
+		(property "LCSC" "C25879"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -5087,7 +5087,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25756"
+		(property "LCSC Part #" "C25879"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -5142,7 +5142,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF1502TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF2201TCE.datasheet-facts.json"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -5203,7 +5203,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 186.69 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -5214,7 +5214,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/011ec3e8cb1e825f6961d29bc4db4c7a.pdf?productCode=C2286"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/de342fde3322df0797012cd7a04e2194.pdf?productCode=C2297"
 			(at 186.69 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -5247,7 +5247,7 @@
 				)
 			)
 		)
-		(property "Size" "0603"
+		(property "Size" "0805"
 			(at 190.5 133.6674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5258,7 +5258,7 @@
 				(justify right)
 			)
 		)
-		(property "Color" "Red"
+		(property "Color" "Green"
 			(at 190.5 136.2074 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5269,7 +5269,7 @@
 				(justify right)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/LED_SMD/KT-0603R.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/LED_SMD/KT-0805G.datasheet-facts.json"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -5280,7 +5280,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231112_Hubei-KENTO-Elec-KT-0603R_C2286.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1806151820_Hubei-KENTO-Elec-KT-0805G_C2297.pdf"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -5302,7 +5302,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "KT-0603R"
+		(property "Manufacturer Part Number" "KT-0805G"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -5324,7 +5324,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2286"
+		(property "LCSC" "C2297"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -5335,7 +5335,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2286"
+		(property "LCSC Part #" "C2297"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -5474,7 +5474,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "15k"
+		(property "Value" "1k"
 			(at 241.3 123.1899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5541,7 +5541,7 @@
 				(justify right)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0402WGF1502TCE_C25756.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF1001TCE_C11702.pdf"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -5563,7 +5563,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1502TCE"
+		(property "Manufacturer Part Number" "0402WGF1001TCE"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -5585,7 +5585,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25756"
+		(property "LCSC" "C11702"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -5596,7 +5596,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25756"
+		(property "LCSC Part #" "C11702"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -5651,7 +5651,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF1502TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF1001TCE.datasheet-facts.json"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -5936,7 +5936,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "15k"
+		(property "Value" "2.2k"
 			(at 264.16 123.1899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6003,7 +6003,7 @@
 				(justify right)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0402WGF1502TCE_C25756.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF2201TCE_C25879.pdf"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -6025,7 +6025,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1502TCE"
+		(property "Manufacturer Part Number" "0402WGF2201TCE"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -6047,7 +6047,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25756"
+		(property "LCSC" "C25879"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -6058,7 +6058,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25756"
+		(property "LCSC Part #" "C25879"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -6113,7 +6113,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF1502TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF2201TCE.datasheet-facts.json"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -7369,7 +7369,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 238.76 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -7380,7 +7380,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/011ec3e8cb1e825f6961d29bc4db4c7a.pdf?productCode=C2286"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/48953f05e6e6e0a517af2e319c9c297c.pdf?productCode=C34499"
 			(at 238.76 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -7413,7 +7413,7 @@
 				)
 			)
 		)
-		(property "Size" "0603"
+		(property "Size" "0805"
 			(at 242.57 133.6674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7424,7 +7424,7 @@
 				(justify right)
 			)
 		)
-		(property "Color" "Red"
+		(property "Color" "White"
 			(at 242.57 136.2074 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7435,7 +7435,7 @@
 				(justify right)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/LED_SMD/KT-0603R.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/LED_SMD/KT-0805W.datasheet-facts.json"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -7446,7 +7446,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231112_Hubei-KENTO-Elec-KT-0603R_C2286.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2305091500_Hubei-KENTO-Elec-KT-0805W_C34499.pdf"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -7468,7 +7468,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "KT-0603R"
+		(property "Manufacturer Part Number" "KT-0805W"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -7490,7 +7490,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2286"
+		(property "LCSC" "C34499"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -7501,7 +7501,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2286"
+		(property "LCSC Part #" "C34499"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -8993,7 +8993,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 200.66 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -9004,7 +9004,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/011ec3e8cb1e825f6961d29bc4db4c7a.pdf?productCode=C2286"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/de342fde3322df0797012cd7a04e2194.pdf?productCode=C2297"
 			(at 200.66 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -9037,7 +9037,7 @@
 				)
 			)
 		)
-		(property "Size" "0603"
+		(property "Size" "0805"
 			(at 204.47 133.6674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9048,7 +9048,7 @@
 				(justify right)
 			)
 		)
-		(property "Color" "Red"
+		(property "Color" "Green"
 			(at 204.47 136.2074 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9059,7 +9059,7 @@
 				(justify right)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/LED_SMD/KT-0603R.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/LED_SMD/KT-0805G.datasheet-facts.json"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -9070,7 +9070,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231112_Hubei-KENTO-Elec-KT-0603R_C2286.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1806151820_Hubei-KENTO-Elec-KT-0805G_C2297.pdf"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -9092,7 +9092,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "KT-0603R"
+		(property "Manufacturer Part Number" "KT-0805G"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -9114,7 +9114,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2286"
+		(property "LCSC" "C2297"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -9125,7 +9125,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2286"
+		(property "LCSC Part #" "C2297"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -9406,7 +9406,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "15k"
+		(property "Value" "10k"
 			(at 189.23 123.1899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9473,7 +9473,7 @@
 				(justify left)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0402WGF1502TCE_C25756.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -9495,7 +9495,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1502TCE"
+		(property "Manufacturer Part Number" "0402WGF1002TCE"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -9517,7 +9517,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25756"
+		(property "LCSC" "C25744"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -9528,7 +9528,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25756"
+		(property "LCSC Part #" "C25744"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -9583,7 +9583,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF1502TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -9644,7 +9644,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 226.06 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -9655,7 +9655,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/011ec3e8cb1e825f6961d29bc4db4c7a.pdf?productCode=C2286"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/de342fde3322df0797012cd7a04e2194.pdf?productCode=C2297"
 			(at 226.06 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -9688,7 +9688,7 @@
 				)
 			)
 		)
-		(property "Size" "0603"
+		(property "Size" "0805"
 			(at 229.87 133.6674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9699,7 +9699,7 @@
 				(justify right)
 			)
 		)
-		(property "Color" "Red"
+		(property "Color" "Green"
 			(at 229.87 136.2074 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9710,7 +9710,7 @@
 				(justify right)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/LED_SMD/KT-0603R.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/LED_SMD/KT-0805G.datasheet-facts.json"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -9721,7 +9721,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231112_Hubei-KENTO-Elec-KT-0603R_C2286.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1806151820_Hubei-KENTO-Elec-KT-0805G_C2297.pdf"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -9743,7 +9743,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "KT-0603R"
+		(property "Manufacturer Part Number" "KT-0805G"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -9765,7 +9765,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2286"
+		(property "LCSC" "C2297"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -9776,7 +9776,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2286"
+		(property "LCSC Part #" "C2297"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -10070,7 +10070,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 261.62 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -10081,7 +10081,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/011ec3e8cb1e825f6961d29bc4db4c7a.pdf?productCode=C2286"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/e3e35db60c068efe42b02d21fe498cf3.pdf?productCode=C84256"
 			(at 261.62 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -10114,7 +10114,7 @@
 				)
 			)
 		)
-		(property "Size" "0603"
+		(property "Size" "0805"
 			(at 265.43 133.6674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10136,7 +10136,7 @@
 				(justify right)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/LED_SMD/KT-0603R.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/LED_SMD/NCD0805R1.datasheet-facts.json"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -10147,7 +10147,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231112_Hubei-KENTO-Elec-KT-0603R_C2286.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2409272203_Foshan-NationStar-Optoelectronics-NCD0805R1_C84256.pdf"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -10169,7 +10169,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "KT-0603R"
+		(property "Manufacturer Part Number" "NCD0805R1"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -10180,7 +10180,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Hubei KENTO Elec"
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -10191,7 +10191,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2286"
+		(property "LCSC" "C84256"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -10202,7 +10202,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2286"
+		(property "LCSC Part #" "C84256"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -10328,7 +10328,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "15k"
+		(property "Value" "10k"
 			(at 203.2 123.1899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10395,7 +10395,7 @@
 				(justify left)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0402WGF1502TCE_C25756.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -10417,7 +10417,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1502TCE"
+		(property "Manufacturer Part Number" "0402WGF1002TCE"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -10439,7 +10439,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25756"
+		(property "LCSC" "C25744"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -10450,7 +10450,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25756"
+		(property "LCSC Part #" "C25744"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -10505,7 +10505,7 @@
 				)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF1502TCE.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/Resistor_SMD/0402WGF1002TCE.datasheet-facts.json"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -11352,7 +11352,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 214.63 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -11363,7 +11363,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/011ec3e8cb1e825f6961d29bc4db4c7a.pdf?productCode=C2286"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/de342fde3322df0797012cd7a04e2194.pdf?productCode=C2297"
 			(at 214.63 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -11396,7 +11396,7 @@
 				)
 			)
 		)
-		(property "Size" "0603"
+		(property "Size" "0805"
 			(at 218.44 133.6674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11407,7 +11407,7 @@
 				(justify right)
 			)
 		)
-		(property "Color" "Red"
+		(property "Color" "Green"
 			(at 218.44 136.2074 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11418,7 +11418,7 @@
 				(justify right)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/LED_SMD/KT-0603R.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/LED_SMD/KT-0805G.datasheet-facts.json"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -11429,7 +11429,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231112_Hubei-KENTO-Elec-KT-0603R_C2286.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1806151820_Hubei-KENTO-Elec-KT-0805G_C2297.pdf"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -11451,7 +11451,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "KT-0603R"
+		(property "Manufacturer Part Number" "KT-0805G"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -11473,7 +11473,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2286"
+		(property "LCSC" "C2297"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -11484,7 +11484,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2286"
+		(property "LCSC Part #" "C2297"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -11545,7 +11545,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 250.19 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -11556,7 +11556,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/011ec3e8cb1e825f6961d29bc4db4c7a.pdf?productCode=C2286"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3f6a14f9ea2fc39f6e05d2ab0fa53e2b.pdf?productCode=C2296"
 			(at 250.19 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -11589,7 +11589,7 @@
 				)
 			)
 		)
-		(property "Size" "0603"
+		(property "Size" "0805"
 			(at 254 133.6674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11600,7 +11600,7 @@
 				(justify right)
 			)
 		)
-		(property "Color" "Red"
+		(property "Color" "Yellow"
 			(at 254 136.2074 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11611,7 +11611,7 @@
 				(justify right)
 			)
 		)
-		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/LED_SMD/KT-0603R.datasheet-facts.json"
+		(property "Datasheet Facts" "${KIPRJMOD}/../../assets/LED_SMD/KT-0805Y.datasheet-facts.json"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -11622,7 +11622,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231112_Hubei-KENTO-Elec-KT-0603R_C2286.pdf"
+		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1806151129_Hubei-KENTO-Elec-KT-0805Y_C2296.pdf"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -11644,7 +11644,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "KT-0603R"
+		(property "Manufacturer Part Number" "KT-0805Y"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -11666,7 +11666,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2286"
+		(property "LCSC" "C2296"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -11677,7 +11677,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2286"
+		(property "LCSC Part #" "C2296"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
