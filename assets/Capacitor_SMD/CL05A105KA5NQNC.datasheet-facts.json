@@ -1,0 +1,387 @@
+{
+  "categories": [
+    "capacitor"
+  ],
+  "document": {
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6b2c73874d497f00583d62b2e5075338f845c415328e783547d3f315a7adcbed",
+          "method": "table",
+          "page": 1,
+          "section": "Part number and description"
+        }
+      ],
+      "family_members": [
+        "CL05A105KA5NQNC"
+      ],
+      "package_variant": "0402 (1005 metric)",
+      "requested_mpn": "CL05A105KA5NQNC",
+      "status": "exact"
+    },
+    "manufacturer": "Samsung Electro-Mechanics",
+    "pages": 36,
+    "path": "CL05A105KA5NQNC.pdf",
+    "revision_date": null,
+    "sha256": "6b2c73874d497f00583d62b2e5075338f845c415328e783547d3f315a7adcbed"
+  },
+  "extracted_at": "2026-12-04T12:35:46.165035+00:00",
+  "extractor_version": "component-review-2026-12-02",
+  "family": null,
+  "manufacturer": "Samsung Electro-Mechanics",
+  "missing": [
+    "The symmetric nonpolar device has two physical terminations without manufacturer-assigned terminal numbers.",
+    "Section E gives substrate geometry for reliability and adhesion tests. The exact-part reference pages contain no production land-pattern dimensions.",
+    "The product manual gives illustrative Class II DC bias, AC amplitude, frequency, and aging behavior. The exact-part reference pages do not quantify those dependencies.",
+    "The exact-part reference pages do not specify ESR, ESL, self-resonant frequency, ripple current, or a separately rated surge voltage.",
+    "The exact-part reference pages do not specify standalone component storage temperature, thermal resistance, or acoustic limits.",
+    "No SPICE or S-parameter file is embedded in this PDF."
+  ],
+  "mpn": "CL05A105KA5NQNC",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "CL05A105KA5NQNC"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6b2c73874d497f00583d62b2e5075338f845c415328e783547d3f315a7adcbed",
+          "method": "table",
+          "page": 1,
+          "section": "B. Structure & Dimension"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "0402 (1005 metric)",
+      "package_body": {
+        "height_mm": 0.5,
+        "length_mm": 1.0,
+        "width_mm": 0.5
+      },
+      "pin_count": 2,
+      "thermal_pad": false
+    }
+  ],
+  "pins": [],
+  "quality": {
+    "base_specs": 90,
+    "category_specs": 75,
+    "evidence": 95,
+    "identity": 100,
+    "overall": 90,
+    "pinout": 100
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6b2c73874d497f00583d62b2e5075338f845c415328e783547d3f315a7adcbed",
+          "method": "table",
+          "page": 1,
+          "section": "A. Samsung Part Number, item 4"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "capacitance",
+      "typ": 1e-06,
+      "unit": "F"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": ">=",
+          "parameter": "frequency",
+          "unit": "Hz",
+          "value": 900
+        },
+        {
+          "operator": "<=",
+          "parameter": "frequency",
+          "unit": "Hz",
+          "value": 1100
+        },
+        {
+          "operator": ">=",
+          "parameter": "ac_test_voltage",
+          "unit": "Vrms",
+          "value": 0.8
+        },
+        {
+          "operator": "<=",
+          "parameter": "ac_test_voltage",
+          "unit": "Vrms",
+          "value": 1.2
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6b2c73874d497f00583d62b2e5075338f845c415328e783547d3f315a7adcbed",
+          "method": "table",
+          "page": 2,
+          "section": "C. Capacitance test and initial tolerance of item 5"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 10,
+      "min": -10,
+      "name": "capacitance_tolerance",
+      "unit": "%"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6b2c73874d497f00583d62b2e5075338f845c415328e783547d3f315a7adcbed",
+          "method": "table",
+          "page": 1,
+          "section": "A. Samsung Part Number, item 6"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 25,
+      "name": "rated_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6b2c73874d497f00583d62b2e5075338f845c415328e783547d3f315a7adcbed",
+          "method": "table",
+          "page": 2,
+          "section": "C. X5R temperature characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 85,
+      "min": -55,
+      "name": "operating_temperature",
+      "unit": "degC"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": ">=",
+          "parameter": "temperature",
+          "unit": "degC",
+          "value": -55
+        },
+        {
+          "operator": "<=",
+          "parameter": "temperature",
+          "unit": "degC",
+          "value": 85
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6b2c73874d497f00583d62b2e5075338f845c415328e783547d3f315a7adcbed",
+          "method": "table",
+          "page": 2,
+          "section": "C. X5R temperature characteristics"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 15,
+      "min": -15,
+      "name": "capacitance_change_over_temperature",
+      "unit": "%"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6b2c73874d497f00583d62b2e5075338f845c415328e783547d3f315a7adcbed",
+          "method": "table",
+          "page": 2,
+          "section": "C. Tan delta"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.1,
+      "name": "dissipation_factor",
+      "unit": "1"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "applied_voltage",
+          "unit": "V",
+          "value": 25
+        },
+        {
+          "operator": ">=",
+          "parameter": "charge_time",
+          "unit": "s",
+          "value": 60
+        },
+        {
+          "operator": "<=",
+          "parameter": "charge_time",
+          "unit": "s",
+          "value": 120
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6b2c73874d497f00583d62b2e5075338f845c415328e783547d3f315a7adcbed",
+          "method": "table",
+          "page": 2,
+          "section": "C. Insulation resistance, use the smaller limit for 1 \u00b5F"
+        }
+      ],
+      "fact_kind": "fact",
+      "min": 100,
+      "name": "insulation_resistance",
+      "unit": "Mohm"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6b2c73874d497f00583d62b2e5075338f845c415328e783547d3f315a7adcbed",
+          "method": "table",
+          "page": 2,
+          "section": "C. Withstanding voltage"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "dielectric_withstand_test_voltage",
+      "typ": 250,
+      "unit": "% of rated voltage"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "bending_speed",
+          "unit": "mm/s",
+          "value": 1
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6b2c73874d497f00583d62b2e5075338f845c415328e783547d3f315a7adcbed",
+          "method": "table",
+          "page": 2,
+          "section": "C. Bending strength"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "board_bend_test_displacement",
+      "typ": 1,
+      "unit": "mm"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "bending_displacement",
+          "unit": "mm",
+          "value": 1
+        },
+        {
+          "operator": "=",
+          "parameter": "bending_speed",
+          "unit": "mm/s",
+          "value": 1
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6b2c73874d497f00583d62b2e5075338f845c415328e783547d3f315a7adcbed",
+          "method": "table",
+          "page": 2,
+          "section": "C. Bending strength"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 10,
+      "min": -10,
+      "name": "board_bend_capacitance_change",
+      "unit": "%"
+    },
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "time_at_peak",
+          "unit": "s",
+          "value": 30
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6b2c73874d497f00583d62b2e5075338f845c415328e783547d3f315a7adcbed",
+          "method": "table",
+          "page": 2,
+          "section": "D. Recommended reflow soldering"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 265,
+      "min": 255,
+      "name": "reflow_peak_temperature",
+      "unit": "degC"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "6b2c73874d497f00583d62b2e5075338f845c415328e783547d3f315a7adcbed",
+          "method": "table",
+          "page": 1,
+          "section": "B. Structure & Dimension"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.35,
+      "min": 0.15,
+      "name": "terminal_band_width",
+      "typ": 0.25,
+      "unit": "mm"
+    }
+  ],
+  "warnings": []
+}

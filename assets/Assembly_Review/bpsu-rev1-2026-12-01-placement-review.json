@@ -3,7 +3,7 @@
   "kind": "placement_rotation_review",
   "project": "bpsu",
   "board": "hardware/rev1/bpsu.kicad_pcb",
-  "board_sha256": "67e22bbd2672726562c0df2eebb3f9d37a35b3bc4a2f4296c346e948442192ee",
+  "board_sha256": "8b9eaff8762297a342ba3ede736af0b31dce9835118861124b5fff3ea292d5d1",
   "sources": [
     {
       "role": "cpl",
@@ -64,6 +64,11 @@
       "role": "analysis",
       "path": "assets/Assembly_Review/bpsu-rev1-2026-12-01-placement-analysis.json",
       "sha256": "c5c29b235510baff6d8c4f32c6f987dc7e8b60eea636cb71a8813c6720674bec"
+    },
+    {
+      "role": "analysis",
+      "path": "assets/Assembly_Review/bpsu-rev1-2026-12-04-placement-revalidation.json",
+      "sha256": "45c48aea60bb1016abff8eb84164b75c36847a1222191a6103b2ea7cd8d26577"
     }
   ],
   "placements": [

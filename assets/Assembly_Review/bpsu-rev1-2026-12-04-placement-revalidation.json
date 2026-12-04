@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "board": "hardware/rev1/bpsu.kicad_pcb",
+  "baseline_commit": "464e9eb",
+  "baseline_board_sha256": "67e22bbd2672726562c0df2eebb3f9d37a35b3bc4a2f4296c346e948442192ee",
+  "pre_model_update_board_sha256": "989c8503af643e722862d8b6c65e42a6c348ffc49f2445ff63650bb7cd6c5d04",
+  "reviewed_board_sha256": "8b9eaff8762297a342ba3ede736af0b31dce9835118861124b5fff3ea292d5d1",
+  "method": "Compared structured KiCad 10 footprint records from the original reviewed board, the board after layout edits, and the final board after model-path updates. All eight reviewed footprints matched across the three boards, including anchors, angles, sides, part fields, model paths, and numbered pad geometry and nets. All original evidence source hashes matched. The retained source CPL and manufacturer pad alignment apply.",
+  "confidence_limits": "The original placement review retains its manufacturer preview limitations.",
+  "placements": [
+    {
+      "reference": "J1",
+      "lcsc_part": "C3020560",
+      "footprint": "GCT:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",
+      "side": "Top",
+      "native_position_mm": [
+        168.775,
+        66.057479
+      ],
+      "native_rotation_deg": 90.0,
+      "numbered_pads_compared": 20,
+      "cpl_target_rotation_deg": 90.0,
+      "cpl_target_position_mm": [
+        167.49715,
+        -66.057479
+      ]
+    },
+    {
+      "reference": "Q7",
+      "lcsc_part": "C16072",
+      "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+      "side": "Top",
+      "native_position_mm": [
+        132.056415,
+        72.0
+      ],
+      "native_rotation_deg": 0,
+      "numbered_pads_compared": 8,
+      "cpl_target_rotation_deg": 270.0
+    },
+    {
+      "reference": "Q8",
+      "lcsc_part": "C20512",
+      "footprint": "Package_TO_SOT_SMD:SOT-523",
+      "side": "Top",
+      "native_position_mm": [
+        153.162329,
+        118.47514
+      ],
+      "native_rotation_deg": 180.0,
+      "numbered_pads_compared": 3,
+      "cpl_target_rotation_deg": 0.0
+    },
+    {
+      "reference": "Q9",
+      "lcsc_part": "C20512",
+      "footprint": "Package_TO_SOT_SMD:SOT-523",
+      "side": "Top",
+      "native_position_mm": [
+        153.162329,
+        129.978699
+      ],
+      "native_rotation_deg": 180.0,
+      "numbered_pads_compared": 3,
+      "cpl_target_rotation_deg": 0.0
+    },
+    {
+      "reference": "Q10",
+      "lcsc_part": "C20512",
+      "footprint": "Package_TO_SOT_SMD:SOT-523",
+      "side": "Top",
+      "native_position_mm": [
+        153.162329,
+        107.0
+      ],
+      "native_rotation_deg": 180.0,
+      "numbered_pads_compared": 3,
+      "cpl_target_rotation_deg": 0.0
+    },
+    {
+      "reference": "Q11",
+      "lcsc_part": "C20512",
+      "footprint": "Package_TO_SOT_SMD:SOT-523",
+      "side": "Top",
+      "native_position_mm": [
+        150.457746,
+        119.076321
+      ],
+      "native_rotation_deg": 270.0,
+      "numbered_pads_compared": 3,
+      "cpl_target_rotation_deg": 90.0
+    },
+    {
+      "reference": "Q12",
+      "lcsc_part": "C20512",
+      "footprint": "Package_TO_SOT_SMD:SOT-523",
+      "side": "Top",
+      "native_position_mm": [
+        150.39856,
+        130.615277
+      ],
+      "native_rotation_deg": 270.0,
+      "numbered_pads_compared": 3,
+      "cpl_target_rotation_deg": 90.0
+    },
+    {
+      "reference": "Q13",
+      "lcsc_part": "C20512",
+      "footprint": "Package_TO_SOT_SMD:SOT-523",
+      "side": "Top",
+      "native_position_mm": [
+        150.416973,
+        107.734812
+      ],
+      "native_rotation_deg": 270.0,
+      "numbered_pads_compared": 3,
+      "cpl_target_rotation_deg": 90.0
+    }
+  ]
+}
