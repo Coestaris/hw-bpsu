@@ -3,7 +3,7 @@
   "kind": "placement_rotation_review",
   "project": "bpsu",
   "board": "hardware/rev1/bpsu.kicad_pcb",
-  "board_sha256": "8b9eaff8762297a342ba3ede736af0b31dce9835118861124b5fff3ea292d5d1",
+  "board_sha256": "c66c4757574a35724f4105d20eee524e862938297a9f87cd918427508c0adf4b",
   "sources": [
     {
       "role": "cpl",
@@ -69,6 +69,11 @@
       "role": "analysis",
       "path": "assets/Assembly_Review/bpsu-rev1-2026-12-04-placement-revalidation.json",
       "sha256": "45c48aea60bb1016abff8eb84164b75c36847a1222191a6103b2ea7cd8d26577"
+    },
+    {
+      "role": "analysis",
+      "path": "assets/Assembly_Review/bpsu-rev1-2026-12-07-placement-revalidation.json",
+      "sha256": "70a91316437e9f943716f7d3288cfee388ef528537bea7a21b93408e074fe4d3"
     }
   ],
   "placements": [
@@ -96,11 +101,11 @@
       "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
       "value": "AO4407A",
       "side": "Top",
-      "source_rotation_deg": 0.0,
-      "base_rotation_deg": 0.0,
-      "target_rotation_deg": 270.0,
+      "source_rotation_deg": 180.0,
+      "base_rotation_deg": 180.0,
+      "target_rotation_deg": 90.0,
       "status": "proposed",
-      "notes": "C16072 preview attaches eight leads along the horizontal edges, with pin 1 lower left. Turning 90 degrees clockwise moves pin 1 to PCB pad 1 upper left and aligns all SOIC-8 pads. AOS top view identifies three source leads, gate 4 and four drain leads. The 0.125 mm center residual is across the two longer land rows."
+      "notes": "The prior exact C16072 preview established a 90 degree clockwise correction from the KiCad angle. The native Q7 footprint now rotates 180 degrees without moving its origin or changing side. Applying the same correction gives a 90 degree absolute CPL target. Comparing the eight numbered contacts after the 180 degree transform preserves the 0.125 mm maximum center residual. The retained preview is from the earlier board."
     },
     {
       "reference": "Q8",

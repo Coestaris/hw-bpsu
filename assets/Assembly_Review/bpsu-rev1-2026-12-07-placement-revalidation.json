@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "board": "hardware/rev1/bpsu.kicad_pcb",
+  "baseline_commit": "a927014",
+  "baseline_board_sha256": "8b9eaff8762297a342ba3ede736af0b31dce9835118861124b5fff3ea292d5d1",
+  "reviewed_commit": "a793a0c",
+  "reviewed_board_sha256": "c66c4757574a35724f4105d20eee524e862938297a9f87cd918427508c0adf4b",
+  "method": "Compared 319 structured KiCad 10 footprint records and their pad geometry and nets with the previous board. Q7 was the only footprint that changed. Rotated both the prior board pad offsets and the exact C16072 vendor contact offsets by 180 degrees about the unchanged placement origin.",
+  "unchanged_reviewed_placements": [
+    "J1",
+    "Q8",
+    "Q9",
+    "Q10",
+    "Q11",
+    "Q12",
+    "Q13"
+  ],
+  "q7": {
+    "part": "C16072",
+    "side": "Top",
+    "native_position_mm": [
+      132.056415,
+      72.0
+    ],
+    "previous_native_angle_deg": 0,
+    "current_native_angle_deg": 180.0,
+    "previous_cpl_target_deg": 270.0,
+    "current_cpl_target_deg": 90.0,
+    "numbered_pad_alignment": [
+      {
+        "pad": "1",
+        "pcb_offset_mm": [
+          2.475,
+          1.905
+        ],
+        "vendor_offset_mm": [
+          2.599944,
+          1.905
+        ],
+        "center_residual_mm": 0.124944,
+        "net": "VSYS"
+      },
+      {
+        "pad": "2",
+        "pcb_offset_mm": [
+          2.475,
+          0.635
+        ],
+        "vendor_offset_mm": [
+          2.599944,
+          0.635
+        ],
+        "center_residual_mm": 0.124944,
+        "net": "VSYS"
+      },
+      {
+        "pad": "3",
+        "pcb_offset_mm": [
+          2.475,
+          -0.635
+        ],
+        "vendor_offset_mm": [
+          2.599944,
+          -0.635
+        ],
+        "center_residual_mm": 0.124944,
+        "net": "VSYS"
+      },
+      {
+        "pad": "4",
+        "pcb_offset_mm": [
+          2.475,
+          -1.905
+        ],
+        "vendor_offset_mm": [
+          2.599944,
+          -1.905
+        ],
+        "center_residual_mm": 0.124944,
+        "net": "Net-(Q7-G)"
+      },
+      {
+        "pad": "5",
+        "pcb_offset_mm": [
+          -2.475,
+          -1.905
+        ],
+        "vendor_offset_mm": [
+          -2.599944,
+          -1.905
+        ],
+        "center_residual_mm": 0.124944,
+        "net": "Net-(C42-Pad1)"
+      },
+      {
+        "pad": "6",
+        "pcb_offset_mm": [
+          -2.475,
+          -0.635
+        ],
+        "vendor_offset_mm": [
+          -2.599944,
+          -0.635
+        ],
+        "center_residual_mm": 0.124944,
+        "net": "Net-(C42-Pad1)"
+      },
+      {
+        "pad": "7",
+        "pcb_offset_mm": [
+          -2.475,
+          0.635
+        ],
+        "vendor_offset_mm": [
+          -2.599944,
+          0.635
+        ],
+        "center_residual_mm": 0.124944,
+        "net": "Net-(C42-Pad1)"
+      },
+      {
+        "pad": "8",
+        "pcb_offset_mm": [
+          -2.475,
+          1.905
+        ],
+        "vendor_offset_mm": [
+          -2.599944,
+          1.905
+        ],
+        "center_residual_mm": 0.124944,
+        "net": "Net-(C42-Pad1)"
+      }
+    ]
+  },
+  "limit": "The retained preview and source CPL describe the earlier board. The new target is derived from the verified 180-degree change and the prior exact-package pin alignment. A new manufacturer preview was unavailable."
+}

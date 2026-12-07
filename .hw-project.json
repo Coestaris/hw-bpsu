@@ -4,5 +4,12 @@
   "infra": "infra",
   "placement_reviews": [
     "evidence:path:assets/Assembly_Review/bpsu-rev1-2026-12-01-placement-review.json"
+  ],
+  "evidence": [
+    {
+      "path": "assets/Assembly_Review/bpsu-rev1-2026-12-01-placement-review.json",
+      "seed_sha256": "835913393ab02a27d1a86a4bce5deca296b56751033ee0d31c68f4dd04e864bc",
+      "sha256": "dc45094d9d077e54edfedebb4e56803612381f5a606d4192ad69a4e433a3c1a6"
+    }
   ]
 }
