@@ -1,12 +1,25 @@
 # Hardware sub-projects
 
-| Board | Purpose | Design |
-| --- | --- | --- |
-| rev1 | Battery-backed power supply for a single-board computer and peripherals | [KiCad project](rev1/bpsu.kicad_pro) |
+## rev1
 
-## rev1 – Battery power supply
+The TPS25730 negotiates USB-C PD. The BQ25730 charger and external MOSFETs manage the battery and system power path. Buck regulators supply the three rails, and eFuses and INA226 monitors provide output protection, switching, and measurement.
 
-Rev1 combines a TPS25730 USB-C PD sink, a BQ25730 charger and 5S battery power path, and three protected output rails. The STM32C051 controls output sequencing and reads the INA226 monitors. The [Rev1 release](https://github.com/Coestaris/hw-bpsu/releases/tag/rev1) includes the fabrication and assembly files.
+An STM32C051 manages the power path and outputs, reads the board sensors, and provides an I²C interface for the host.
+
+```mermaid
+flowchart LR
+  USB[USB-C PD] --> PD[TPS25730 PD sink]
+  PD --> Charger[BQ25730 charger and power path]
+  Battery[5S battery] <--> Charger
+  Charger --> Bucks[Buck regulators]
+  Bucks --> Outputs[eFuses and INA226 monitors]
+  Outputs --> Loads[12 V, 5 V, and selectable 5/9 V outputs]
+  MCU[STM32C051] --> Charger
+  MCU <--> Outputs
+  MCU --> Sensors[Temperature and humidity sensing]
+```
+
+ The [Rev1 release](https://github.com/Coestaris/hw-bpsu/releases/tag/rev1) includes the fabrication and assembly files.
 
 ![BPSU rev1 board, perspective view](https://github.com/Coestaris/hw-bpsu/releases/download/rev1/bpsu-3d-corner.png)
 
