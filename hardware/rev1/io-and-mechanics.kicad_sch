@@ -7788,7 +7788,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "PESD12VS1UL,315"
+		(property "Value" "D10V0H1U2LP-7B"
 			(at 132.08 46.99 90)
 			(hide yes)
 			(show_name no)
@@ -7811,7 +7811,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESD12VS1UL.pdf"
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/D10V0H1U2LP.pdf"
 			(at 134.62 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -7822,7 +7822,7 @@
 				)
 			)
 		)
-		(property "Description" "12 V standoff unidirectional ESD diode for 5/9 V output"
+		(property "Description" "10 V standoff unidirectional TVS for 5/9 V output"
 			(at 134.62 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -7833,7 +7833,7 @@
 				)
 			)
 		)
-		(property "Package" "SOD-882"
+		(property "Package" "X1-DFN1006-2"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -7844,7 +7844,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "PESD12VS1UL,315"
+		(property "Manufacturer Part Number" "D10V0H1U2LP-7B"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -7855,7 +7855,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Nexperia"
+		(property "Manufacturer" "Diodes Incorporated"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -7866,7 +7866,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2407241031_Nexperia-PESD12VS1UL-315_C456142.pdf"
+		(property "JLCPCB Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201101730_Diodes-Incorporated-D10V0H1U2LP-7B_C1977419.pdf"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -7888,7 +7888,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C456142"
+		(property "LCSC" "C1977419"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -7899,7 +7899,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C456142"
+		(property "LCSC Part #" "C1977419"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)

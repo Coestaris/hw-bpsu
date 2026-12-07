@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "board": "hardware/rev1/bpsu.kicad_pcb",
+  "baseline_commit": "a793a0c",
+  "baseline_board_sha256": "c66c4757574a35724f4105d20eee524e862938297a9f87cd918427508c0adf4b",
+  "silkscreen_commit": "749ad2c",
+  "silkscreen_board_sha256": "f92090a07c0223335f5e036703b5856ed767bec40b0297cd55b26021e3645a23",
+  "reviewed_board_sha256": "c772cca4281e5cc81f8480611317abde7db588fde7048aa527b7e939e01fde26",
+  "method": "Compared the structured KiCad 10 footprint records and their pad geometry and nets, ignoring file paths and source offsets.",
+  "footprints_compared": 319,
+  "silkscreen_commit_footprint_changes": [],
+  "unchanged_reviewed_placements": [
+    "J1",
+    "Q7",
+    "Q8",
+    "Q9",
+    "Q10",
+    "Q11",
+    "Q12",
+    "Q13"
+  ],
+  "d5": {
+    "previous_lcsc_part": "C456142",
+    "lcsc_part": "C1977419",
+    "footprint": "Diode_SMD:D_SOD-882",
+    "position_mm": [
+      161.544,
+      121.2088
+    ],
+    "rotation_deg": 90.0,
+    "layer": "F.Cu",
+    "pad_nets": {
+      "1": "OUT_5_9V",
+      "2": "GND"
+    },
+    "changed_fields": [
+      "Datasheet",
+      "Description",
+      "JLCPCB Datasheet",
+      "LCSC",
+      "LCSC Part #",
+      "Manufacturer",
+      "Manufacturer Part Number",
+      "Package",
+      "Value"
+    ]
+  },
+  "conclusion": "The eight existing placement targets retain their reviewed part identities, positions, rotations, pad geometry and nets."
+}

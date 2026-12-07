@@ -1,0 +1,755 @@
+{
+  "categories": [
+    "diode"
+  ],
+  "description": "Single-channel unidirectional TVS diode",
+  "document": {
+    "document_number": "DS40050",
+    "identity": {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "table",
+          "page": 1,
+          "section": "Ordering Information"
+        }
+      ],
+      "family_members": [
+        "D10V0H1U2LP-7B"
+      ],
+      "package_variant": "X1-DFN1006-2",
+      "requested_mpn": "D10V0H1U2LP-7B",
+      "status": "exact"
+    },
+    "manufacturer": "Diodes Incorporated",
+    "pages": 5,
+    "path": "D10V0H1U2LP-7B.pdf",
+    "pdf_version": "1.5",
+    "revision": "1 - 2",
+    "revision_date": "2017-12",
+    "sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a"
+  },
+  "extracted_at": "2026-12-07T18:56:26+00:00",
+  "extractor_version": "manual-1",
+  "family": "D10V0H1U2LP",
+  "manufacturer": "Diodes Incorporated",
+  "missing": [
+    "The datasheet provides no lifecycle designation.",
+    "Continuous forward current, forward voltage versus current and temperature, and forward surge limits are not published.",
+    "The breakdown row specifies its minimum at 1 mA. The typical and maximum values, knee current, dynamic impedance and breakdown temperature coefficient are not published.",
+    "Power and peak pulse derating and capacitance versus bias are provided as curves on page 3. No additional guaranteed table values are published.",
+    "No exact-part simulation model is supplied in the datasheet."
+  ],
+  "mpn": "D10V0H1U2LP-7B",
+  "packages": [
+    {
+      "applicable_mpns": [
+        "D10V0H1U2LP-7B"
+      ],
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "table",
+          "page": 1,
+          "section": "Mechanical Data and Ordering Information"
+        },
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "table",
+          "page": 4,
+          "section": "Package Outline Dimensions"
+        }
+      ],
+      "exposed_pad": false,
+      "manufacturer_name": "X1-DFN1006-2",
+      "package_body": {
+        "height_mm": 0.5,
+        "length_mm": 1.0,
+        "width_mm": 0.6
+      },
+      "pin_count": 2,
+      "recommended_land_pattern": {
+        "dimensions": {
+          "pad_center_pitch_mm": 0.7,
+          "pad_gap_mm": 0.3,
+          "pad_length_mm": 0.4,
+          "pad_width_mm": 0.7,
+          "total_span_mm": 1.1
+        },
+        "evidence": [
+          {
+            "confidence": "high",
+            "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+            "method": "table",
+            "page": 4,
+            "section": "Suggested Pad Layout"
+          }
+        ],
+        "page": 4
+      }
+    }
+  ],
+  "pins": [
+    {
+      "description": "Bar marks pin 1 on the body. The device marking code is 1P.",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "prose",
+          "page": 1,
+          "section": "Device Schematic and Marking Information"
+        }
+      ],
+      "name": "Cathode",
+      "numbers": [
+        "1"
+      ],
+      "type": "passive"
+    },
+    {
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "prose",
+          "page": 1,
+          "section": "Device Schematic"
+        }
+      ],
+      "name": "Anode",
+      "numbers": [
+        "2"
+      ],
+      "type": "passive"
+    }
+  ],
+  "quality": {
+    "base_specs": 95,
+    "category_specs": 95,
+    "evidence": 100,
+    "identity": 100,
+    "overall": 95,
+    "pinout": 100
+  },
+  "schema_version": 1,
+  "specs": [
+    {
+      "classification": "recommended_operating_condition",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics, VRWM"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 10,
+      "name": "reverse_working_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "reverse_voltage",
+          "unit": "V",
+          "value": 10
+        },
+        {
+          "operator": "text",
+          "parameter": "test_method",
+          "unit": null,
+          "value": "short pulse to limit self-heating"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics, IR and note 6"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1,
+      "name": "reverse_leakage_current",
+      "unit": "\u00b5A"
+    },
+    {
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "reverse_voltage",
+          "unit": "V",
+          "value": 10
+        },
+        {
+          "operator": "text",
+          "parameter": "test_method",
+          "unit": null,
+          "value": "short pulse to limit self-heating"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics, IR and note 6"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "reverse_leakage_current",
+      "typ": 0.1,
+      "unit": "\u00b5A"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "reverse_current",
+          "unit": "mA",
+          "value": 1
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics, VBR"
+        }
+      ],
+      "fact_kind": "fact",
+      "min": 11.5,
+      "name": "reverse_breakdown_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "text",
+          "parameter": "pulse_waveform",
+          "unit": null,
+          "value": "8/20 \u00b5s"
+        },
+        {
+          "operator": "=",
+          "parameter": "peak_pulse_current",
+          "unit": "A",
+          "value": 5
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics, VCL"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 16,
+      "name": "reverse_clamping_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "guaranteed_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "text",
+          "parameter": "pulse_waveform",
+          "unit": null,
+          "value": "8/20 \u00b5s"
+        },
+        {
+          "operator": "=",
+          "parameter": "peak_pulse_current",
+          "unit": "A",
+          "value": 15
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics, VCL"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 20,
+      "name": "reverse_clamping_voltage",
+      "unit": "V"
+    },
+    {
+      "classification": "typical_electrical_characteristic",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "=",
+          "parameter": "reverse_voltage",
+          "unit": "V",
+          "value": 0
+        },
+        {
+          "operator": "=",
+          "parameter": "frequency",
+          "unit": "MHz",
+          "value": 1
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics, CT"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "junction_capacitance",
+      "typ": 100,
+      "unit": "pF"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "text",
+          "parameter": "pulse_waveform",
+          "unit": null,
+          "value": "8/20 \u00b5s"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "table",
+          "page": 2,
+          "section": "Maximum Ratings, PPP"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 300,
+      "name": "peak_pulse_power",
+      "unit": "W"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "text",
+          "parameter": "pulse_waveform",
+          "unit": null,
+          "value": "8/20 \u00b5s"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "table",
+          "page": 2,
+          "section": "Maximum Ratings, IPP"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 15,
+      "name": "peak_pulse_current",
+      "unit": "A"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "text",
+          "parameter": "test_standard",
+          "unit": null,
+          "value": "IEC 61000-4-2"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "table",
+          "page": 2,
+          "section": "Maximum Ratings, VESD CONTACT"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 30,
+      "min": -30,
+      "name": "esd_contact_discharge",
+      "unit": "kV"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [
+        {
+          "operator": "=",
+          "parameter": "ambient_temperature",
+          "unit": "\u00b0C",
+          "value": 25
+        },
+        {
+          "operator": "text",
+          "parameter": "test_standard",
+          "unit": null,
+          "value": "IEC 61000-4-2"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "table",
+          "page": 2,
+          "section": "Maximum Ratings, VESD AIR"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 30,
+      "min": -30,
+      "name": "esd_air_discharge",
+      "unit": "kV"
+    },
+    {
+      "classification": "thermal_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test_board",
+          "unit": null,
+          "value": "FR-4 with 2 oz copper and suggested land pattern"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "table",
+          "page": 2,
+          "section": "Thermal Characteristics, PD and note 5"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 250,
+      "name": "package_power_dissipation",
+      "unit": "mW"
+    },
+    {
+      "classification": "thermal_characteristic",
+      "conditions": [
+        {
+          "operator": "text",
+          "parameter": "test_board",
+          "unit": null,
+          "value": "FR-4 with 2 oz copper and suggested land pattern"
+        }
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "table",
+          "page": 2,
+          "section": "Thermal Characteristics, R\u03b8JA and note 5"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "junction_to_ambient_thermal_resistance",
+      "typ": 500,
+      "unit": "\u00b0C/W"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "table",
+          "page": 2,
+          "section": "Thermal Characteristics, TJ"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 150,
+      "min": -65,
+      "name": "operating_junction_temperature",
+      "unit": "\u00b0C"
+    },
+    {
+      "classification": "absolute_maximum",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "table",
+          "page": 2,
+          "section": "Thermal Characteristics, TSTG"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 150,
+      "min": -65,
+      "name": "storage_temperature",
+      "unit": "\u00b0C"
+    },
+    {
+      "classification": "package_mechanical_limit",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "table",
+          "page": 4,
+          "section": "Package Outline Dimensions, D"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 1.075,
+      "min": 0.95,
+      "name": "package_body_length",
+      "typ": 1,
+      "unit": "mm"
+    },
+    {
+      "classification": "package_mechanical_limit",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "table",
+          "page": 4,
+          "section": "Package Outline Dimensions, E"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.675,
+      "min": 0.55,
+      "name": "package_body_width",
+      "typ": 0.6,
+      "unit": "mm"
+    },
+    {
+      "classification": "package_mechanical_limit",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "table",
+          "page": 4,
+          "section": "Package Outline Dimensions, A"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.53,
+      "min": 0.47,
+      "name": "package_body_height",
+      "typ": 0.5,
+      "unit": "mm"
+    },
+    {
+      "classification": "package_mechanical_limit",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "table",
+          "page": 4,
+          "section": "Package Outline Dimensions, A1"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.05,
+      "min": 0,
+      "name": "package_standoff",
+      "typ": 0.03,
+      "unit": "mm"
+    },
+    {
+      "classification": "package_mechanical_limit",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "table",
+          "page": 4,
+          "section": "Package Outline Dimensions, b"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.55,
+      "min": 0.45,
+      "name": "terminal_width",
+      "typ": 0.5,
+      "unit": "mm"
+    },
+    {
+      "classification": "package_mechanical_limit",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "table",
+          "page": 4,
+          "section": "Package Outline Dimensions, L"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.3,
+      "min": 0.2,
+      "name": "terminal_length",
+      "typ": 0.25,
+      "unit": "mm"
+    },
+    {
+      "classification": "package_mechanical_limit",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "table",
+          "page": 4,
+          "section": "Package Outline Dimensions, e"
+        }
+      ],
+      "fact_kind": "fact",
+      "name": "terminal_gap",
+      "typ": 0.4,
+      "unit": "mm"
+    },
+    {
+      "classification": "package_mechanical_limit",
+      "conditions": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "confidence": "high",
+          "document_sha256": "86fd27f24233278832a572a80977a1c6ad61b848ca67a3d94c2188dec0f24a6a",
+          "method": "table",
+          "page": 4,
+          "section": "Package Outline Dimensions, R"
+        }
+      ],
+      "fact_kind": "fact",
+      "max": 0.15,
+      "min": 0.05,
+      "name": "terminal_corner_radius",
+      "typ": 0.1,
+      "unit": "mm"
+    }
+  ],
+  "status": "candidate"
+}
