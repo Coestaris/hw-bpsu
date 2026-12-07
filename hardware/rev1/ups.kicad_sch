@@ -10719,7 +10719,8 @@
 				)
 			)
 		)
-	)
+	
+		(mirror y))
 	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 246.38 93.98 180)
