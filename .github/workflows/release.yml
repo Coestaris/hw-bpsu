@@ -102,16 +102,14 @@ jobs:
             fi
             printf 'exists=false\n' >> "$GITHUB_OUTPUT"
           fi
-      - name: Select pinned release image
-        id: image
-        env:
-          INFRA_SHA: ${{ steps.pin.outputs.sha }}
+      - name: Select published release image
+        id: registry
         run: |
           origin="$(git -C infra remote get-url origin)"
           repository="${origin#git@github.com:}"
           repository="${repository#https://github.com/}"
           repository="${repository%.git}"
-          printf 'name=ghcr.io/%s-tools:sha-%s\n' "${repository,,}" "$INFRA_SHA" >> "$GITHUB_OUTPUT"
+          printf 'name=ghcr.io/%s-tools:latest\n' "${repository,,}" >> "$GITHUB_OUTPUT"
       - name: Log in to the private image registry
         uses: docker/login-action@v4
         with:
@@ -119,9 +117,13 @@ jobs:
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
       - name: Pull infra-owned release image
+        id: image
         env:
-          RELEASE_IMAGE: ${{ steps.image.outputs.name }}
-        run: docker pull "$RELEASE_IMAGE"
+          RELEASE_IMAGE: ${{ steps.registry.outputs.name }}
+        run: |
+          docker pull "$RELEASE_IMAGE"
+          digest_ref="$(docker image inspect --format '{{index .RepoDigests 0}}' "$RELEASE_IMAGE")"
+          printf 'name=%s\n' "$digest_ref" >> "$GITHUB_OUTPUT"
       - name: Gate release
         id: gate
         uses: ./infra/actions/gate
@@ -147,6 +149,7 @@ jobs:
           PROJECT_NAME: ${{ steps.project.outputs.name }}
           RELEASE_TAG: ${{ steps.project.outputs.tag }}
           INFRA_SHA: ${{ steps.pin.outputs.sha }}
+          TOOLCHAIN_IMAGE: ${{ steps.image.outputs.name }}
           REFRESH: ${{ steps.publication.outputs.exists }}
         run: |
           notes="$RUNNER_TEMP/release/notes.md"
@@ -157,6 +160,7 @@ jobs:
               printf 'Assets regenerated after verifying unchanged design sources; the original tag is preserved.\n\n'
             fi
             printf 'Source commit: %s\n\nInfrastructure commit: %s\n\n' "$GITHUB_SHA" "$INFRA_SHA"
+            printf 'Toolchain image: %s\n\n' "$TOOLCHAIN_IMAGE"
             printf '## Artifacts\n\n'
             while IFS= read -r artifact; do
               checksum="$(sha256sum "$artifact" | cut -d ' ' -f 1)"
