@@ -1,0 +1,50 @@
+name: Firmware CI
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'fw/**'
+      - '.github/workflows/firmware.yml'
+  pull_request:
+    paths:
+      - 'fw/**'
+      - '.github/workflows/firmware.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  firmware:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: fw
+        shell: bash
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Install Rust toolchain
+        run: rustup toolchain install stable --profile minimal --component clippy,rustfmt --target thumbv6m-none-eabi
+      - name: Check formatting
+        run: cargo +stable fmt --all --check
+      - name: Run Clippy
+        run: cargo +stable clippy --locked --workspace --target thumbv6m-none-eabi -- -D warnings
+      - name: Run host tests
+        run: cargo +stable test --locked --workspace --target host-tuple
+      - name: Build release firmware for both auxiliary voltages
+        run: |
+          mkdir -p target/ci
+          for aux_mv in 5000 9000; do
+            BPSU_AUX_OUTPUT_MV="$aux_mv" cargo +stable build --locked --workspace --release --target thumbv6m-none-eabi
+            cp target/thumbv6m-none-eabi/release/bpsu "target/ci/bpsu-aux-${aux_mv}mv.elf"
+          done
+      - name: Upload firmware ELF files
+        uses: actions/upload-artifact@v7
+        with:
+          name: bpsu-thumbv6m-none-eabi
+          path: fw/target/ci/*.elf
+          if-no-files-found: error

@@ -6,5 +6,5 @@ BPSU supplies a single-board computer and its peripherals from USB-C Power Deliv
 
 Visit for more info:
 - [Hardware](hardware/) - Rev1 board files, [KiCad project](hardware/rev1/bpsu.kicad_pro), renders, and manufacturing downloads
-- [Firmware](software/fw/) - Standalone bench image, startup sequencing, and board diagnostics
+- [Firmware](fw/) - Standalone bench image, startup sequencing, and board diagnostics
 - [Mechanical](mechanical/) - Assembly CAD and [5S3P battery pack model](mechanical/battery_5s3p/)
