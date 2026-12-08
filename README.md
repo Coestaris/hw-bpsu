@@ -8,3 +8,7 @@ Visit for more info:
 - [Hardware](hardware/) - Rev1 board files, [KiCad project](hardware/rev1/bpsu.kicad_pro), renders, and manufacturing downloads
 - [Firmware](fw/) - Standalone bench image, startup sequencing, and board diagnostics
 - [Mechanical](mechanical/) - Assembly CAD and [5S3P battery pack model](mechanical/battery_5s3p/)
+
+## License
+
+Original project material is available under the [MIT License](LICENSE). Third-party material and submodules retain their respective licenses.
